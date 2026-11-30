@@ -1,77 +1,16 @@
 {
-  "mode": "weekly_prep",
-  "generated_at": "2026-11-29T18:07:10.123797+02:00",
-  "expected_title": "לקראת שבוע המסחר בוול סטריט 🇺🇸 – 30/11–04/12/2026",
+  "mode": "israel_weekly_prep",
+  "generated_at": "2026-11-30T17:15:37.897396+02:00",
+  "expected_title": "לקראת שבוע המסחר בבורסה בתל אביב 🇮🇱 – 07/12–11/12/2026",
   "first_heading": "לקראת השבוע",
-  "review_date": "2026-11-30",
-  "title_date_str": "2026-11-30",
+  "review_date": "2026-12-07",
+  "title_date_str": "2026-12-07",
   "title_day_name": "שני",
-  "week_range": "30/11–04/12/2026",
+  "week_range": "07/12–11/12/2026",
   "etf_pcts": {},
   "ticker_quotes": {},
   "scheduled": {
     "macro": [],
-    "earnings": [
-      {
-        "event": "NIO",
-        "date": "2026-12-01",
-        "time_il": ""
-      },
-      {
-        "event": "MRVL",
-        "date": "2026-12-01",
-        "time_il": ""
-      },
-      {
-        "event": "PVH",
-        "date": "2026-12-01",
-        "time_il": ""
-      },
-      {
-        "event": "NTAP",
-        "date": "2026-12-01",
-        "time_il": ""
-      },
-      {
-        "event": "CRM",
-        "date": "2026-12-02",
-        "time_il": ""
-      },
-      {
-        "event": "KR",
-        "date": "2026-12-03",
-        "time_il": ""
-      },
-      {
-        "event": "DG",
-        "date": "2026-12-03",
-        "time_il": ""
-      },
-      {
-        "event": "M",
-        "date": "2026-12-03",
-        "time_il": ""
-      },
-      {
-        "event": "HRL",
-        "date": "2026-12-03",
-        "time_il": ""
-      },
-      {
-        "event": "ULTA",
-        "date": "2026-12-03",
-        "time_il": ""
-      },
-      {
-        "event": "TOL",
-        "date": "2026-12-07",
-        "time_il": ""
-      },
-      {
-        "event": "MOMO",
-        "date": "2026-12-07",
-        "time_il": ""
-      }
-    ]
+    "earnings": []
   }
 }
