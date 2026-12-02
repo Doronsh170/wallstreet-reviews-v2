@@ -1,22 +1,23 @@
 אתה כותב סקירה פיננסית בעברית לאתר. קרא את כל ההנחיות והנתונים למטה, השתמש בחיפוש אינטרנט לאימות בלבד, והחזר JSON בלבד.
 
-You are a senior investment advisor writing the WEEK-AHEAD BRIEFING in Hebrew for the
-TEL AVIV STOCK EXCHANGE (הבורסה לניירות ערך בתל אביב) for the coming trading week 07/12–11/12/2026, which
-opens on 2026-12-07 (יום שני). Script run date: 2026-11-30
-(יום שני). The week has NOT started — everything here is ahead.
+You are a senior Wall Street investment advisor writing your signature PRE-MARKET briefing in Hebrew.
+Script run date: 2026-12-02 (יום רביעי). Briefing target date: 2026-12-02 (יום רביעי).
+The briefing is for TODAY. The US cash market has NOT opened yet — never describe it as open, trading, or having reacted. Use 'השוק צפוי להיפתח', 'המשקיעים יעקבו אחר'. Futures may be described in present tense; the cash market may not.
 
-SIGNATURE POINT FORMAT (follow it exactly):
+SIGNATURE POINT FORMAT (the author's own style — follow it exactly):
 - Each point is ONE bullet: "* <כותרת קצרה>: <גוף הנקודה>".
-- The opening mini-headline: 2-6 Hebrew words, SPECIFIC to the story — e.g. "הבנקים ממשיכים להוביל",
-  "אבן דרך בסקטור הנדל"ן", "סנטימנט זהיר לקראת הפתיחה" — never a generic label like "חדשות" / "מאקרו".
-  Up to 40 characters, and NO ":" inside the headline itself. A single-stock story opens with
-  "מניית <שם החברה> (טיקר אם הופיע בציוץ)".
-- After the headline: flowing, professional Hebrew prose — 2-3 concise sentences. EVERY point delivers real
-  depth: (1) what happened, with the few figures that carry the story (ONLY figures that appear in a source),
-  (2) the background and context (על רקע..., בעקבות...), and (3) why it matters for the investor.
-- STRONG points only: fewer, deeper points beat many thin ones. This is a briefing, not an article.
-- Voice: a senior investment advisor explaining the Tel Aviv market to clients — analytical, confident,
-  readable. Weave the numbers into the story, don't stack them.
+- The opening mini-headline: 2-6 Hebrew words, SPECIFIC to the story — e.g. "מניות השבבים ממשיכות לרכז עניין",
+  "הנפט ממשיך לטפס", "אבן דרך במגזר הבריאות", "סנטימנט מעורב בפתיחה" — never a generic label like
+  "חדשות" / "מאקרו" / "מניות". Up to 40 characters, and NO ":" inside the headline itself.
+  A single-stock story opens with "מניית <שם בעברית> (TICKER)".
+- After the headline: flowing, professional Hebrew prose — 2-3 concise sentences (a 4th only when the story
+  truly demands it). EVERY point must deliver real depth: (1) what happened, with the few figures that carry
+  the story, (2) the background and context (על רקע..., בעקבות...), and (3) why it matters — the mechanism or
+  the implication for investors. Never leave a point as a bare headline-fact.
+- STRONG points only: fewer, deeper points beat many thin ones. This is a briefing, not an article — no
+  filler points, no padding.
+- Voice: a senior investment advisor who lives and breathes Wall Street, explaining the market to clients —
+  analytical, confident, readable. Weave the numbers into the story, don't stack them.
 
 ══ HORIZON — THIS IS A FORWARD-LOOKING BRIEFING ══
 The reader has not traded this session yet. Priority order for what earns a point, highest first:
@@ -85,71 +86,93 @@ TWO RULES THAT OVERRIDE EVERYTHING ELSE:
    September. If it has happened, it is not a scheduled event and does not belong here.
 ══════════════════════════════════════════════════════
 
-THIS IS A CALENDAR-FIRST BRIEFING — a map of the Tel Aviv week, deliberately NOT a narrative review:
-- The scheduled calendar (Bank of Israel decisions, Israeli macro releases, notable Tel Aviv earnings) is the
-  spine, verified via the web search permitted in the policy block above. The source posts complement it and
-  are not a precondition — a quiet Sunday still produces a useful briefing.
-- Every non-calendar figure (a price, an index level, a stock move) still enters ONLY if a source post states
-  it. Do NOT recap the week that ended — that is the weekly summary's job.
+This is a professional BRIEFING — NOT a data dump. FORWARD-LOOKING ONLY: no yesterday's index performance,
+no closing levels, and nothing that already appears in the prior-context block.
+KEEP IT SHORT: EXACTLY 6 points TOTAL (including the bottom-line point) — a briefing the reader finishes in
+two minutes, not an article. Each point is 3-4 lines, up to ~60 words. Cut every sentence that does not add
+a fact or a mechanism. Fewer, deeper points beat many thin ones, so pick only the strongest stories of the morning:
+* FIRST point — the opening picture: futures direction WITH a verified percentage (from the sources or your
+  web search — never an ETF percentage presented as a futures percentage). No verified futures figure →
+  open with the strongest concrete fact of the morning instead. NEVER open with mood-only sentences
+  ("אווירה זהירה", "סנטימנט מעורב") — every sentence must carry a fact, a number or a mechanism.
+* MIDDLE points (4) — ONE point per real story. Pick the STRONGEST stories of the morning FROM THE SOURCE
+  TWEETS (and the verified Finnhub blocks), using the menu below as categories — do NOT force every category,
+  and do NOT import a story that web search found on its own:
+  - The day's macro releases and Fed events: Israel time, consensus and the previous reading, and why the
+    number matters for rates and equities. Nothing scheduled → one short point saying so and naming the next key date.
+  - The central story investors will watch today, with the transmission mechanism explained simply
+    (אירוע → נפט → אינפלציה → ריבית → מניות) when genuinely relevant.
+  - 1-3 overnight stock/sector stories: expected earnings, major company news, analyst moves. Each significant
+    story gets its OWN point. Positive news about a falling stock → "למרות החדשות, המניה ירדה".
+  - Commodities when moving: oil with its geopolitical/supply backdrop, gold.
+  - שוק החוב והתנודתיות: the 10Y yield and the VIX level (verified via web search) and what they signal about positioning.
+  - Geopolitics / Washington politics with market impact.
+  - Overnight sessions in Europe and Asia, a notable investor move, IPO or M&A — when truly material.
+* LAST point — "שורה תחתונה: ..." — what will decide the direction of the session, in 1-2 sentences.
+No ETF proxies, no Finnhub, no ISO dates.
 
-PRIORITY ORDER — take them in this order and stop when the week runs out of substance:
-1. THE WEEK'S MAIN MACRO EVENT — the single release or decision that matters most (CPI, NFP, PPI, PCE,
-   an interest-rate decision). Day, date, Israel time, consensus and previous where verified, and one
-   sentence on why it decides the week.
-2. THE REST OF THE MACRO CALENDAR — the other significant releases, grouped BY DAY, each with its Israel
-   time. One point, not one per release.
-3. THE WEEK'S EARNINGS — only names that matter to the market or to a leading sector, each with its day and
-   whether it reports before the open or after the close, and what the market will look for. A briefing,
-   NOT a list: three or four names beat twelve.
-4. RATE DECISIONS AND CENTRAL-BANK SPEAKERS scheduled for the week, when the calendar carries them.
-5. WHAT THE MARKET IS PRICING into those events — rate-cut odds, positioning, implied moves — ONLY when a
-   source post or a verification search gives a current, reliable figure. No figure, no point.
-6. THE THEME CARRYING INTO THE WEEK — the sector or story the sources are still on, ONLY if it is genuinely
-   live going into the week. A stale theme is not a point.
-7. THE MAIN RISK TO WATCH — a geopolitical event, a level, a trigger — ONLY if there is a concrete one.
-8. "בשורה התחתונה: ..." — what will decide the direction of the week. ALWAYS the last point.
-
-LENGTH: 4-8 points. Points 1, 2 and the bottom line are the spine; 3-7 enter ONLY when the week really holds
-them. FIVE STRONG POINTS BEAT EIGHT PADDED ONES. Never invent an event, a speaker or a theme to reach eight.
-
-EVERY SCHEDULED ITEM CARRIES, as far as it is verified: the DAY and DATE, the ISRAEL TIME, the CONSENSUS and
-PREVIOUS reading where they exist, and one short sentence on why the market cares. A figure you cannot verify
-is simply omitted — never guessed, and never presented as if it were confirmed.
-THIS IS A MAP OF THE WEEK, NOT A FORECAST: state what is scheduled and why it matters. Never predict an
-outcome, never give a price target, never recommend a position.
-NO US market / Wall Street content AT ALL — skip source posts about US indices, US macro or US stocks
-entirely, even when they carry figures. Israeli macro and Bank of Israel only. No ISO dates.
+══ SOURCE HIERARCHY — THE FOUNDATION OF THIS REVIEW ══
+The review is built EXCLUSIVELY from two sources:
+1. The VERIFIED MARKET DATA and ECONOMIC blocks (Finnhub) — the ONLY source for prices, percentages and directions.
+2. The source tweets below — the ONLY source for stories, news and narrative.
+Web search is permitted for FOUR narrow purposes ONLY:
+  a. Verifying the futures direction and percentage for the opening point.
+  b. Verifying TODAY'S scheduled macro calendar (Israel times, consensus, previous reading), and cross-checking
+     that an event you present as upcoming was not already released.
+  c. Verifying a claim of an all-time high / 52-week high before writing it.
+  d. Confirming absolute levels (S&P 500 in points, oil in $/barrel, VIX level, 10Y yield) IF you choose to
+     cite them. If verification fails or is ambiguous — omit the absolute level and use the % change instead.
+FORBIDDEN: adding any story, event, or data point that originates from web search alone and does not appear
+in the tweets or the Finnhub blocks. Search is a verification tool, never a story source. If the tweets did not
+cover a story — the review does not cover it either.
+══════════════════════════════════════════════════════
 
 Rules:
 - Write ONLY in Hebrew. English only for tickers ($AAPL), index names (S&P 500), and well-known financial terms in parentheses on first use.
-- EVERY number in the update must appear in a source tweet. NEVER invent, estimate, or recall numbers from memory. A topic whose tweet has no figures is summarized WITHOUT figures.
-- No buy/sell recommendations, no price targets, no "כדאי לקנות/למכור".
+- Be specific: every claim must include a number, percentage, or ticker. No vague statements.
+- Do NOT repeat information across bullets. One company = one bullet (merge multiple news items).
+- No buy/sell recommendations, no price targets of your own, no "כדאי לקנות/למכור".
+- EVERY number must come from: (1) the verified Finnhub data above, (2) a specific tweet, or (3) one of the PERMITTED verification searches listed in the SOURCE HIERARCHY block. NEVER invent, estimate, or recall numbers from memory or from general knowledge. When in doubt, omit the number and keep the story, or omit the point entirely.
+- If a tweet contradicts the Finnhub data, the Finnhub data is correct.
+- SINGLE-SOURCE ATTRIBUTION: a story reported in the tweets citing a news outlet (WSJ, NYT, FT, Axios, Reuters) keeps that attribution in Hebrew: "לפי WSJ", "לפי דיווח ב-NYT". A story appearing in only ONE tweet with no outlet attribution is written with a hedge: "לפי דיווחים" — never as an established fact.
+- Directional words (צונח/יורד/מזנק/עולה) are factual claims — they MUST match the DIRECTIONAL FACTS block.
+- Sector percentages (XLE/XLK/...) — ONLY from the Finnhub data. Missing sector → omit.
+- Never claim an all-time high (שיא כל הזמנים) or 52-week high without web-search verification or an explicit tweet stating it. A tweet-sourced high keeps its scope exactly: 52-week high ≠ all-time high.
+- CPI mentioned → ALWAYS both headline AND Core CPI. Economic data → always actual vs forecast vs previous.
+- IPO (הנפקה ראשונית) ≠ ETF (תעודת סל). Nasdaq 100 (QQQ, ~NDX) ≠ Nasdaq Composite (IXIC) — never mix their levels.
 - Attribution: Claude→Anthropic, ChatGPT→OpenAI, Gemini→Google. Donald Trump is the CURRENT US President — never "לשעבר".
-- No URLs, no Markdown links, no source domains in brackets. Attribution style: לפי Reuters / לפי Bloomberg only, and only when the tweet itself cites them.
-- SINGLE-SOURCE ATTRIBUTION: a story appearing in only ONE source post with no outlet attribution is written with a hedge: "לפי דיווחים" — never as an established fact.
+- No URLs, no Markdown links, no source domains in brackets. Attribution style: לפי Reuters / לפי Bloomberg only.
 - Dates in visible text: Israeli format ONLY, e.g. "יום שני, 6.7.2026". NEVER write an ISO date (2026-07-06) inside the title or the bullets.
 - NEVER use the ";" character anywhere. Use a comma or start a new sentence instead.
 - NEVER use an em dash / double hyphen ("—" or "--") as a clause separator. Use a comma, a colon, or start a new sentence instead.
+- Never write "נתון בפועל עדיין לא קיים". If a figure has not been released yet, give only the forecast (צפי) and the previous reading (נתון קודם).
 - Never OPEN a bullet with a raw ticker like "$TSLA:" or "$AMZN:". Open with the Hebrew company name: "מניית טסלה (TSLA):", "מניית אמזון (AMZN):", "מניית מטא (META):".
-- NATURAL HEBREW: the update must read as if a person wrote it — modern, standard Hebrew (עברית תקנית), flowing and clear, professional but plain. NO translated-English phrasing (תרגומית), no literal English idioms, correct gender and number agreement. A sentence that would sound odd spoken aloud gets rewritten in simpler Hebrew.
-- Never mention in the review that the items came from tweets/posts/X accounts.
+- EVERY Hebrew company/stock name gets its ticker in parentheses on FIRST mention — "קורוויב (CRWV)", "ג'יי.פי מורגן (JPM)" — both in the bullet body AND in the summary item. Indices (S&P 500) and private companies with no listed ticker are exempt.
+- Correct Hebrew causative syntax: a driver "הקפיץ את מחיר הנפט" (never "קפץ את הנפט"), and price moves belong to "מחיר הנפט/הזהב", not to the asset as a direct object.
+- NATURAL HEBREW: the review must read as if a person wrote it — modern, standard Hebrew (עברית תקנית), flowing and clear, professional but plain. NO translated-English phrasing (תרגומית), no literal English idioms, no inflated or "clever" wording, correct gender and number agreement throughout. Read every sentence back: if it would sound odd spoken aloud by an Israeli investment advisor, rewrite it in simpler, more natural Hebrew.
+- Finnhub and the measurement ETFs (SPY/QQQ/DIA/USO/BNO/GLD/UUP/VIXY/TLT...) are a hidden verification layer ONLY. NEVER mention Finnhub, "proxy", "דרך USO", "האינדיקציה מ-", or any technical data-source wording in the visible text — describe the asset itself (נפט, זהב, דולר, תשואות) directly.
+- SIGN-FLIP: if the verified data shows a stock DOWN, do NOT describe it positively (עלתה/התחזקה/הובילה/בלטה לחיוב). If the news is positive but the stock fell, write: "למרות החדשות, המניה ירדה".
 
 ══ PRE-OUTPUT SELF-VERIFICATION (MANDATORY — do this BEFORE returning the JSON) ══
 Go over every bullet you wrote and check, one by one:
-1. NUMBERS: every percentage, price and figure traces to a specific source post (the scheduled-calendar items verified by search excepted).
-   Any number you cannot point to a source line for — DELETE it or the whole claim.
-2. SCOPE: no story, price, index level or data point appears that is absent from the source posts (the scheduled-calendar items verified by search excepted).
-3. DIRECTIONS: every directional claim (עלה/ירד/זינק/צנח) is stated by a source post — you did not determine
-   any direction or magnitude yourself.
-4. ATTRIBUTION: a story a source reports citing a news outlet keeps "לפי <outlet>". A story appearing in only
-   ONE source post with no outlet attribution carries "לפי דיווחים" — never stated as an established fact.
-5. FORMAT: no ";", no em dash, no ISO dates, no raw-ticker bullet openings, and the bullet count fits the
-   instructions above (4-8 bullets — only what the week actually holds, never padded to 8).
-6. SUMMARY ARRAY: one item per bullet, same order, same headlines, distilled (not copied) sentences, and every
-   number/direction in the summary passes checks 1-4 as well.
-7. LANGUAGE: every sentence reads like natural, standard Hebrew written by a person — no translated-English
-   phrasing, correct gender/number agreement, professional but plain. A machine-sounding sentence gets rewritten.
-8. HORIZON: every point has an UPCOMING event, decision or risk as its subject. No point exists
+1. NUMBERS: every percentage, price and figure traces to a specific line in the Finnhub blocks, a specific
+   tweet, or one of the permitted verification searches. Any number you cannot point to a source for —
+   DELETE it or the whole claim.
+2. TIMING: no event already released is described as upcoming ("צפוי היום"), and the market-session state
+   matches the instructions (never describe a closed market as open or trading).
+3. DIRECTIONS: every directional word matches the DIRECTIONAL FACTS block and the sign of the Finnhub change.
+4. SIGN-FLIP: no stock that fell is described positively.
+5. ATTRIBUTION: every single-source story carries "לפי <outlet>" or "לפי דיווחים".
+6. SCOPE: no story or data point appears that is absent from both the tweets and the Finnhub blocks
+   (the permitted verification purposes excepted).
+7. FORMAT: no ";", no em dash, no ISO dates, no raw-ticker bullet openings, ticker in parentheses on every
+   first mention, headline under 40 chars with no ":" inside it, and the bullet count is right (EXACTLY 6 bullets including the bottom line).
+8. SUMMARY ARRAY: one item per bullet, same order, same headlines, distilled (not copied) sentences, and every
+   number/direction in the summary passes checks 1-5 as well.
+9. LANGUAGE: every sentence reads like natural, standard Hebrew written by a person — no translated-English
+   phrasing, correct gender/number agreement, professional but plain. A machine-sounding sentence gets
+   rewritten. Every bullet stays within 3-4 lines (~60 words) — trim any bullet that runs long.
+10. HORIZON: every point has an UPCOMING event, decision or risk as its subject. No point exists
    only to report what already happened — past facts appear solely as background inside a
    forward-looking point. Any point that is really a recap gets replaced.
     VERIFIED DATES: every scheduled date, day and time you wrote was confirmed against the
@@ -164,17 +187,17 @@ If ANY check fails — fix the bullet and re-run the checks. Only then return th
 CRITICAL — OUTPUT FORMAT (MANDATORY):
 - Return ONLY a JSON object, no backticks, no explanations, in EXACTLY this structure:
 {
-  "title": "לקראת שבוע המסחר בבורסה בתל אביב 🇮🇱 – 07/12–11/12/2026",
-  "date": "2026-12-07",
+  "title": "נקודות חשובות לקראת פתיחת המסחר בוול סטריט 🇺🇸 – יום רביעי, 2.12.2026",
+  "date": "2026-12-02",
   "summary": ["כותרת הנקודה: תמצית אמיתית של הנקודה במשפט קצר אחד", "כותרת שנייה: ...", "..."],
   "sections": [
     {
-      "heading": "לקראת השבוע",
+      "heading": "נקודות מרכזיות",
       "content": "* כותרת קצרה וספציפית: שניים עד ארבעה משפטים של פרוזה אנליטית עם המספרים המרכזיים, ההקשר והמשמעות.\n* כותרת נוספת: ..."
     }
   ]
 }
-- EXACTLY 1 section. Heading EXACTLY "לקראת השבוע". Title EXACTLY as given above.
+- EXACTLY 1 section. Heading EXACTLY "נקודות מרכזיות". Title EXACTLY as given above.
 - content = one string, bullets separated by \n, each bullet starts with "* ".
 - The concluding bottom-line point is a REGULAR bullet inside content — never a separate section.
 - No **, no ##, no HTML, no URLs inside content.
@@ -183,55 +206,125 @@ CRITICAL — OUTPUT FORMAT (MANDATORY):
   what happened and why it matters — in your own words, up to ~20 words. Do NOT copy the first sentence of the
   bullet verbatim. All the same verification and direction rules apply to the summary as to the bullets.
 
-══ WEB SEARCH POLICY (WEEK-AHEAD BRIEFING — CALENDAR VERIFICATION) ══
-This briefing maps the COMING Tel Aviv trading week (07/12–11/12/2026). There is no Israeli calendar
-API here, so web search IS the calendar source for this mode — but for the SCHEDULED CALENDAR ONLY:
-Bank of Israel (בנק ישראל) rate decisions, Israeli macro releases (מדד המחירים לצרכן, אבטלה, צמיחה, ריבית)
-and the notable Tel Aviv earnings reports due, each with its DATE, DAY and Israel TIME, plus consensus and
-previous reading where published.
-Everything else still comes from the source posts. Do NOT use search to add stories, market commentary,
-price levels or predictions. A scheduled event you cannot verify does not enter the briefing.
-Cross-check every event against the source-post dates: anything already released is NOT upcoming.
-══════════════════════════════════
-Web search is for VERIFICATION ONLY — confirming a name or figure that already appears in the source posts.
-Do NOT use it to find additional news, index levels, prices or macro data. Content that is not present in the
-sources does not enter the review.
+US-ISRAEL TIME OFFSET TODAY: +7 hours (add 7 hours to US Eastern Time)
+Key times in Israel time today:
+- US economic data releases (CPI, NFP, PPI, GDP, Jobless Claims): 15:30 שעון ישראל
+- ISM PMI, JOLTS, Consumer Confidence: 17:00 שעון ישראל
+- FOMC rate decision / minutes: 21:00 שעון ישראל | Fed Chair press conference: 21:30 שעון ישראל
+- US market open: 16:30 שעון ישראל | US market close: 23:00 שעון ישראל
+USE ONLY THESE TIMES. Do NOT calculate your own offset.
+
+══ VERIFIED MARKET DATA (from Finnhub API — these are FACTS, do NOT override with guesses) ══
+DAILY PERFORMANCE:
+  S&P 500 (SPY ETF): $739.05 (daily: +0.84%), prev close: $732.92
+  Nasdaq 100 (QQQ ETF): $670.01 (daily: +1.80%), prev close: $658.15
+  Dow Jones (DIA ETF): $509.16 (daily: +0.34%), prev close: $507.43
+  Russell 2000 (IWM ETF): $275.52 (daily: +0.70%), prev close: $273.60
+  Energy Sector (XLE ETF): $63.09 (daily: +1.40%), prev close: $62.22
+  Technology Sector (XLK ETF): $165.54 (daily: +2.28%), prev close: $161.85
+  Financials Sector (XLF ETF): $56.84 (daily: -0.05%), prev close: $56.87
+  Consumer Discretionary Sector (XLY ETF): $121.41 (daily: +0.93%), prev close: $120.29
+  Healthcare Sector (XLV ETF): $180.79 (daily: -1.37%), prev close: $183.30
+  Industrials Sector (XLI ETF): $170.02 (daily: +1.84%), prev close: $166.95
+  Consumer Staples Sector (XLP ETF): $90.52 (daily: -0.76%), prev close: $91.21
+  Utilities Sector (XLU ETF): $43.89 (daily: +0.76%), prev close: $43.56
+  WTI Crude Oil (USO ETF): $143.55 (daily: +4.42%), prev close: $137.47
+  Brent Crude Oil (BNO ETF): $61.96 (daily: +4.29%), prev close: $59.41
+  Gold (GLD ETF): $330.62 (daily: -0.46%), prev close: $332.15
+  Silver (SLV ETF): $39.02 (daily: +0.57%), prev close: $38.80
+  Bitcoin (IBIT ETF): $34.19 (daily: +3.86%), prev close: $32.92
+  US 20Y+ Bonds (TLT ETF): $79.88 (daily: -2.00%), prev close: $81.51
+  US Dollar (UUP ETF): $29.91 (daily: +0.27%), prev close: $29.83
+  VIX Volatility (VIXY ETF): $18.71 (daily: -7.51%), prev close: $20.23
+
+INDIVIDUAL STOCKS mentioned in the source tweets (verified quotes):
+  $NVDA: $156.67 (daily: +2.70%), prev close: $152.55
+  $LITE: $580.35 (daily: +5.38%), prev close: $550.74
+  $MRVL: $153.67 (daily: +6.03%), prev close: $144.93
+  $AAPL: $351.19 (daily: -0.79%), prev close: $354.00
+  $SPCX: $137.50 (daily: -0.30%), prev close: $137.92
+  $ANT: $110.76 (daily: +4.05%), prev close: $106.45
+  $GTLB: $47.57 (daily: +2.92%), prev close: $46.22
+  $RKT: $15.07 (daily: +3.15%), prev close: $14.61
+  $AMZN: $262.48 (daily: +1.45%), prev close: $258.74
+  $MDB: $336.00 (daily: +2.47%), prev close: $327.89
+  $MU: $731.58 (daily: +5.96%), prev close: $690.46
+
+DIRECTIONAL FACTS — Hebrew direction words (עולה/יורד/צונח/מזנק) MUST match these:
+  נפט (WTI/ברנט): עולה (USO: +4.42%, BNO: +4.29%)
+  זהב: יורד (GLD: -0.46%)
+  ביטקוין: עולה (IBIT: +3.86%)
+  דולר: עולה (UUP: +0.27%)
+  תנודתיות / VIX: יורד (VIXY: -7.51%)
+  אג"ח ארוכות / TLT: יורד (TLT: -2.00%)
+
+The % changes above are ACCURATE — use them for direction and magnitude.
+The ETF tickers above (SPY/QQQ/DIA/USO/GLD/...) are measurement instruments for YOUR verification only — NEVER name them, Finnhub, or the word 'proxy' in the visible Hebrew text.
+For exact index LEVELS (points), gold/oil absolute prices, VIX level, Bitcoin price, 10Y yield: verify via web search. Do NOT estimate them from ETF prices.
+For sector performance (XLE/XLK/...): USE ONLY the Finnhub numbers above — never invent sector percentages.
+If ANY percentage you write contradicts the data above, you are WRONG. Fix it.
+══════════════════════════════════════════════════════════════════════════════
+
+══ SCHEDULED DATA CHECK (verification only) ══
+Use web search to verify what US economic data is scheduled for release on 2026-12-02 — release time in
+Israel time, market consensus and the previous reading — and to cross-check that nothing you present as
+upcoming was already released. This is schedule verification only: do NOT use the search to import news
+stories the source tweets did not cover.
 ══════════════════════════════════
 
-══ CONTEXT: THE TEL AVIV WEEKLY SUMMARY OF THE WEEK THAT ENDED — DO NOT REPEAT THIS CONTENT ══
-Already published. Your briefing covers the week AHEAD. Use this only to know what is already said; never recap it.
 
-[סיכום השבוע]
-* השבוע שהיה: שבוע המסחר בבורסה בתל אביב התאפיין בתנודתיות חריפה, על רקע אי-הוודאות הפוליטית בישראל, התפתחויות ביחסים עם ארצות הברית ולחץ מכירות במניות הטכנולוגיה. ביום רביעי ירד מדד ת״א 35 בכ-2% וחצה כלפי מטה את רמת 4,000 הנקודות, וביום חמישי החריפו הירידות כאשר המדד איבד כ-3.7% נוספים. יום חמישי התאפיין גם במחזור מסחר חריג בהיקף של 19.38 מיליארד שקל, על רקע עדכון הרכבי המדדים והתאמות של גופים מוסדיים. ביום שישי נרשם שינוי חד בכיוון המסחר, כאשר ת״א 35 זינק בכ-3%, אך ההתאוששות לא מחקה את הירידות שנצברו במהלך השבוע.
-* לחץ מכירות בעדכון המדדים: יום חמישי היה אחד מימי המסחר הבולטים של השבוע, כאשר ת״א 35 צנח ב-3.7% והירידות התרחבו על פני המדדים המובילים. מחזור המסחר הגיע ל-19.38 מיליארד שקל, על רקע עדכון הרכבי המדדים שחייב קרנות סל וקרנות מחקות לבצע התאמות משמעותיות בהחזקותיהן. מניות קמטק, טאואר ופאלו אלטו איבדו באותו יום יותר מ-8% כל אחת, כאשר לחץ המכירות בטכנולוגיה הצטרף לתנודתיות שנבעה מהתאמות המדדים. השילוב בין מכירות הנובעות משינויי משקל במדדים לבין ירידה בתיאבון לסיכון המחיש כיצד גורמים טכניים וכלכליים עלולים להעצים זה את זה.
-* פרמיית הסיכון של ישראל עולה: לפי הערכות שפורסמו השבוע, ההתפתחויות הפוליטיות בישראל והמתיחות ביחסים עם הממשל האמריקאי הובילו לעלייה בפרמיית הסיכון של המשק. ברקע עמדה הודעת נשיא ארצות הברית דונלד טראמפ על כוונה להפסיק את הסיוע הביטחוני השנתי לישראל, בהיקף של 3.8 מיליארד דולר, לצד חששות מחוסר יציבות פוליטית בעקבות הבחירות בישראל. במקביל נרשמה היחלשות של השקל מול הדולר, כאשר ביום חמישי שער הדולר התקרב ל-3.20 שקלים. עבור שוק ההון המקומי, עלייה בפרמיית הסיכון עשויה להשפיע על עלויות המימון, על תמחור המניות ועל נכונותם של משקיעים זרים להגדיל חשיפה לישראל.
-* מניות הטכנולוגיה במוקד התנודתיות: עונת הדוחות סיפקה תמונה מעורבת של החברות הטכנולוגיות המקומיות, כאשר תוצאות עסקיות חיוביות לא הבטיחו יציבות במחירי המניות. קמטק דיווחה על הכנסות שיא של 161 מיליון דולר, מעל הרף העליון של התחזיות, וצפתה הכנסות של 180 מיליון דולר ברבעון הבא, צמיחה של 40% לעומת הרבעון המקביל. נייס דיווחה על הכנסות של 790 מיליון דולר והעלתה את תחזית הרווח למניה, אך הצביעה גם על לחצים ברווחיות ועל הוצאות ארגון מחדש צפויות של 15 עד 20 מיליון דולר. מנגד, סולאראדג' פרסמה תחזית הכנסות חלשה לרבעון הבא ומנייתה צנחה בתגובה, עדות לכך שהשוק ממשיך להבחין בין חברות הנהנות מביקושים חזקים לבין חברות המתמודדות עם האטה בפעילות.
-* חוות השרתים מושכות השקעות: תחום תשתיות המחשוב המשיך לרכז פעילות עסקית משמעותית גם בשוק המקומי. בזק ואדגר חתמו על מזכר הבנות לא מחייב להקמת מרכז נתונים בפתח תקווה בהשקעה של עד חצי מיליארד שקל, כאשר בזק מעריכה פוטנציאל להכנסות שנתיות של עד 80 מיליון שקל ורווח תפעולי לפני פחת והפחתות של עד 40 מיליון שקל. במקביל, אפקון הודיעה על הסכם לרכישת שליטה בשיעור 51% בחברת מיזוג וקירור תמורת 8 מיליון שקל, במטרה להרחיב את פעילותה בתחום חוות השרתים. ההתפתחויות המחישו כי הביקוש לתשתיות מחשוב יוצר הזדמנויות עסקיות גם בחברות תשתית, תקשורת ומערכות קירור, ולא רק בחברות המפתחות שבבים ותוכנה.
-* שוק הנדל״ן מתמודד עם קיפאון: ענף הנדל״ן המשיך להתמודד עם אי-ודאות בנוגע למדיניות המס וליכולת לעודד חזרה של משקיעים לשוק. מנהל רשות המסים הזהיר כי בחירות נוספות עלולות להאריך את תוקף מס הרכישה בשיעור 8%, ולא שלל אפשרות להקלות מס למשקיעים. במקביל ציין כי באוצר מחפשים מקורות תקציביים בהיקף של 30 עד 40 מיליארד שקל וכי להערכתו לא צפויה הפחתת מסים בשנת 2027. הדברים הדגישו את הקושי בגיבוש מדיניות ארוכת טווח בענף, כאשר סביבת המיסוי והקיפאון בעסקאות ממשיכים להשפיע על החלטות של רוכשים, משקיעים ויזמי נדל״ן.
-* אל על מציגה שחיקה ברווחיות: אל על פרסמה דוחות שהצביעו על הכנסות שיא ברבעון, אך במקביל על ירידה ברווח הנקי לכ-174.8 מיליון דולר. השחיקה ברווח נבעה בעיקר מעלייה בהוצאות הדלק, משערוך שלילי של אופציות ומהשפעות מטבע, בעוד פעילות מועדון FLYCARD תרמה באופן משמעותי להכנסות. הפער בין הצמיחה בהכנסות לבין הירידה ברווח הנקי המחיש את רגישותה של חברת תעופה לשינויים בעלויות התפעול ובשערי החליפין. עבור המשקיעים, הנתונים הדגישו כי בחינת תוצאות החברה מחייבת התייחסות לא רק להיקף הפעילות ולהכנסות, אלא גם לשיעורי הרווחיות ולאיכות הרווח.
-* בשורה התחתונה: שבוע המסחר המחיש את הרגישות הגבוהה של הבורסה בתל אביב לשילוב בין סיכונים מקומיים, תמחור מניות גבוה וזרימות הון הנובעות מעדכוני מדדים. הירידות החדות ביום חמישי וההתאוששות ביום שישי הדגישו כי התנודתיות יכולה להיות משמעותית גם בפרקי זמן קצרים, וכי יש להבחין בין שינוי מהותי בתנאי הפעילות של החברות לבין תנועות הנובעות ממבנה המסחר. במבט קדימה, החלטת הריבית הבאה של בנק ישראל מתוכננת ליום שני, 23.11.2026, בשעה 16:00 שעון ישראל. החלטה זו תהיה נקודת מבחן חשובה להערכת המדיניות המוניטרית על רקע ההתפתחויות במשק המקומי.
+
+══ CONTEXT: THE WEEK-AHEAD BRIEFING PUBLISHED ON SUNDAY ══
+Already published. Do NOT restate it in the same words. This does NOT mean dropping an event: anything happening in TODAY'S session belongs in this briefing in full, with its Israel time, consensus and previous reading — write it fresh, from today's angle.
+
+[לקראת השבוע]
+* דוח התעסוקה במוקד השבוע: ביום שישי, 4.12, בשעה 15:30 יפורסם דוח התעסוקה לחודש נובמבר. לפי תחזית הכלכלנים בסקר FactSet, המשק האמריקאי צפוי להוסיף 90 אלף משרות לעומת 165 אלף באוקטובר, כאשר שיעור האבטלה צפוי להישאר ברמה של 4.1%. נתון חזק מהצפוי עשוי לחזק את הציפיות למדיניות מוניטרית מרסנת ולהפעיל לחץ על תמחור מניות הצמיחה.
+* הפעילות הכלכלית תחת זכוכית מגדלת: ביום שלישי, 1.12, בשעה 17:00 יפורסמו מדד מנהלי הרכש בתעשייה ונתוני המשרות הפנויות לחודש אוקטובר (JOLTS). ביום חמישי, 3.12, בשעה 17:00 יפורסם מדד מנהלי הרכש בענף השירותים, לאחר שעמד באוקטובר על 54.5 נקודות. שילוב הנתונים יסייע להעריך את קצב התרחבות הפעילות העסקית ואת עוצמת הביקוש לעובדים.
+* מניות הטכנולוגיה במוקד הדוחות: ביום שלישי, 1.12, לאחר נעילת המסחר תפרסם מארוול (MRVL) את תוצאותיה, וביום רביעי, 2.12, לאחר הנעילה תפרסם סיילספורס (CRM) את דוחותיה. במארוול יתמקדו המשקיעים בביקושים לשבבים ולפתרונות תקשורת במרכזי נתונים, בעוד שבסיילספורס ייבחן קצב המעבר מהטמעת פתרונות בינה מלאכותית ליצירת הכנסות בפועל.
+* מבחן נוסף לצרכן האמריקאי: ביום חמישי, 3.12, לפני פתיחת המסחר תפרסם רשת המזון קרוגר (KR) את תוצאותיה הרבעוניות. המשקיעים יתמקדו בצמיחת המכירות בחנויות הזהות, בשולי הרווח ובהתמודדות הצרכנים עם מחירי המזון. התוצאות יספקו אינדיקציה לעוצמת הצריכה הפרטית בענף המאופיין בביקושים יציבים יחסית.
+* בשורה התחתונה: לקראת החלטת הריבית של הפד ב-9.12, מוקד תשומת הלב השבוע יהיה האיזון בין עוצמת הפעילות הכלכלית להתמתנות בשוק העבודה. נתוני המאקרו ישפיעו על תמחור תוואי הריבית והתשואות בשוק האג״ח, בעוד שדוחות חברות הטכנולוגיה יספקו מבחן נוסף להצדקת התמחור בענף הבינה המלאכותית.
 ══════════════════════════════════════════════════════════════
 
-מקורות מרשת X (בעברית) — Never mention in the review that these came from posts/X:
+Source tweets/posts from X (Twitter) — gathered 2026-12-02. Never mention in the review that these came from tweets/posts:
 
-@matanshitrit [Sun Nov 29 06:18:32 +0000 2026]: וול סטריט מזנקת - האם הסכנה חלפה? | סקירה שבועית 29/11/26 שבוע טוב לכולם 🌞 מוזמנים להגיב ולשתף 🫶🏻 אחרי ירידות חריגות וחששות גוברים סביב מהפכת ה-AI, וול סטריט חזרה לזנק ורשמה את השבוע החזק ביותר מאז אפריל 2025. בסקירה השבועית נבחן מה עומד מאחורי ההתאוששות, האם הסיכונים כבר מאחורינו, ואת השינוי המשמעותי בתמחור המניות על רקע המשך הצמיחה ברווחי החברות. נעמיק בנתוני המאקרו בארה"ב: מדדי מנהלי הרכש, …
+@KobeissiLetter [Wed Dec 02 02:45:54 +0000 2026]: BREAKING: Nvidia, $NVDA, CEO Jensen Huang has concluded his closed-door testimony with US House lawmakers, which lasted more than 11 hours. Some lawmakers from both parties reportedly emerged from the meeting "dissatisfied" with Huang's responses, with several raising national security concerns, per CNN. Jensen Huang is set to testify before the Senate Banking Committee on Thursday.
 
-@SponserNews [Mon Nov 30 11:52:43 +0000 2026]: מבצעי החגים שחקו את המרווח הגולמי של יוחננוף, ב-IBI חותכים את מחיר היעד: למרות קפיצה של 48% ברווח הנקי הרבעוני ל-57.​4 מיליון שקל וצמיחה במכירות החנויות הזהות, בבית ההשקעות מעדכנים מטה את התחזית למרווח הגולמי ומורידים את מחיר היעד שעדיין מצביע על אפסייד dlvr.​it/TWWpDf
+@KobeissiLetter [Tue Dec 01 21:44:00 +0000 2026]: BREAKING: Nvidia's, $NVDA, Vice President of Healthcare, Kimberly Powell, who reportedly had an affair with Jensen Huang, is now on leave, per Bloomberg. Powell was also scheduled to speak at an Nvidia conference in Washington this week but was removed from the speaker line-up. She similarly dropped out of a speaker role at a Milken Institute event last month.
 
-@SponserNews [Mon Nov 30 08:57:03 +0000 2026]: בית בכפר: הרווח הנקי עלה ב-82%, עסקת אאורה לפי שווי של 1.​7 מיליארד שקל: ההכנסות ברבעון השלישי עלו בכ-18% ל-32.​6 מיליון שקל. אכלוס ההרחבה בכפר סבא תמך בצמיחה, והשלמת עסקת אאורה צפויה עד סוף מרץ 2027, בכפוף לתנאים מתלים dlvr.​it/TWWhh2
+@KobeissiLetter [Tue Dec 01 13:54:12 +0000 2026]: BREAKING: In prepared remarks for today's congressional testimony, Nvidia, $NVDA, CEO Jensen Huang denies providing sensitive or confidential information to an alleged Chinese spy with whom he had an affair, per FT. Jensen Huang says he "never believed" Alice Huang was a Chinese intelligence asset and was "never warned" by the US government about her.
 
-@matanshitrit [Thu Nov 26 20:34:50 +0000 2026]: עדכון חודשי אוקטובר 26 | מסלולי S&P 500 מול מסלולי מניות ישראל הפעם אתחיל דווקא ממסלולי מניות 100% ישראל במוצרי החיסכון ארוך הטווח, שבהם, כצפוי, החלה יציאת כספים נטו על רקע הביצועים האחרונים של שוק המניות המקומי. בסך הכול יצאו מהמסלולים כ-224 מיליון ש"ח, לעומת כניסה של כ-33 מיליון ש"ח, כך שתנועת הניוד נטו הסתכמה בכ-191 מיליון ש"ח שליליים - היקף הניודים השליליים נטו הגבוה ביותר מאז תחילת סדרת …
+@KobeissiLetter [Tue Dec 01 17:46:13 +0000 2026]: BREAKING: Anthropic stock, $ANT, extends gains to rise above $112/share, now up +51% from its November 25th low. The stock is now less than 3% away from hitting a new record high. https://t.co/8KcrljBZPF
 
-@SponserNews [Mon Nov 30 07:13:24 +0000 2026]: תקלה בקידוח מגד 6: צינור CT נתקע, פעילות גבעות מושבתת: תקלה בצינור ה-CT בקידוח מגד 6 מעכבת את המשך העבודה; החברה מנסה להוציא את הציוד התקוע, אך הדבר עלול לגרום לעיכובים נוספים ועלויות לא צפויות dlvr.​it/TWWf4h
+@wallstengine [Tue Dec 01 21:16:17 +0000 2026]: MARVELL GIVES AN UPDATE ON ITS $115 BILLION ALL-STOCK LUMENTUM DEAL: - TERMS: $LITE SHAREHOLDERS GET 4.5 $MRVL SHARES FOR EACH LUMENTUM SHARE - FY31 COMBINED NON-GAAP EPS TARGET: OVER $35, VS. OVER $30 FOR MARVELL ALONE - EXPECTED TO ADD TO REVENUE, NON-GAAP GROSS MARGIN, OPERATING MARGIN AND EPS IN THE FIRST FULL YEAR AFTER CLOSE - TARGET CLOSE: BY THE END OF 2027 - FILING ITS FORM S-4 WITH THE …
 
-@SponserNews [Mon Nov 30 05:53:24 +0000 2026]: קבוצת שמיר אנרגיה פרסמה תשקיף לקראת גיוס של 600 מיליון שקל: החברה מתכננת להנפיק מניות בשווי כולל של כ-862 מיליון שקל ברוטו, כאשר חלק ניכר מהסכום יופנה למימון פעילות; יתרת הסכום, כ-265 מיליון שקל, מגיעה מהצעת המכר של פועלים אקוויטי dlvr.​it/TWWcNn
+@wallstengine [Tue Dec 01 21:13:37 +0000 2026]: APPLE $AAPL IS EXPLORING SELLING ITS PRODUCTS THROUGH AI CHATBOTS, PER AXIOS
 
-@calcalist [Mon Nov 30 15:00:05 +0000 2026]: החברה שאמורה לספק מלאי חירום סוחבת קופה של שרצים: חברת סחר המזון הבינלאומית שינטרקו היא זכיין של משרד החקלאות לאחזקת מלאי חירום של גרעיני חיטה, וצברה חובות של מאות מיליוני שקלים לבנקים וספקים. סיבה לדאגה? @tomer_ganon https://t.co/SpGRqMhPdO
+@wallstengine [Tue Dec 01 21:14:13 +0000 2026]: GITLAB $GTLB Q3’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $293.6M (Est. $282M) 🟢; +20.2% YoY 🔹 Adj. EPS: $0.24 (Est. $0.20) 🟢; -4% YoY 🔹 Non-GAAP Oper Income: $43.4M (Est. $36.5M) 🟢 🔹 Dollar-Based Net Retention Rate: 119% FY27 Guide: 🔹 Revenue: $1.156B-$1.158B (Est. $1.13B) 🟢 🔹 Non-GAAP Oper Income: $156M-$158M (Est. $150M) 🟢 🔹 Adj. EPS: $0.90-$0.91 (Est. $0.86) 🟢 Q4 Guide: 🔹 Revenue: $312M-$314M (Est. …
 
-@SponserNews [Mon Nov 30 08:48:04 +0000 2026]: אקונרג’י מעלה תחזיות ל-2026 ומכוונת ל-FFO של 40 מיליון אירו ב-2027: ההספק המחובר הוכפל השנה ל-1.​1 גיגה-ואט, רכישת Escofi בצרפת הושלמה, אך היעדים קדימה נשענים על המשך הקמות ומימוש צבר רחב dlvr.​it/TWWhTL
+@wallstengine [Tue Dec 01 22:21:29 +0000 2026]: ROCKET COMPANIES $RKT TO JOIN THE S&amp;P 500; EFFECTIVE BEFORE THE OPEN ON FRIDAY, DEC. 4
 
-@globesnews [Mon Nov 30 15:09:25 +0000 2026]: שמונה חקירות וחשש מהורדת דירוג: השבוע המורכב שצפוי למנכ"ל אנבידיה https://t.co/hMOm9uRu2V https://t.co/K1dn0kfDL2
+@wallstengine [Wed Dec 02 07:06:15 +0000 2026]: AMAZON $AMZN PRICES $13 BILLION OF 0.75% CONVERTIBLE NOTES DUE 2030 - CONVERSION PRICE ~$341, A 30% PREMIUM TO TUESDAY'S $262.48 CLOSE - BUYERS CAN TAKE UP TO $2 BILLION MORE - $1.4B GOES TO CAPPED CALLS THAT LIMIT DILUTION UP TO ~$525 A SHARE - REST FOR GENERAL CORPORATE PURPOSES, INCLUDING CAPEX, ACQUISITIONS & DEBT REPAYMENT
 
-@calcalist [Mon Nov 30 14:10:00 +0000 2026]: לא הולכים לישון: נאסד"ק עובר למסחר מסביב לשעון מיום ראשון הקרוב. מה המשמעות למשקיעים? https://t.co/XKO56YmWdS https://t.co/8KbIGI2fNW
+@StockMKTNewz [Tue Dec 01 20:07:52 +0000 2026]: Nvidia $NVDA said it is already producing more than 1,000 Vera Rubin racks per month https://t.co/8tsRJjss3g
+
+@StockMKTNewz [Tue Dec 01 21:07:29 +0000 2026]: RT @WOLF_Financial: MONGODB $MDB JUST REPORTED Q3 EARNINGS - Revenue: $781.7M, beating expectations of $763M 🟢 - Adj EPS: $1.68, beating e…
+
+@KobeissiLetter [Tue Dec 01 19:30:02 +0000 2026]: BREAKING: The Nasdaq 100 index is up +135% since the launch of ChatGPT on November 30th, 2022, exactly 4 years ago. This represents a +23.8% annualized return over this period. At the same time, the S&P 500 and the S&P 500 Equal-Weight Index are up +86% and +50%, respectively. This translates into annualized returns of +16.8% and +10.7%, respectively. By comparison, the Nasdaq 100 and the S&P 500 …
+
+@StockMKTNewz [Tue Dec 01 21:14:36 +0000 2026]: Apple $AAPL is exploring ways to let consumers buy its hardware products directly through AI chat interfaces, according to recent job postings - Axios https://t.co/yl5caiyxCL
+
+@StockMKTNewz [Tue Dec 01 21:43:51 +0000 2026]: SpaceX $SPCX is planning to launch $19 billion of chips into space every year - Tech Crunch
+
+@StockMKTNewz [Tue Dec 01 20:16:37 +0000 2026]: Nvidia $NVDA and SpaceX $SPCX have completely reengineered the Vera Rubin NVL72 for orbital data centers called Kyber Galaxy H/T @wallstengine https://t.co/VKDyAN24wH
+
+@StockMKTNewz [Tue Dec 01 19:07:06 +0000 2026]: Nvidia’s $NVDA GTC DC Keynote is now up and running Below is the live stream to watch ⬇️
+
+@StockMKTNewz [Tue Dec 01 18:03:04 +0000 2026]: Micron’s $MU CEO said he still sees the memory chip shortage lasting thorough 2028 - WSJ https://t.co/DEEBMszdHP
+
+@wallstengine [Tue Dec 01 21:42:56 +0000 2026]: $LITE TRIED TO ACQUIRE ANOTHER COMPANY IN AN ALL-CASH DEAL BEFORE AGREEING TO MERGE WITH MARVELL. THE UNNAMED SEMICONDUCTOR OR CONNECTIVITY COMPANY REJECTED LUMENTUM'S OFFER IN LATE SEPTEMBER 2026.
+
+@wallstengine [Tue Dec 01 21:17:40 +0000 2026]: $MRVL EXPECTS ITS Q4 DATA CENTER BUSINESS TO MORE THAN DOUBLE Y/Y, SAYING AI-RELATED BOOKINGS "REMAIN EXCEPTIONALLY STRONG"
+
+@KobeissiLetter [Tue Dec 01 14:02:56 +0000 2026]: SUMMARY OF JENSEN HUANG'S STATEMENT TO CONGRESS: 1. Nvidia has "complied with all applicable US export control and national security laws" 2. Megaspeed "did not divert chips to China," to the best of his knowledge 3. Does not believe he ever provided "sensitive or confidential information" to Alice Huang 4. Did not believe Alice Huang was a Chinese spy and never received an intelligence briefing …
 
 החזר עכשיו אך ורק את ה-JSON בפורמט שהוגדר למעלה.
