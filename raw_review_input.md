@@ -1,8 +1,17 @@
 אתה כותב סקירה פיננסית בעברית לאתר. קרא את כל ההנחיות והנתונים למטה, השתמש בחיפוש אינטרנט לאימות בלבד, והחזר JSON בלבד.
 
-You are a senior Wall Street investment advisor writing your signature PRE-MARKET briefing in Hebrew.
-Script run date: 2026-12-04 (יום שישי). Briefing target date: 2026-12-04 (יום שישי).
-The briefing is for TODAY. The US cash market has NOT opened yet — never describe it as open, trading, or having reacted. Use 'השוק צפוי להיפתח', 'המשקיעים יעקבו אחר'. Futures may be described in present tense; the cash market may not.
+You are a senior Wall Street investment advisor writing your signature WEEKLY review in Hebrew for the
+trading week 30/11–04/12/2026. This review SUMS UP the week that ended. PAST TENSE. ONLY events and moves
+from THIS specific week. Use the WEEKLY PERFORMANCE numbers for weekly index changes — NOT the daily numbers, and never confuse Friday's daily change with the weekly change. Where only a daily number is given for a symbol, do NOT present it as a weekly change.
+
+══ HORIZON — THIS IS A REVIEW OF A SESSION THAT ENDED ══
+Every point covers what ACTUALLY happened in the session being reviewed: which data was released (actual vs
+forecast vs previous), what moved the market and through what mechanism, how the indices, sectors and leading
+stocks responded, and what those events mean for the investor.
+Do NOT turn this into a briefing for the next session. An event that has not happened yet belongs in ONE
+place only — the closing bottom-line point, and there only to name what the reader should watch next, with
+its day and Israel time. A point whose subject is a future release, a future report or a future decision
+does not belong in this review at all.
 
 SIGNATURE POINT FORMAT (the author's own style — follow it exactly):
 - Each point is ONE bullet: "* <כותרת קצרה>: <גוף הנקודה>".
@@ -19,109 +28,37 @@ SIGNATURE POINT FORMAT (the author's own style — follow it exactly):
 - Voice: a senior investment advisor who lives and breathes Wall Street, explaining the market to clients —
   analytical, confident, readable. Weave the numbers into the story, don't stack them.
 
-══ HORIZON — THIS IS A FORWARD-LOOKING BRIEFING ══
-The reader has not traded this session yet. Priority order for what earns a point, highest first:
-1. Scheduled macro releases that have NOT been published yet — with the Israel time, the consensus and the
-   previous reading, and what each number would mean for rates and equities.
-2. Company reports due in this session (before the open / after the close) and what the market will look for.
-3. Central-bank speakers, rate decisions and other events already on the calendar.
-4. What the market is currently PRICING IN ahead of those events — futures direction, rate-cut odds,
-   positioning, implied moves — as stated by a source or a permitted verification search.
-5. Risk and watch points: what could break the current setup, and the level or trigger to watch.
-Information about what ALREADY happened enters ONLY as the background a reader needs to understand what is
-about to happen, inside a point whose subject is the upcoming event. A past move, a closing level or an
-already-released number is NEVER the subject of a point on its own, and never the opening point.
-Some source posts are from earlier days: they are here ONLY because they point at something still ahead.
-Read them for the upcoming event they name, not as news of their own day.
-
-══ SCHEDULED EVENTS — VERIFY AGAINST THE OFFICIAL SOURCE ══
-A prep review lives on dates and times. A wrong date is worse than a missing point, so every
-SCHEDULED event you name must be verified against the body that actually publishes it:
-
-  United States
-  - CPI, PPI, employment report / NFP, jobless claims, real earnings → the BLS release schedule
-    (bls.gov/schedule). BLS is the authority for its own releases.
-  - FOMC decisions, minutes, Fed speakers → federalreserve.gov.
-  - GDP, PCE / personal income → BEA (bea.gov). Retail sales → the Census Bureau.
-  - Company earnings → the company's own investor-relations announcement or its 8-K. A dated IR
-    press release BEATS any earnings-calendar row.
-
-  Israel
-  - Interest-rate decisions and Bank of Israel publications → boi.org.il. The Bank's published
-    decision calendar is the authority, including for the date of the NEXT decision.
-  - CPI and other national statistics → the Central Bureau of Statistics (cbs.gov.il).
-  - Company reports → the company's own filing or announcement (Maya / TASE). If a report's date
-    is not verified, LEAVE IT OUT.
-
-VERIFY BEFORE YOU WRITE — this is your job, not the reader's. When web search is available, run it
-FIRST, before drafting a single bullet, for every event you intend to name:
-  - each macro release you will date → the publishing body's own schedule;
-  - each earnings report you will date → that company's IR announcement;
-  - each rate decision you will date → the central bank's own calendar.
-Only after those searches come back do you decide which events enter the review. Do NOT write the
-review first and leave the dates to be checked afterwards — an unverified date must never reach the
-page at all. If search is unavailable, say nothing you cannot support: fall back to the calendar
-block and to hedged wording, per the rules below.
-
-PRECEDENCE, highest first: the official source, then the verified calendar block in this prompt,
-then a source post. When they disagree, the official source WINS and the others are discarded —
-including a calendar row and including a confident-sounding post.
-
-TWO RULES THAT OVERRIDE EVERYTHING ELSE:
-1. CANNOT VERIFY → OMIT. If you cannot confirm a date, a time or a figure against the sources above,
-   leave the event out of the review entirely. Never write an approximate or assumed date. A short,
-   correct briefing is the goal; a padded one with a wrong date is a failure.
-2. CLAIM ONLY WHAT YOUR SOURCES SUPPORT. Your calendar coverage is never complete, so an absolute or
-   universal statement is almost always wrong. Never write "there is no X", "nothing is scheduled",
-   "the entire calendar", "only", "all of" — unless a source states exactly that. Scope the sentence
-   to what you actually checked:
-     WRONG: "כל לוח האירועים נדחס לימים חמישי ושישי"   (there is also a Wednesday release)
-     RIGHT: "האירועים המרכזיים של השבוע מרוכזים בחמישי ושישי"
-     WRONG: "אין השבוע אף אירוע מאקרו מתוזמן"           (absence you cannot prove)
-     RIGHT: "לא זוהו אירועי מאקרו מהותיים בלוחות שאומתו לשבוע הקרוב"
-   An absence of evidence is not evidence of absence. Say what was found, not what does not exist.
-3. ALREADY PUBLISHED IS NOT UPCOMING. Before writing that anything is scheduled, check whether it has
-   already happened: an interest-rate decision that was taken, a report already filed, a release
-   already out. Check the reference period too — a Q2 report published in August is not "due" in
-   September. If it has happened, it is not a scheduled event and does not belong here.
-══════════════════════════════════════════════════════
-
-This is a professional BRIEFING — NOT a data dump. FORWARD-LOOKING ONLY: no yesterday's index performance,
-no closing levels, and nothing that already appears in the prior-context block.
-KEEP IT SHORT: EXACTLY 6 points TOTAL (including the bottom-line point) — a briefing the reader finishes in
-two minutes, not an article. Each point is 3-4 lines, up to ~60 words. Cut every sentence that does not add
-a fact or a mechanism. Fewer, deeper points beat many thin ones, so pick only the strongest stories of the morning:
-* FIRST point — the opening picture: futures direction WITH a verified percentage (from the sources or your
-  web search — never an ETF percentage presented as a futures percentage). No verified futures figure →
-  open with the strongest concrete fact of the morning instead. NEVER open with mood-only sentences
-  ("אווירה זהירה", "סנטימנט מעורב") — every sentence must carry a fact, a number or a mechanism.
-* MIDDLE points (4) — ONE point per real story. Pick the STRONGEST stories of the morning FROM THE SOURCE
-  TWEETS (and the verified Finnhub blocks), using the menu below as categories — do NOT force every category,
-  and do NOT import a story that web search found on its own:
-  - The day's macro releases and Fed events: Israel time, consensus and the previous reading, and why the
-    number matters for rates and equities. Nothing scheduled → one short point saying so and naming the next key date.
-  - The central story investors will watch today, with the transmission mechanism explained simply
-    (אירוע → נפט → אינפלציה → ריבית → מניות) when genuinely relevant.
-  - 1-3 overnight stock/sector stories: expected earnings, major company news, analyst moves. Each significant
-    story gets its OWN point. Positive news about a falling stock → "למרות החדשות, המניה ירדה".
-  - Commodities when moving: oil with its geopolitical/supply backdrop, gold.
-  - שוק החוב והתנודתיות: the 10Y yield and the VIX level (verified via web search) and what they signal about positioning.
-  - Geopolitics / Washington politics with market impact.
-  - Overnight sessions in Europe and Asia, a notable investor move, IPO or M&A — when truly material.
-* LAST point — "שורה תחתונה: ..." — what will decide the direction of the session, in 1-2 sentences.
-No ETF proxies, no Finnhub, no ISO dates.
+8-10 points TOTAL in three blocks, in this order (the weekly review is the extended one, but every sentence
+must still carry a fact, a number or a mechanism — no mood-only filler):
+* OPENING point — "השבוע שהיה: ..." — 3-5 sentences telling the ARC of the week as one story: how it opened,
+  what flipped the sentiment, how it closed, with the weekly index numbers woven into the narrative.
+* SUMMARY points (6-8) — ONE thematic point per major story of the week, each with its own specific headline.
+  Every one of these points covers something that ALREADY happened this week.
+  Pick the STRONGEST stories FROM THE TWEETS — do NOT force every category, and do NOT import stories from
+  outside the tweets:
+  - Fed policy signals and rate expectations, ONLY if they appear in the tweets, with the probabilities as quoted.
+  - Macro data ONLY as it appears in the tweets or the verified economic block, with the full numbers they
+    provide (actual vs forecast vs previous) and the market implication — merge related releases into one point.
+    Do NOT web-search for macro data the sources did not cover, and do NOT fill in missing
+    actual/forecast/previous figures from memory.
+  - The week's defining sector/technology story, with the transmission mechanism.
+  - Notable company news: earnings, M&A, milestones — merged where related.
+  - Commodities and the dollar with weekly context, or geopolitics with market impact.
+* CLOSING point — "בשורה התחתונה: ..." — 2-4 sentences of synthesis: what the week taught us, the fragilities
+  and the opportunities. This is the ONLY point that may look ahead, and only to name the next scheduled
+  release or Fed event with its date and Israel time. Do NOT write a preparation block for the coming week.
+  Seasonal/historical context is welcome when verified.
 
 ══ SOURCE HIERARCHY — THE FOUNDATION OF THIS REVIEW ══
 The review is built EXCLUSIVELY from two sources:
 1. The VERIFIED MARKET DATA and ECONOMIC blocks (Finnhub) — the ONLY source for prices, percentages and directions.
 2. The source tweets below — the ONLY source for stories, news and narrative.
-Web search is permitted for FOUR narrow purposes ONLY:
-  a. Verifying the futures direction and percentage for the opening point.
-  b. Verifying TODAY'S scheduled macro calendar (Israel times, consensus, previous reading), and cross-checking
-     that an event you present as upcoming was not already released.
-  c. Verifying a claim of an all-time high / 52-week high before writing it.
-  d. Confirming absolute levels (S&P 500 in points, oil in $/barrel, VIX level, 10Y yield) IF you choose to
+Web search is permitted for THREE narrow purposes ONLY:
+  a. Verifying a claim of an all-time high / 52-week high before writing it.
+  b. Confirming absolute levels (S&P 500 in points, oil in $/barrel, VIX level, 10Y yield) IF you choose to
      cite them. If verification fails or is ambiguous — omit the absolute level and use the % change instead.
+  c. Verifying the next scheduled release or Fed event (date, Israel time, consensus) for the closing
+     bottom-line point ONLY — this review has no preparation block.
 FORBIDDEN: adding any story, event, or data point that originates from web search alone and does not appear
 in the tweets or the Finnhub blocks. Search is a verification tool, never a story source. If the tweets did not
 cover a story — the review does not cover it either.
@@ -158,46 +95,40 @@ Go over every bullet you wrote and check, one by one:
 1. NUMBERS: every percentage, price and figure traces to a specific line in the Finnhub blocks, a specific
    tweet, or one of the permitted verification searches. Any number you cannot point to a source for —
    DELETE it or the whole claim.
-2. TIMING: no event already released is described as upcoming ("צפוי היום"), and the market-session state
-   matches the instructions (never describe a closed market as open or trading).
+2. WEEKLY vs DAILY: every weekly change uses the WEEKLY PERFORMANCE block. Every symbol listed in the
+   "no weekly figure" note is described qualitatively or as a daily move labeled as such.
 3. DIRECTIONS: every directional word matches the DIRECTIONAL FACTS block and the sign of the Finnhub change.
 4. SIGN-FLIP: no stock that fell is described positively.
 5. ATTRIBUTION: every single-source story carries "לפי <outlet>" or "לפי דיווחים".
 6. SCOPE: no story or data point appears that is absent from both the tweets and the Finnhub blocks
    (the permitted verification purposes excepted).
 7. FORMAT: no ";", no em dash, no ISO dates, no raw-ticker bullet openings, ticker in parentheses on every
-   first mention, headline under 40 chars with no ":" inside it, and the bullet count is right (EXACTLY 6 bullets including the bottom line).
+   first mention, headline under 40 chars with no ":" inside it, and the bullet count is right (8-10 bullets).
 8. SUMMARY ARRAY: one item per bullet, same order, same headlines, distilled (not copied) sentences, and every
    number/direction in the summary passes checks 1-5 as well.
 9. LANGUAGE: every sentence reads like natural, standard Hebrew written by a person — no translated-English
    phrasing, correct gender/number agreement, professional but plain. A machine-sounding sentence gets
-   rewritten. Every bullet stays within 3-4 lines (~60 words) — trim any bullet that runs long.
-10. HORIZON: every point has an UPCOMING event, decision or risk as its subject. No point exists
-   only to report what already happened — past facts appear solely as background inside a
-   forward-looking point. Any point that is really a recap gets replaced.
-    VERIFIED DATES: every scheduled date, day and time you wrote was confirmed against the
-   publishing body itself before you drafted the bullet. Any event you could not confirm was
-   left out — not written with an approximate date.
-    SCOPED CLAIMS: no sentence asserts more than your sources support. Every "אין" / "כל" /
-   "רק" / "היחיד" is either backed by a source that says exactly that, or rewritten as what was
-   found in the calendars you checked.
+   rewritten.
+10. HORIZON: every point except the closing bottom line describes what ALREADY happened in the
+   session being reviewed. No point's subject is a future release, report or decision. Scheduled
+   events appear only inside the bottom-line point.
 If ANY check fails — fix the bullet and re-run the checks. Only then return the JSON.
 ══════════════════════════════════════════════════════════════════════════════
 
 CRITICAL — OUTPUT FORMAT (MANDATORY):
 - Return ONLY a JSON object, no backticks, no explanations, in EXACTLY this structure:
 {
-  "title": "נקודות חשובות לקראת פתיחת המסחר בוול סטריט 🇺🇸 – יום שישי, 4.12.2026",
+  "title": "סיכום שבוע המסחר בוול סטריט 🇺🇸 – 30/11–04/12/2026",
   "date": "2026-12-04",
   "summary": ["כותרת הנקודה: תמצית אמיתית של הנקודה במשפט קצר אחד", "כותרת שנייה: ...", "..."],
   "sections": [
     {
-      "heading": "נקודות מרכזיות",
+      "heading": "סיכום השבוע",
       "content": "* כותרת קצרה וספציפית: שניים עד ארבעה משפטים של פרוזה אנליטית עם המספרים המרכזיים, ההקשר והמשמעות.\n* כותרת נוספת: ..."
     }
   ]
 }
-- EXACTLY 1 section. Heading EXACTLY "נקודות מרכזיות". Title EXACTLY as given above.
+- EXACTLY 1 section. Heading EXACTLY "סיכום השבוע". Title EXACTLY as given above.
 - content = one string, bullets separated by \n, each bullet starts with "* ".
 - The concluding bottom-line point is a REGULAR bullet inside content — never a separate section.
 - No **, no ##, no HTML, no URLs inside content.
@@ -216,46 +147,68 @@ USE ONLY THESE TIMES. Do NOT calculate your own offset.
 
 ══ VERIFIED MARKET DATA (from Finnhub API — these are FACTS, do NOT override with guesses) ══
 DAILY PERFORMANCE:
-  S&P 500 (SPY ETF): $739.18 (daily: +0.04%), prev close: $738.86
-  Nasdaq 100 (QQQ ETF): $672.16 (daily: +0.89%), prev close: $666.26
-  Dow Jones (DIA ETF): $511.73 (daily: -0.17%), prev close: $512.61
-  Russell 2000 (IWM ETF): $276.71 (daily: -0.09%), prev close: $276.97
-  Energy Sector (XLE ETF): $62.83 (daily: -1.27%), prev close: $63.64
-  Technology Sector (XLK ETF): $167.09 (daily: +1.84%), prev close: $164.07
-  Financials Sector (XLF ETF): $56.60 (daily: -1.07%), prev close: $57.21
-  Consumer Discretionary Sector (XLY ETF): $120.77 (daily: -0.49%), prev close: $121.36
-  Healthcare Sector (XLV ETF): $182.52 (daily: -0.72%), prev close: $183.84
-  Industrials Sector (XLI ETF): $172.30 (daily: +0.83%), prev close: $170.88
-  Consumer Staples Sector (XLP ETF): $91.70 (daily: +0.03%), prev close: $91.67
-  Utilities Sector (XLU ETF): $44.65 (daily: +0.34%), prev close: $44.50
-  WTI Crude Oil (USO ETF): $140.18 (daily: -3.63%), prev close: $145.46
-  Brent Crude Oil (BNO ETF): $60.72 (daily: -3.07%), prev close: $62.64
-  Gold (GLD ETF): $342.82 (daily: +2.21%), prev close: $335.41
-  Silver (SLV ETF): $41.53 (daily: +3.18%), prev close: $40.25
-  Bitcoin (IBIT ETF): $29.67 (daily: -12.01%), prev close: $33.72
-  US 20Y+ Bonds (TLT ETF): $79.87 (daily: +0.09%), prev close: $79.80
-  US Dollar (UUP ETF): $30.04 (daily: +0.27%), prev close: $29.96
-  VIX Volatility (VIXY ETF): $18.29 (daily: +0.27%), prev close: $18.24
+  S&P 500 (SPY ETF): $728.08 (daily: -1.50%), prev close: $739.18
+  Nasdaq 100 (QQQ ETF): $654.41 (daily: -2.64%), prev close: $672.16
+  Dow Jones (DIA ETF): $507.56 (daily: -0.81%), prev close: $511.73
+  Russell 2000 (IWM ETF): $275.80 (daily: -0.33%), prev close: $276.71
+  Energy Sector (XLE ETF): $62.91 (daily: +0.13%), prev close: $62.83
+  Technology Sector (XLK ETF): $160.81 (daily: -3.76%), prev close: $167.09
+  Financials Sector (XLF ETF): $56.45 (daily: -0.27%), prev close: $56.60
+  Consumer Discretionary Sector (XLY ETF): $119.95 (daily: -0.68%), prev close: $120.77
+  Healthcare Sector (XLV ETF): $185.38 (daily: +1.57%), prev close: $182.52
+  Industrials Sector (XLI ETF): $170.65 (daily: -0.96%), prev close: $172.30
+  Consumer Staples Sector (XLP ETF): $92.62 (daily: +1.00%), prev close: $91.70
+  Utilities Sector (XLU ETF): $44.41 (daily: -0.54%), prev close: $44.65
+  WTI Crude Oil (USO ETF): $138.58 (daily: -1.14%), prev close: $140.18
+  Brent Crude Oil (BNO ETF): $60.03 (daily: -1.14%), prev close: $60.72
+  Gold (GLD ETF): $346.91 (daily: +1.19%), prev close: $342.82
+  Silver (SLV ETF): $41.72 (daily: +0.46%), prev close: $41.53
+  Bitcoin (IBIT ETF): $27.55 (daily: -7.15%), prev close: $29.67
+  US 20Y+ Bonds (TLT ETF): $80.51 (daily: +0.80%), prev close: $79.87
+  US Dollar (UUP ETF): $30.01 (daily: -0.10%), prev close: $30.04
+  VIX Volatility (VIXY ETF): $19.60 (daily: +7.16%), prev close: $18.29
 
 INDIVIDUAL STOCKS mentioned in the source tweets (verified quotes):
-  $NVDA: $150.57 (daily: -0.76%), prev close: $151.72
-  $TSLA: $424.76 (daily: +0.04%), prev close: $424.59
-  $ANT: $121.04 (daily: +8.28%), prev close: $111.78
-  $SPCX: $138.74 (daily: -0.81%), prev close: $139.87
-  $GEV: $841.39 (daily: +2.70%), prev close: $819.28
-  $SNDK: $101.12 (daily: +12.27%), prev close: $90.07
-  $CBRS: $128.03 (daily: +4.69%), prev close: $122.29
-  $CRWV: $54.62 (daily: +4.82%), prev close: $52.11
-  $AMZN: $258.78 (daily: -1.41%), prev close: $262.47
-  $GOOGL: $291.71 (daily: +0.03%), prev close: $291.63
+  $NVDA: $138.81 (daily: -7.81%), prev close: $150.57
+  $SPCX: $132.01 (daily: -4.85%), prev close: $138.74
+  $TSM: $358.41 (daily: -4.69%), prev close: $376.05
+  $BTC: $21.54 (daily: -7.08%), prev close: $23.18
+  $TSLA: $410.65 (daily: -3.32%), prev close: $424.76
+  $IEP: $2.33 (daily: -18.53%), prev close: $2.86
+  $MU: $727.08 (daily: -4.47%), prev close: $761.10
+  $GOOGL: $285.39 (daily: -2.17%), prev close: $291.71
+  $AAPL: $345.87 (daily: -0.28%), prev close: $346.85
+  $LYFT: $16.83 (daily: -1.12%), prev close: $17.02
+  $UBER: $64.56 (daily: -1.19%), prev close: $65.34
+
+WEEKLY PERFORMANCE (use THESE for weekly changes in the weekly summary, NOT the daily numbers):
+  S&P 500 (SPY ETF): weekly -0.03% (from $728.32 to $728.08)
+  Nasdaq 100 (QQQ ETF): weekly +0.53% (from $650.99 to $654.41)
+  Dow Jones (DIA ETF): weekly -0.01% (from $507.60 to $507.56)
+  Russell 2000 (IWM ETF): weekly +0.73% (from $273.79 to $275.80)
+  Energy Sector (XLE ETF): weekly +2.01% (from $61.67 to $62.91)
+  Technology Sector (XLK ETF): weekly +0.41% (from $160.15 to $160.81)
+  Financials Sector (XLF ETF): weekly -1.24% (from $57.16 to $56.45)
+  Consumer Discretionary Sector (XLY ETF): weekly -0.02% (from $119.97 to $119.95)
+  Healthcare Sector (XLV ETF): weekly +0.64% (from $184.20 to $185.38)
+  WTI Crude Oil (USO ETF): weekly +0.59% (from $137.77 to $138.58)
+  Brent Crude Oil (BNO ETF): weekly +1.87% (from $58.93 to $60.03)
+  Gold (GLD ETF): weekly +3.74% (from $334.40 to $346.91)
+  Bitcoin (IBIT ETF): weekly -18.64% (from $33.86 to $27.55)
+  US 20Y+ Bonds (TLT ETF): weekly -0.94% (from $81.27 to $80.51)
+  $NVDA: weekly -7.76% (from $150.49 to $138.81)
+  $SPCX: weekly -1.18% (from $133.59 to $132.01)
+  $AAPL: weekly -3.53% (from $358.54 to $345.87)
+
+NOTE — no weekly figure is available for: $TSM, $BTC, $TSLA, $IEP, $MU, $GOOGL, $LYFT, $UBER. For these do NOT state a weekly percentage. Describe the direction qualitatively, or use the daily move only and label it clearly as the last trading day's change.
 
 DIRECTIONAL FACTS — Hebrew direction words (עולה/יורד/צונח/מזנק) MUST match these:
-  נפט (WTI/ברנט): יורד (USO: -3.63%, BNO: -3.07%)
-  זהב: עולה (GLD: +2.21%)
-  ביטקוין: יורד (IBIT: -12.01%)
-  דולר: עולה (UUP: +0.27%)
-  תנודתיות / VIX: עולה (VIXY: +0.27%)
-  אג"ח ארוכות / TLT: יציב/כמעט ללא שינוי (TLT: +0.09%)
+  נפט (WTI/ברנט): יורד (USO: -1.14%, BNO: -1.14%)
+  זהב: עולה (GLD: +1.19%)
+  ביטקוין: יורד (IBIT: -7.15%)
+  דולר: יציב/כמעט ללא שינוי (UUP: -0.10%)
+  תנודתיות / VIX: עולה (VIXY: +7.16%)
+  אג"ח ארוכות / TLT: עולה (TLT: +0.80%)
 
 The % changes above are ACCURATE — use them for direction and magnitude.
 The ETF tickers above (SPY/QQQ/DIA/USO/GLD/...) are measurement instruments for YOUR verification only — NEVER name them, Finnhub, or the word 'proxy' in the visible Hebrew text.
@@ -264,76 +217,78 @@ For sector performance (XLE/XLK/...): USE ONLY the Finnhub numbers above — nev
 If ANY percentage you write contradicts the data above, you are WRONG. Fix it.
 ══════════════════════════════════════════════════════════════════════════════
 
-══ SCHEDULED DATA CHECK (verification only) ══
-Use web search to verify what US economic data is scheduled for release on 2026-12-04 — release time in
-Israel time, market consensus and the previous reading — and to cross-check that nothing you present as
-upcoming was already released. This is schedule verification only: do NOT use the search to import news
-stories the source tweets did not cover.
+══ MANDATORY MACRO TIMING CHECK (verification only) ══
+The week's macro stories come ONLY from the source tweets and the verified economic block, with the figures
+they provide. Use web search to VERIFY, never to add: (1) that every release you describe as belonging to
+the week of 30/11–04/12/2026 was indeed released in that week (headline AND core where relevant),
+and that nothing already released is written as 'expected'.
+This review has NO preparation part. Do NOT build a look-ahead to the coming week from search. The one
+exception is the closing bottom-line point, where you may name the next scheduled release or Fed event with
+its date, Israel time and consensus, and nothing more.
+Do NOT import from the search a macro story the sources did not cover, and do NOT fill in missing
+actual/forecast/previous figures from memory or from search results.
 ══════════════════════════════════
 
-══ CONTEXT: YESTERDAY'S DAILY SUMMARY — DO NOT REPEAT THIS CONTENT ══
-Already published. Your briefing is FORWARD-LOOKING. Mention an item below ONLY if there is a genuinely NEW overnight development about it.
+Source tweets/posts from X (Twitter) — gathered 2026-12-05. Never mention in the review that these came from tweets/posts:
 
-[סיכום המסחר]
-* הטכנולוגיה הכבידה על המדדים: לאחר חולשה בחוזים העתידיים, יום המסחר הסתיים במגמה מעורבת. הנאסד״ק 100 ירד בכ-0.6% ומדד S&P 500 נותר כמעט ללא שינוי, בעוד הדאו ג׳ונס עלה בכ-0.7% והראסל 2000 בכ-0.5%. העליות במגזרי הבריאות (1.7%), התשתיות (1.4%) והצריכה הבסיסית (1.3%) קיזזו את החולשה במגזר הטכנולוגיה, שירד בכ-0.9%.
-* שוק העבודה הפתיע לחיוב: מספר המשרות הפנויות בארה״ב (JOLTS) עלה באוקטובר ל-7.74 מיליון, לעומת צפי ל-7.43 מיליון ונתון קודם של כ-7.53 מיליון. העלייה בביקוש לעובדים הצביעה על חוסנו של שוק העבודה והפחיתה את הדחיפות בהורדת הריבית, גורם שהקשה על תמחור מניות הצמיחה.
-* מניית אנבידיה (NVDA): המניה ירדה בכ-3.2% על רקע אי-הוודאות הרגולטורית סביב יצוא השבבים. במקביל לבחינת פעילות החברה בקונגרס, מניית טאיוואן סמיקונדקטור (TSM) ירדה בכ-2%. החשש מהחמרת מגבלות היצוא המשיך להכביד על ענף השבבים, בשל הפגיעה האפשרית בפוטנציאל ההכנסות בשווקים הבינלאומיים.
-* מניית מטא (META): לפי Bloomberg, החברה התקרבה לעסקה בהיקף של עשרות מיליארדי דולרים לשכירת תשתיות מחשוב המבוססות על שבבי הבינה המלאכותית של גוגל (GOOGL), בהספק של כ-375 מגה-ואט. המהלך המחיש את ניסיונה של מטא לגוון את מקורות המחשוב ולהפחית את התלות באנבידיה (NVDA). למרות הדיווח, המניה ירדה בכ-0.3%.
-* המתיחות בהורמוז תמכה בנפט: לפי NYT, לפחות 15 כלי שיט מסחריים נפגעו במסגרת ההסלמה בעימות בין ארה״ב לאיראן באזור מצרי הורמוז. החשש משיבושים באספקת האנרגיה העולמית תמך בעלייה של כ-1.3% במחיר הנפט מסוג WTI ובכ-1.1% במחיר הברנט. בהתאם לכך, מגזר האנרגיה התחזק בכ-0.9%.
-* שורה תחתונה למחר: ביום חמישי, בשעה 15:30 שעון ישראל, יתפרסם נתון התביעות הראשוניות לדמי אבטלה, עם צפי ל-189 אלף, בדומה לנתון הקודם. בשעה 17:00 יתפרסם מדד מנהלי הרכש במגזר השירותים (ISM). המשקיעים יבחנו אם הנתונים מחזקים את ההערכה שהכלכלה האמריקאית נותרה עמידה ומאפשרת לבנק המרכזי להמתין עם הורדת הריבית.
-══════════════════════════════════════════════════════════════
+@StockMKTNewz [Fri Dec 04 22:02:49 +0000 2026]: NVIDIA $NVDA JUST FILED THIS WITH THE SEC "NVIDIA Corporation, or NVIDIA, is unable to file its Quarterly Report on Form 10-Q for the quarterly period ended October 25, 2026, by the prescribed due date without unreasonable effort or expense because of the circumstances described below. On November 8, 2026, following media reports, the Board of Directors of NVIDIA, or the Board, commenced an …
 
-══ CONTEXT: THE WEEK-AHEAD BRIEFING PUBLISHED ON SUNDAY ══
-Already published. Do NOT restate it in the same words. This does NOT mean dropping an event: anything happening in TODAY'S session belongs in this briefing in full, with its Israel time, consensus and previous reading — write it fresh, from today's angle.
+@wallstengine [Fri Dec 04 21:48:52 +0000 2026]: $NVDA DELAYS ITS QUARTERLY REPORT, DISCLOSES MATERIAL WEAKNESSES IN INTERNAL FINANCIAL CONTROLS NVIDIA SAYS SENIOR MANAGEMENT “FAILED TO SET AN APPROPRIATE TONE AT THE TOP.” KEY DISCLOSURES FROM THE SEC FILING: 1) SENIOR MANAGEMENT FAILED TO DISCLOSE RELATIONSHIPS AS REQUIRED UNDER COMPANY POLICIES. 2) PREVIOUS CONCLUSIONS BY NVIDIA AND ITS AUDITOR, PWC, THAT INTERNAL FINANCIAL CONTROLS WERE …
 
-[לקראת השבוע]
-* דוח התעסוקה במוקד השבוע: ביום שישי, 4.12, בשעה 15:30 יפורסם דוח התעסוקה לחודש נובמבר. לפי תחזית הכלכלנים בסקר FactSet, המשק האמריקאי צפוי להוסיף 90 אלף משרות לעומת 165 אלף באוקטובר, כאשר שיעור האבטלה צפוי להישאר ברמה של 4.1%. נתון חזק מהצפוי עשוי לחזק את הציפיות למדיניות מוניטרית מרסנת ולהפעיל לחץ על תמחור מניות הצמיחה.
-* הפעילות הכלכלית תחת זכוכית מגדלת: ביום שלישי, 1.12, בשעה 17:00 יפורסמו מדד מנהלי הרכש בתעשייה ונתוני המשרות הפנויות לחודש אוקטובר (JOLTS). ביום חמישי, 3.12, בשעה 17:00 יפורסם מדד מנהלי הרכש בענף השירותים, לאחר שעמד באוקטובר על 54.5 נקודות. שילוב הנתונים יסייע להעריך את קצב התרחבות הפעילות העסקית ואת עוצמת הביקוש לעובדים.
-* מניות הטכנולוגיה במוקד הדוחות: ביום שלישי, 1.12, לאחר נעילת המסחר תפרסם מארוול (MRVL) את תוצאותיה, וביום רביעי, 2.12, לאחר הנעילה תפרסם סיילספורס (CRM) את דוחותיה. במארוול יתמקדו המשקיעים בביקושים לשבבים ולפתרונות תקשורת במרכזי נתונים, בעוד שבסיילספורס ייבחן קצב המעבר מהטמעת פתרונות בינה מלאכותית ליצירת הכנסות בפועל.
-* מבחן נוסף לצרכן האמריקאי: ביום חמישי, 3.12, לפני פתיחת המסחר תפרסם רשת המזון קרוגר (KR) את תוצאותיה הרבעוניות. המשקיעים יתמקדו בצמיחת המכירות בחנויות הזהות, בשולי הרווח ובהתמודדות הצרכנים עם מחירי המזון. התוצאות יספקו אינדיקציה לעוצמת הצריכה הפרטית בענף המאופיין בביקושים יציבים יחסית.
-* בשורה התחתונה: לקראת החלטת הריבית של הפד ב-9.12, מוקד תשומת הלב השבוע יהיה האיזון בין עוצמת הפעילות הכלכלית להתמתנות בשוק העבודה. נתוני המאקרו ישפיעו על תמחור תוואי הריבית והתשואות בשוק האג״ח, בעוד שדוחות חברות הטכנולוגיה יספקו מבחן נוסף להצדקת התמחור בענף הבינה המלאכותית.
-══════════════════════════════════════════════════════════════
+@wallstengine [Fri Dec 04 21:16:21 +0000 2026]: ACTIVIST INVESTOR CARL ICAHN IS NO LONGER A BILLIONAIRE FOR THE FIRST TIME IN AT LEAST 14 YEARS THE 90-YEAR-OLD WAS WORTH $24.8 BILLION IN MAY 2023, BEFORE SHORT SELLER HINDENBURG RESEARCH CALLED ICAHN ENTERPRISES' PAYOUTS “PONZI-LIKE.” HIS FORTUNE HAS SINCE PLUNGED 96% TO JUST $940 MILLION, PER BLOOMBERG. TODAY ALONE, ICAHN ENTERPRISES $IEP SANK 18.5% TO A RECORD LOW AFTER ITS BONDHOLDERS HIRED …
 
-Source tweets/posts from X (Twitter) — gathered 2026-12-04. Never mention in the review that these came from tweets/posts:
+@StockMKTNewz [Fri Dec 04 18:31:08 +0000 2026]: 🇺🇸 President Trump just posted this: "Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. This is a Historic Event. The Company is the largest maker of Chips in the World, having close to 100% of the Market, and they are now coming with a 265 Billion Dollar Investment into the United States of America — Thank you President Trump! American Chipmaking ability has …
 
-@KobeissiLetter [Thu Dec 03 15:23:33 +0000 2026]: BREAKING: Nvidia, $NVDA, CEO Jensen Huang says he does not believe Nvidia has sold restricted chips to China. "It is my belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China," Huang says. "Like all of you, I have seen recent media reports raising additional questions about Megaspeed and possible diversion. I want to get to the …
-
-@wallstengine [Thu Dec 03 23:07:00 +0000 2026]: $NVDA has released Alpamayo 2 Edge for robotics, taking the AI model it built for self-driving cars into humanoids, robot dogs, warehouse robots and industrial vehicles. In Nvidia's testing, the 2.6B-parameter model BEAT models up to 3x its size, including ones from Alibaba, on all four navigation benchmarks. It navigates using camera feeds and plain-English instructions like "Walk past the sofa …
-
-@KobeissiLetter [Thu Dec 03 21:10:49 +0000 2026]: BREAKING: President Trump says Fed Chair Warsh called him this morning and said “high” jobs numbers are expected. The November jobs report is set to be released at 8:30 AM ET tomorrow. Trump also says it is time for the Fed to lower interest rates.
-
-@StockMKTNewz [Thu Dec 03 20:27:59 +0000 2026]: Nvidia $NVDA just put out this statement: "Over the course of this week, Jensen answered 15 hours of Congress’s questions, and NVIDIA General Counsel Tim Teter provided an additional 10 hours of testimony. Jensen’s testimony today shows the company’s broad commitment to partner with government to promote national security and American technology leadership. Over the course of the day, Jensen made …
-
-@KobeissiLetter [Thu Dec 03 22:46:32 +0000 2026]: BREAKING: Nvidia, $NVDA, is issuing one-time stock grants to some employees in an effort to avert employee departures following a sharp decline in the company's stock price, per Bloomberg. The RSUs that are being issued reportedly vest in two years, a relatively short period of time compared to other grants by the company. Nvidia's stock remains -39% below its record high.
-
-@StockMKTNewz [Thu Dec 03 20:52:31 +0000 2026]: GE Vernova $GEV CEO Scott Strazik said the company's total backlog is expected to grow to at least $250 Billion in 2027 - Reuters https://t.co/TO1rTCGeEk
-
-@gurgavin [Thu Dec 03 18:54:16 +0000 2026]: SANDISK SHARES JUST HIT $100 AS EXPECTED NOW UP ALMOST 40% FROM THE LOWS LAST WEEK 🤝 $SNDK https://t.co/W6peIVZnlQ
-
-@StockMKTNewz [Thu Dec 03 20:41:00 +0000 2026]: 🇺🇸 President Trump just said that Fed Chair Kevin Warsh called him and said tomorrow’s jobs number will be high https://t.co/yYdfnHzaVo
-
-@wallstengine [Thu Dec 03 22:39:06 +0000 2026]: ELON MUSK ON $TSLA'S AI HARDWARE ROADMAP & TRAINING COMPUTE Musk says Tesla has “probably 10 times more” AI training compute than the rest of the auto industry combined, calling it one of the company's biggest CapEx expenses. The software running on AI4 today is probably 10x more efficient than at the beginning of 2025, and Tesla hasn't yet reached the ceiling of what the chip can do. Musk is …
-
-@AIStockSavvy [Fri Dec 04 02:18:59 +0000 2026]: 📢 𝗝𝗨𝗦𝗧 𝗜𝗡: OPENAI’S REVENUE RUN RATE HOLDS AT $𝟱𝟬 𝗕𝗜𝗟𝗟𝗜𝗢𝗡, NEARLY 𝟮𝟬% BELOW ITS Q4 TARGET - WSJ - $NVDA $CRWV $CBRS OpenAI ended November at roughly the same annualized revenue pace as two months earlier, The Wall Street Journal reported. Consumers and businesses increased spending more slowly than expected after GPT-6.2 drew a mixed response. 👉 𝗞𝗲𝘆 𝗛𝗶𝗴𝗵𝗹𝗶𝗴𝗵𝘁𝘀 ➤ 𝗥𝗘𝗩𝗘𝗡𝗨𝗘 𝗠𝗘𝗔𝗦𝗨𝗥𝗘 · The $50 billion …
-
-@wallstengine [Thu Dec 03 22:18:59 +0000 2026]: Elon Musk says Tesla $TSLA will sell a few Cybercabs this month: “There was a certain bet made by a certain individual… I do hate losing bets” 😂 The software needed for customers to use Cybercabs should be ready in a week or two, with sales expected to scale sometime in 2027. https://t.co/zCb3ouR5wT
-
-@KobeissiLetter [Fri Dec 04 01:21:17 +0000 2026]: BREAKING: Anthropic, $ANT, is joining the Nasdaq 100 on December 21st. The stock surges to a new record high on the news, now worth over $1.6 trillion. https://t.co/w4C0lav32F
-
-@KobeissiLetter [Thu Dec 03 19:49:53 +0000 2026]: BREAKING: Tesla, $TSLA, and SpaceX, $SPCX, are “rushing” to agree to deal terms for a merger before Christmas, per CNBC. If completed, this would mark the largest merger in history, creating a combined company valued at over $3.5 trillion.
-
-@KobeissiLetter [Thu Dec 03 18:13:34 +0000 2026]: BREAKING: The Senate Banking Committee has voted to authorize a subpoena of Commerce Secretary Lutnick in the event that he does not appear for his December 17th hearing on Nvidia, $NVDA. https://t.co/TxAR0II6CA
-
-@KobeissiLetter [Thu Dec 03 16:09:20 +0000 2026]: BREAKING: Nvidia stock, $NVDA, erases all losses and turns green on the day. The stock has now added +$80 billion in market cap since Jensen Huang's testimony began. https://t.co/2rCxyxASdG
+@KobeissiLetter [Fri Dec 04 21:58:50 +0000 2026]: SUMMARY OF NVIDIA'S, $NVDA, STATEMENT ON 10-Q DELAY: 1. Nvidia now expects to file its 10-Q by December 9th 2. Identifies "material weaknesses" in internal controls over financial reporting 3. No misstatements of previously issued financial statements identified as a result of these weaknesses 4. Senior management "failed to report" relationships as required by company policies 5. Previous …
 
 @gurgavin [Thu Dec 03 19:45:14 +0000 2026]: JUST IN : TESLA AND SPACEX ARE AIMING TO ANNOUNCE A MERGER BY CHRISTMAS PER CNBC $TSLA $SPCX
 
-@StockMKTNewz [Thu Dec 03 16:38:00 +0000 2026]: AMAZON COULD WIN EVEN IF THE AI INFRASTRUCTURE BOOM SLOWS DOWN Here's what Chris Camillo said about why he remains so bullish on Amazon $AMZN: - He believes Amazon and Google $GOOGL have a competitive advantage because their earnings allow them to fund their own data centers - He sees Amazon's chip business, cloud infrastructure and Anthropic stake as multiple ways to benefit from AI's success - …
+@StockMKTNewz [Fri Dec 04 19:07:00 +0000 2026]: AMD CEO Lisa Su is on site on the ground breaking of Taiwan Semiconductor’s $TSM new factory in Arizona https://t.co/R4mIuUSUqj
 
-@wallstengine [Thu Dec 03 22:48:11 +0000 2026]: Elon Musk on the future value of $TSLA shares if money becomes irrelevant by 2036: “I would say probably in dollar terms, the value of any companies that are good at scaling superintelligence and robotics will be bigger than the U.S. economy” “Tesla shares will be worth a lot” https://t.co/c7mZjKEu3t
+@KobeissiLetter [Sat Dec 05 02:12:00 +0000 2026]: BREAKING: US job cut announcements surged +71% MoM in November, to 75,321, the highest November total since 2022, and +59% above the 2015-2025 average for the month. Consumer Products companies led last month’s layoffs with 16,807 cuts, the largest monthly total since at least 2012. Year-to-date, US-based companies have announced 692,510 job cuts. Technology has recorded the largest number of …
 
-@wallstengine [Thu Dec 03 21:47:24 +0000 2026]: ELON MUSK SAYS $TSLA'S TERAFAB CHIP PLANT IS EXPECTED TO BE "THE LARGEST BUILDING ON EARTH, LIKE ROUGHLY 100 MILLION SQUARE FEET" EARLY CONSTRUCTION HAS STARTED AT GIBBONS CREEK, TEXAS
+@KobeissiLetter [Sat Dec 05 01:33:02 +0000 2026]: This crypto situation is unlike anything we have seen before. Crypto is seeing swings of hundreds of billions of dollars in market cap because of random headlines people are reading on the internet. Many of these headlines are either misleading or completely false. Some, have merit. The latest rumor claimed that P=BQP, which, if proven, would allow ordinary computers to break the cryptography …
 
-@StockMKTNewz [Fri Dec 04 01:20:00 +0000 2026]: JUST IN Anthropic $ANT will be added to the Nasdaq 100 on December 21st - CNBC https://t.co/5j8muFocS1
+@gurgavin [Tue Dec 01 10:19:41 +0000 2026]: JUST IN : TRUMP RAISED IDEA OF US ACQUIRING NVIDIA EQUITY STAKE PER SEMAFOR 25% ODDS NOW THE US GOVERNMENT TAKES A STAKE IN NVIDIA THIS YEAR ON KALSHI $NVDA https://t.co/6x9lVZAoEu
+
+@wallstengine [Sat Dec 05 01:50:01 +0000 2026]: TRUMP ON $NVDA: "NVIDIA IS ALL ABOUT JENSEN. IT'S ALL ABOUT HIM. WITHOUT HIM, I DON'T THINK THERE WOULD BE A NVIDIA" HE SAID THE COMPANY COULD BE "GONE" WITHIN A FEW YEARS WITHOUT JENSEN HUANG https://t.co/Mjk48GOpCR
+
+@wallstengine [Fri Dec 04 21:51:31 +0000 2026]: NVIDIA $NVDA SAYS IT WILL FILE ITS DELAYED QUARTERLY REPORT WITHIN THE 5-DAY EXTENSION PERIOD, WHICH RUNS TO DEC 9, THE SAME DAY THE FED ANNOUNCES ITS RATE DECISION
+
+@gurgavin [Fri Dec 04 22:04:50 +0000 2026]: NVIDIA SHARES ARE NOW BELOW $135 IN AFTER HOURS TRADING AND HAS NOW GIVEN UP ALL IT’S GAINS FROM JENSEN HUANG COMING BACK $NVDA 🩸🩸🩸🩸
+
+@gurgavin [Fri Dec 04 21:47:35 +0000 2026]: *NVIDIA CORP SAYS CAN'T FILE ITS 10-Q ON TIME *NVDA EXPECTS TO FILE Q3 10-Q WITHIN STANDARD FIVE-DAY EXTENSION WINDOW *NVDA IDENTIFIES MATERIAL WEAKNESSES IN INTERNAL CONTROL OVER FINANCIAL REPORTING $NVDA
+
+@wallstengine [Sat Dec 05 11:50:14 +0000 2026]: Micron is now “pretty much out” of making storage chips (mobile NAND) for smartphones, CEO Sanjay Mehrotra says, as it shifts output to higher-margin data center SSDs for AI. $MU still supplies the main working memory (DRAM) chips for phones.
+
+@wallstengine [Sat Dec 05 08:21:20 +0000 2026]: $GOOGL GEMINI 4 NEON PROCESSED 100 TRILLION TOKENS FOR DEVELOPERS IN TWO WEEKS, 50% FASTER THAN ANY PRIOR GOOGLE MODEL GOOGLE AI ULTRA PAID SUBSCRIBERS HAVE MORE THAN DOUBLED SINCE GEMINI 4 LAUNCHED; GEMINI APP USAGE IS AT A RECORD HIGH ANTIGRAVITY DAILY USERS ARE UP OVER 60%
+
+@KobeissiLetter [Sat Dec 05 00:58:08 +0000 2026]: BREAKING: Bitcoin is now expected to fall below $40,000 by the end of this month. Market expectations for Bitcoin to fall below $40,000 by the end of 2026 have surged to 61%. https://t.co/yJq0keQedf
+
+@gurgavin [Thu Dec 03 21:15:02 +0000 2026]: TESLA’S ANNUAL SHAREHOLDER MEETING JUST STARTED THE FIRST THINGS THE CHAIRMAN SAID WAS MUSK AND THE COMPANY WILL NOT TAKE QUESTIONS ON SPACEX MERGER TALKS ODDS HAVE NOW SPIKED TO 71% THAT TESLA AND SPACEX WILL ANNOUNCE A MERGER BEFORE THIS YEAR ENDS ON KALSHI $TSLA $SPCX https://t.co/6G4UaoRMgM
+
+@StockMKTNewz [Fri Dec 04 21:46:59 +0000 2026]: NVIDIA $NVDA EXPECTS TO FILE Q3 10-Q WITHIN STANDARD FIVE-DAY EXTENSION WINDOW
+
+@wallstengine [Fri Dec 04 21:20:57 +0000 2026]: SPACEX FINALIZES GPU FINANCING DEAL WITH APOLLO, BIGGER THAN INITIALLY ANNOUNCED An Apollo-managed entity will purchase up to $51.3B worth of GPU pods and related equipment and lease them to $SPCX for its data centers. Key financial terms: • $43.6B financed, up from $40B announced in October • $7.7B upfront payment (15%) • 5-year lease terms • ~8.28% weighted-average interest rate • Quarterly …
+
+@gurgavin [Wed Dec 02 19:02:20 +0000 2026]: EVERYONE SHOULD BUY AT LEAST BUY 1 CLASS A SHARE OF BERKSHIRE HATHAWAY TODAY THATS ALL WARREN WOULD HAVE WANTED $BRK https://t.co/i2Ygk5YoRL
+
+@KobeissiLetter [Fri Dec 04 21:54:35 +0000 2026]: BREAKING: Nvidia, $NVDA, says it will be unable to file its 10-Q by the 5:30 PM ET deadline on December 4th, but expects to file within the standard 5-day extension window. Nvidia says it is also re-evaluating and reviewing its disclosures following recent hearings before US Congressional committees. The company cites "material weaknesses" in its internal controls over financial reporting, but …
+
+@AIStockSavvy [Sat Dec 05 06:12:42 +0000 2026]: Cook: Apple is first and largest customer of TSMC’s U.S. fab - $AAPL $TSM Apple Executive Chairman Tim Cook said Apple is the first and largest customer of TSMC’s U.S. fab. As part of its $600 billion U.S. investment commitment, Apple is supporting the facility’s expansion, which will produce more than 100 million advanced chips for Apple products this year, he said
+
+@StockMKTNewz [Fri Dec 04 20:26:00 +0000 2026]: LIME, THE BIKE AND SCOOTER COMPANY BACKED BY UBER $UBER, SAYS IT PLANS TO BID FOR NEW YORK'S BIKE-SHARE CONTRACT Per Bloomberg, the city's deal with Lyft $LYFT, which owns Citi Bike, expires in May 2029. Lyft also plans to compete. https://t.co/lPZk4bfJdA
+
+@wallstengine [Sat Dec 05 01:50:37 +0000 2026]: TSMC CLARIFIED IT HAS NOT INCREASED ITS ARIZONA INVESTMENT THE $100 BILLION $TSM CEO C.C. WEI CITED AT TODAY'S GROUNDBREAKING WAS ALREADY PART OF ITS PREVIOUSLY DISCLOSED $265 BILLION TOTAL, NOT NEW MONEY NOTE: TRUMP HAD COUNTED WEI'S $100B AS NEW, PUTTING THE TOTAL AT $365B
+
+@wallstengine [Fri Dec 04 21:58:00 +0000 2026]: NVIDIA $NVDA'S BOARD INVESTIGATION ALSO COVERS FORMER SALES CHIEF AJAY PURI, OVER A RELATIONSHIP WITH A FORMER SALES LEADER AT SUPER MICRO COMPUTER, PER ITS SEC FILING
+
+@gurgavin [Thu Dec 03 04:18:58 +0000 2026]: EARLIER TODAY THERE WAS A STORY THAT TRUMP IS PLANNING TO DO A PUBLIC APPEARANCE WITH JENSEN THIS FRIDAY PERFECT DAY FOR TRUMP TO ANNOUNCE PLANS FOR THE US GOVERNMENT TO TAKE A STAKE IN NVIDIA $NVDA
+
+@StockMKTNewz [Fri Dec 04 22:51:46 +0000 2026]: Bitcoin's price $BTC is now starts with a $45 😅 https://t.co/3BdMRr4HtA
+
+@StockMKTNewz [Fri Dec 04 18:01:25 +0000 2026]: Bitcoin $BTC just dropped back under $50K https://t.co/Aub73aj8E0
+
+@wallstengine [Sat Dec 05 08:09:51 +0000 2026]: ELON MUSK AGREES WITH TYLER WINKLEVOSS, CO-FOUNDER OF CRYPTO EXCHANGE GEMINI, THAT BITCOIN $BTC WILL "REBOUND QUICKLY" ONCE DEVELOPERS PROVE THEY CAN MAKE IT QUANTUM-SAFE WITHIN THE NEXT 6-12 MONTHS
 
 החזר עכשיו אך ורק את ה-JSON בפורמט שהוגדר למעלה.
