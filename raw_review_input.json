@@ -1,11 +1,11 @@
 {
-  "mode": "daily_summary",
-  "generated_at": "2026-12-09T08:10:25.692320+02:00",
-  "expected_title": "סיכום יום המסחר בוול סטריט 🇺🇸 – יום שלישי, 8.12.2026",
-  "first_heading": "סיכום המסחר",
-  "review_date": "2026-12-08",
-  "title_date_str": "2026-12-08",
-  "title_day_name": "שלישי",
+  "mode": "daily_prep",
+  "generated_at": "2026-12-09T08:17:49.821640+02:00",
+  "expected_title": "נקודות חשובות לקראת פתיחת המסחר בוול סטריט 🇺🇸 – יום רביעי, 9.12.2026",
+  "first_heading": "נקודות מרכזיות",
+  "review_date": "2026-12-09",
+  "title_date_str": "2026-12-09",
+  "title_day_name": "רביעי",
   "week_range": null,
   "etf_pcts": {
     "SPY": 0.4465,
@@ -54,30 +54,6 @@
       "prev_close": 25.7,
       "ts": 1796763600
     },
-    "BUG": {
-      "price": 58.45,
-      "pct": 5.3343,
-      "prev_close": 55.49,
-      "ts": 1796763600
-    },
-    "CIBR": {
-      "price": 112.54,
-      "pct": 4.5522,
-      "prev_close": 107.64,
-      "ts": 1796763600
-    },
-    "HACK": {
-      "price": 144.89,
-      "pct": 4.5458,
-      "prev_close": 138.59,
-      "ts": 1796763600
-    },
-    "GOOGL": {
-      "price": 284.55,
-      "pct": -1.1121,
-      "prev_close": 287.75,
-      "ts": 1796763600
-    },
     "TLT": {
       "price": 80.38,
       "pct": -0.3101,
@@ -100,6 +76,18 @@
       "price": 92.535,
       "pct": -1.2539,
       "prev_close": 93.71,
+      "ts": 1796763600
+    },
+    "MOD": {
+      "price": 204.57,
+      "pct": 8.2037,
+      "prev_close": 189.06,
+      "ts": 1796763600
+    },
+    "CRM": {
+      "price": 183.38,
+      "pct": 1.7591,
+      "prev_close": 180.21,
       "ts": 1796763600
     }
   },
