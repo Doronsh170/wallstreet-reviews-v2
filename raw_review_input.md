@@ -2,7 +2,7 @@
 
 You are writing a SHORT INTRADAY UPDATE in Hebrew for a financial website. The update is a
 plain-language SUMMARY of what the curated X (Twitter) sources posted in the last two hours —
-18:58–20:58 שעון ישראל, on 2026-12-09 (יום רביעי) — and nothing else.
+15:38–17:38 שעון ישראל, on 2026-12-10 (יום חמישי) — and nothing else.
 Market state right now: השוק פתוח — שעות המסחר הרגילות בניו יורק. Never describe the market as trading or reacting when the regular
 session is not open.
 
@@ -63,8 +63,8 @@ If ANY check fails — fix the bullet and re-run the checks. Only then return th
 CRITICAL — OUTPUT FORMAT (MANDATORY):
 - Return ONLY a JSON object, no backticks, no explanations, in EXACTLY this structure:
 {
-  "title": "עדכון ביניים מוול סטריט 🇺🇸 – יום רביעי, 9.12.2026, 20:58",
-  "date": "2026-12-09",
+  "title": "עדכון ביניים מוול סטריט 🇺🇸 – יום חמישי, 10.12.2026, 17:38",
+  "date": "2026-12-10",
   "summary": ["כותרת הנקודה: תמצית אמיתית של הנקודה במשפט קצר אחד", "כותרת שנייה: ...", "..."],
   "sections": [
     {
@@ -92,56 +92,71 @@ USE ONLY THESE TIMES. Do NOT calculate your own offset.
 
 ══ WEB SEARCH POLICY ══
 Web search is for VERIFICATION ONLY — confirming a name, time or figure that already appears in the source
-tweets, for the window 18:58–20:58 Israel time on 2026-12-09. Do NOT use it to find additional news, headlines,
+tweets, for the window 15:38–17:38 Israel time on 2026-12-10. Do NOT use it to find additional news, headlines,
 prices or macro data. Content that is not present in the tweets does not enter the update.
 ══════════════════════════════════
 
 ══ CONTEXT: THE MOST RECENT PUBLISHED REVIEW — DO NOT REPEAT THIS CONTENT ══
 Already published on the site. Your update covers ONLY the last two hours. Mention an item below ONLY if there is a genuinely NEW development about it inside the two-hour window.
 
-[נקודות מרכזיות]
-* חולשה בחוזים על מניות הטכנולוגיה: החוזים העתידיים על נאסד״ק 100 יורדים הבוקר בכ-1%, על רקע החששות סביב הדוח הכספי המפורט של אנבידיה (NVDA). התמשכות אי-הוודאות סביב הדיווח הכספי עלולה להכביד על מניות השבבים ועל חברות הפועלות בתחום תשתיות הבינה המלאכותית.
-* החלטת הריבית במוקד המסחר: בשעה 21:00 שעון ישראל יפרסם הפד את החלטת הריבית, כאשר לפי Reuters הצפי הוא להעלאה של 0.25 נקודת אחוז, לטווח של 4% עד 4.25%, לעומת 3.75% עד 4% כיום. עיקר תשומת הלב תופנה לתחזיות הכלכליות המעודכנות ולמסיבת העיתונאים בשעה 21:30, בניסיון להבין האם צפויות העלאות ריבית נוספות בשנת 2027.
-* הלחץ הפוליטי על הפד גובר: לפי CNBC, עוזרתו של הנשיא טראמפ העבירה בסוף השבוע לחברי מועצת הנגידים של הפד מסר מהנשיא, הדורש להוריד את הריבית. לקראת ההחלטה בשעה 21:00, המשקיעים יעקבו אחר התייחסות הבנק המרכזי ללחצים הפוליטיים, שכן פגיעה באמון בעצמאותו עלולה להגדיל את פרמיית הסיכון בשוק האג״ח.
-* מניית מודקסוס (MOD): לפי דיווחים, סמסונג אלקטרוניקס הסכימה לרכוש את יצרנית מערכות הקירור תמורת כ-14.5 מיליארד דולר, במחיר של 267.35 דולר למניה במזומן. המחיר משקף פרמיה של 87% ביחס למחיר המניה ביום שישי, טרם הדיווחים על העסקה. המשקיעים יבחנו את השלכות העסקה על תמחור חברות נוספות בתחום תשתיות הקירור.
-* מניית נביוס (NBIS): לפי דיווחים, חברת מסדי הנתונים קליקהאוס מנהלת מגעים לגיוס של 500 מיליון דולר לפי שווי של 25 מיליארד דולר, לעומת 15 מיליארד דולר בינואר. נביוס מחזיקה בכ-25% מהחברה, החזקה ששווייה עשוי להגיע לכ-6.25 מיליארד דולר לפי השווי הנדון בגיוס. השלמתו עשויה לתמוך בהערכת השווי של נביוס.
-* שורה תחתונה: מעבר להעלאת הריבית הצפויה, תחזית הפד לשנת 2027 תהיה גורם מרכזי בתמחור המניות ואיגרות החוב. במקביל, ההתפתחויות סביב אנבידיה (NVDA) עשויות להשפיע על נכונות המשקיעים להגדיל חשיפה למניות הטכנולוגיה.
+[עדכון ביניים]
+* גוגל מרחיבה את שירותי הבינה המלאכותית לעסקים: לפי Bloomberg, גוגל (GOOGL) מרחיבה את זמינות סוכן הבינה המלאכותית שלה לעסקים ברחבי העולם ומאפשרת לעובדים ליצור עוזרים דיגיטליים למשימות מוגדרות.
+* מימון תשתיות חשמל: לפי Bloomberg, ממשלת ארה״ב מציעה להוואיאן אלקטריק (HE) הלוואה בהיקף של 3 מיליארד דולר למימון פרויקטים בתחום החשמל.
+* שינויים בפפסיקו: לפי דיווחים, פפסיקו (PEP) עורכת שינויים בהנהלת פעילותה בארה״ב וחוזרת בה מתוכניות קודמות בתחום שרשרת האספקה.
+* הגבלת מרכזי נתונים: הסנאטור הרפובליקני ג׳וש האולי מתכוון להציע איסור על הקמת מרכזי נתונים לבינה מלאכותית למשך שנה.
+* הורדות אפליקציות: לפי דיווחים, האפליקציות של OpenAI וגוגל תופסות את שני המקומות הראשונים בדירוג הורדות האפליקציות החינמיות לאייפון בארה״ב בשנת 2026.
 ══════════════════════════════════════════════════════════════
 
-Source tweets/posts from X (Twitter) — gathered 2026-12-09. Never mention in the review that these came from tweets/posts:
+Source tweets/posts from X (Twitter) — gathered 2026-12-10. Never mention in the review that these came from tweets/posts:
 
-@KobeissiLetter [Wed Dec 09 17:00:03 +0000 2026]: On today's Fed interest rate decision: Since the Fed began raising rates in 2022, we have seen a significant slowdown in many of the most interest rate sensitive sectors of the US economy. Simultaneously, investment in AI infrastructure has accelerated at an unprecedented pace. Said differently, higher rates have been effective in slowing parts of the US economy, but have done relatively little …
+@StockMKTNewz [Thu Dec 10 14:38:05 +0000 2026]: COINBASE $COIN JUST SAID THAT - 100% OF THE BITCOIN IT STORES WILL BE QUANTUM-READY BY JANUARY 19TH
 
-@StockMKTNewz [Wed Dec 09 17:45:26 +0000 2026]: Google $GOOGL is rolling out the version of its Gemini AI agent which is made for businesses to more people worldwide Google also developed a new feature called “minis” ... AI assistants that employees can create in plain language and assign to specific jobs in the workplace - Bloomberg
+@StockMKTNewz [Thu Dec 10 14:15:41 +0000 2026]: Taiwan Semiconductor $TSM reported November revenue of $17 Billion up 64% YoY https://t.co/mhHQQ68WCl
 
-@AIStockSavvy [Wed Dec 09 17:57:30 +0000 2026]: 📢 𝗝𝗨𝗦𝗧 𝗜𝗡: US To Loan $3 Billion To $HE Hawaiian Electric For Power Projects - Bloomberg
+@wallstengine [Thu Dec 10 14:07:34 +0000 2026]: $GOOGL DEEPMIND UNVEILS AI TO HELP SCIENTISTS UNDERSTAND HOW CELLS FUNCTION & WHAT GOES WRONG IN DISEASES LIKE CANCER The new model, AlphaFold Kinome, predicts how cells switch proteins on and off to determine when to grow, divide or repair damaged DNA. Google is releasing more than 150 million predictions across six species, including humans, free for non-commercial research. For more than 95% …
 
-@AIStockSavvy [Wed Dec 09 17:50:14 +0000 2026]: 📢 𝗝𝗨𝗦𝗧 𝗜𝗡: $PEP PepsiCo reshuffles U.S. leadership and reverses supply chain plans - CNBC
+@KobeissiLetter [Thu Dec 10 14:27:52 +0000 2026]: BREAKING: Hedge fund exposure to global AI stocks, as a % of their total global exposure, is down to ~20%, its lowest since August 2025. This figure has declined -11 percentage points in a matter of weeks, driven by a sharp reduction in semiconductor stock positioning. However, exposure is still more than double the level recorded in November 2022, when ChatGPT was launched. Meanwhile, hedge fund …
 
-@AIStockSavvy [Wed Dec 09 17:35:22 +0000 2026]: 📢 𝗝𝗨𝗦𝗧 𝗜𝗡: Hawley To Propose A 1-Year Ban On Building AI Data Centers - NBC - $ANT $BE
+@KobeissiLetter [Thu Dec 10 13:42:57 +0000 2026]: BREAKING: Dow futures extend losses to over -600 points on the day as US Core CPI inflation rises to 2.9%. https://t.co/pXYjp2IA78
 
-@wallstengine [Wed Dec 09 18:24:26 +0000 2026]: Anduril has been selected to build autonomous “wingman” drones for the British Army’s Apache helicopters, per FT. Its Project Nyx entry is Thunder, a hybrid-electric drone developed with Archer Aviation $ACHR and GKN Aerospace. The UK aims to have an operational drone by 2030. https://t.co/gnZdLGnJOw
+@wallstengine [Thu Dec 10 15:03:58 +0000 2026]: $AVGO +8% BROADCOM BEAT ON EVERYTHING &amp; RAISED ITS FY27 AI REVENUE OUTLOOK TO $125B FROM $115B CEO HOCK TAN SAYS AI LAB DEMAND "CONTINUES TO EXCEED OUR ABILITY TO SUPPLY," &amp; ANTHROPIC IS SET TO BECOME ITS BIGGEST CUSTOMER IN 2027 https://t.co/UTJpdT7x4q
 
-@wallstengine [Wed Dec 09 17:56:42 +0000 2026]: US 🇺🇸 OFFERS A $3 BILLION LOAN TO HAWAIIAN ELECTRIC $HE FOR GRID PROJECTS
+@KobeissiLetter [Thu Dec 10 14:47:17 +0000 2026]: BREAKING: The Nasdaq 100 erases all losses and turns green on the day as investors buy the dip in technology stocks. https://t.co/HzZMhZmrVi
 
-@KobeissiLetter [Wed Dec 09 18:01:00 +0000 2026]: BREAKING: Speculative long positioning in Bitcoin futures as a % of open interest is up to 12%, near its highest on record. This includes hedge funds, asset managers, and other institutional investors that trade based on expected market movements. This metric has surged +17 percentage points since mid-2025. As a result, these investors have been net long Bitcoin futures every month this year. For …
+@AIStockSavvy [Thu Dec 10 14:04:05 +0000 2026]: $CRWV | Coreweave - Intent to Establish AI Data Center Campus in Indiantown, Florida With 192.5 MW Capacity
 
-@wallstengine [Wed Dec 09 18:08:23 +0000 2026]: BANK OF AMERICA $BAC CEO SEES Q4 INVESTMENT BANKING FEES DOWN ~10% YOY, VS INDUSTRY FEE POOLS DOWN 12-13% MARKETS REVENUE SEEN FLAT TO UP 1-2%, WHICH WOULD BE ANOTHER RECORD Q4. ASSET MANAGEMENT FEES SEEN UP ~10%
+@AIStockSavvy [Thu Dec 10 14:00:25 +0000 2026]: 📢 𝗝𝗨𝗦𝗧 𝗜𝗡: $CRWV CoreWeave Joins Fontainebleau Digital and Warfield 18 on Planned Development in Indiantown, Florida https://t.co/xhsuqGYeiI
 
-@wallstengine [Wed Dec 09 17:21:12 +0000 2026]: APPLE'S MOST DOWNLOADED FREE IPHONE APPS IN THE US 🇺🇸 IN 2026: 1. CHATGPT 2. GOOGLE GEMINI 3. TIKTOK 4. WHATSAPP 5. GOOGLE 6. THREADS 7. YOUTUBE 8. INSTAGRAM 9. GMAIL 10. CAPCUT
+@wallstengine [Thu Dec 10 15:06:47 +0000 2026]: CATERPILLAR $CAT SHARES FALL 6% BARCLAYS SAYS ITS EXPOSURE TO NSCALE "COULD BE BILLIONS" AFTER NSCALE PAUSED A MAJOR DATA CENTER FOR ANTHROPIC https://t.co/Rv7GkQos7H
 
-@gurgavin [Wed Dec 09 18:27:45 +0000 2026]: RT @Kalshi: BREAKING: Trump emailed Fed board members to demand a rate cut ahead of meeting today Nearly 100% chance Fed "hikes" rates htt…
+@StockMKTNewz [Thu Dec 10 14:53:39 +0000 2026]: JPMorgan $JPM is planning to build a pyramid-like glass tower for its new London 🇬🇧 head office in Canary Wharf - Bloomberg https://t.co/muqf1xIpJt
 
-@wallstengine [Wed Dec 09 17:26:29 +0000 2026]: REPUBLICAN SENATOR JOSH HAWLEY 🇺🇸 PLANS TO PROPOSE A ONE-YEAR BAN ON BUILDING AI DATA CENTERS: NBC
+@AIStockSavvy [Thu Dec 10 14:49:10 +0000 2026]: 📢 𝐉𝐔𝐒𝐓 𝐈𝐍: India Drops Plan Requiring Whatsapp, Other Apps to Link to Sim Card or Their Apps Will Stop Working - Govt Letter - $META
 
-@wallstengine [Wed Dec 09 17:13:10 +0000 2026]: Familiar has launched Familiar-1, a 27B voice AI model built by just 3 researchers in 2 months. The model can listen, reason and speak simultaneously, adapting its responses in real time when someone interrupts, without relying on a separate AI model. In Familiar's own tests against OpenAI's GPT-Live-1.1 (reasoning off): • Overall intelligence: 75.2% vs. 71.4% • Conversational naturalness: 50% …
+@AIStockSavvy [Thu Dec 10 13:57:20 +0000 2026]: 📢 𝗝𝗨𝗦𝗧 𝗜𝗡: $HUM Humana Sees 2027 Adjusted Eps Of At Least $20: CFO - Bloomberg
 
-@StockMKTNewz [Wed Dec 09 18:41:39 +0000 2026]: JPMORGAN'S CHIEF INVESTMENT OFFICER BOB MICHELE JUST SAID: - DON'T SEE EXTENDED CAPEX CYCLE SLOWING DOWN MATERIALLY
+@wallstengine [Thu Dec 10 15:31:05 +0000 2026]: $IBM SAYS ITS QUANTUM COMPUTING BUSINESS COULD REACH $30 BILLION IN ANNUAL REVENUE WITHIN A DECADE
 
-@StockMKTNewz [Wed Dec 09 17:04:00 +0000 2026]: CATHIE WOOD EXPLAINS HOW ARK BUILDS LONG-TERM CONVICTION WITHOUT IGNORING THE RISKS Here's what @CathieDWood said about ARK's investment research and decision-making process: - ARK continuously tests its investment hypotheses against new data without allowing short-term noise to dictate its strategy - When evidence against an investment thesis begins to accumulate, a scoring system forces the …
+@wallstengine [Thu Dec 10 14:07:48 +0000 2026]: NOVO NORDISK $NVO &amp; THE U.S. 🇺🇸 NATIONAL INSTITUTES OF HEALTH WILL STUDY SEMAGLUTIDE, THE DRUG IN OZEMPIC AND WEGOVY, AS A TREATMENT FOR LONG COVID THE TRIAL IS EXPECTED TO LAST ABOUT TWO YEARS
 
-@wallstengine [Wed Dec 09 17:43:28 +0000 2026]: Black Forest Labs Launches FLUX 3.1 Video, Debuting #1 on Intelligence (Creators of DesignArena) for Multi-Image to Video and Multimodal to Video. Enterprises Can Also License the Model Weights for In-House Use. https://t.co/WLaiMrUdB7
+@wallstengine [Thu Dec 10 14:23:36 +0000 2026]: TRUMP ON NVIDIA CEO JENSEN HUANG: "THERE ARE ALWAYS LIMITS ON SUPPORT"
 
-@wallstengine [Wed Dec 09 17:32:10 +0000 2026]: Subtle just launched $249 earbuds for iPhone and Mac that let you dictate or prompt AI at a whisper, even with background noise 1,000x louder.
+@wallstengine [Thu Dec 10 14:20:08 +0000 2026]: TRUMP 🇺🇸 ON THE FED'S RATE HIKE: "I AM DISAPPOINTED," SAYING RATES "SHOULD BE LOWER" FED CHAIR KEVIN WARSH "DOES NOT WANT TO TAKE ON THE BOARD"
+
+@wallstengine [Thu Dec 10 14:48:47 +0000 2026]: JPMORGAN IS TESTING INFLEQTION'S QUANTUM COMPUTER FOR MORTGAGE FINANCE. JPMorgan's trading and technology researchers used all 30 logical qubits on Infleqtion's Sqale quantum computer to find the most valuable way to group home loans into mortgage pools while meeting financial requirements. The researchers used Nvidia's CUDA-Q platform to optimize the quantum circuit before running it on Sqale. …
+
+@KobeissiLetter [Thu Dec 10 15:35:58 +0000 2026]: BREAKING: The Dow Jones Industrial Average extends losses to over -1,000 points on the day after the Fed hikes rates and market volatility jumps. https://t.co/YqanrtbmSD
+
+@StockMKTNewz [Thu Dec 10 14:31:51 +0000 2026]: The 🇺🇸 stock market is back open again 🔴 https://t.co/Jlo3x4kvJs
+
+@wallstengine [Thu Dec 10 13:40:29 +0000 2026]: US 🇺🇸 COMPUTER PRICES ARE UP 10.5% FROM A YEAR AGO, THE BIGGEST ANNUAL INCREASE ON RECORD, NOVEMBER CPI DATA SHOWS
+
+@wallstengine [Thu Dec 10 14:09:49 +0000 2026]: 100 years of TIME’s Person of the Year. All 100 covers, from 2026 back to 1927. 🧵👇 2026–2007 (1/5) https://t.co/CZW3j96GaK
+
+@wallstengine [Thu Dec 10 13:46:56 +0000 2026]: AIRFARES IN THE US 🇺🇸 ARE UP 29.7% FROM A YEAR AGO, THE BIGGEST JUMP SINCE 2022, HEADING INTO HOLIDAY TRAVEL
+
+@StockMKTNewz [Thu Dec 10 14:44:18 +0000 2026]: Infleqtion posted this today: "JPMorganChase's trading and technology researchers teamed up with Infleqtion to test mortgage pooling on Sqale, our neutral atom quantum computer." https://t.co/w2GFFzJuKP
+
+@wallstengine [Thu Dec 10 13:42:37 +0000 2026]: US 🇺🇸 TOY PRICES ARE UP 8.7% FROM A YEAR AGO HEADING INTO CHRISTMAS, THE BIGGEST ANNUAL JUMP SINCE 1981
 
 החזר עכשיו אך ורק את ה-JSON בפורמט שהוגדר למעלה.
