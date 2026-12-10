@@ -416,3 +416,28 @@ def test_strip_non_price_context_keeps_price_phrases():
     oil = pr.DIRECTION_ASSETS["oil"]["terms"]
     assert "הנפט ירד" in pr.strip_non_price_context("הביקוש ירד והנפט ירד", oil)
     assert "הזהב" not in pr.strip_non_price_context("משקלו של הזהב בתיקים ירד", terms)
+
+
+# ── Hedge check ──────────────────────────────────────────────────
+
+def test_hedge_check_strips_generic_hedge_from_summary():
+    result = make_result("* א: ב", summary=["השקה חדשה: לפי דיווחים, החברה תשיק מוצר.",
+                                            "מיזוג: החברה, לפי הדיווחים, בוחנת מיזוג.",
+                                            "ריבית: לפי דיווח ב-WSJ הפד ישקול הורדה."])
+    out = pr.hedge_check(result)["summary"]
+    assert out[0] == "השקה חדשה: החברה תשיק מוצר."
+    assert out[1] == "מיזוג: החברה בוחנת מיזוג."
+    assert out[2] == "ריבית: לפי דיווח ב-WSJ הפד ישקול הורדה."
+
+
+def test_hedge_check_fails_on_too_many_hedged_bullets():
+    content = "\n".join(f"* נושא {i}: לפי דיווחים, משהו קרה." for i in range(4))
+    with pytest.raises(ValueError):
+        pr.hedge_check(make_result(content))
+
+
+def test_hedge_check_allows_few_hedges_and_named_outlets():
+    content = "\n".join(["* א: לפי דיווחים, משהו קרה.", "* ב: נמסר כי משהו קרה.",
+                         "* ג: לפי Bloomberg משהו קרה.", "* ד: לפי דיווח ב-NYT משהו קרה.",
+                         "* ה: החברה הודיעה על רכישה."])
+    pr.hedge_check(make_result(content))

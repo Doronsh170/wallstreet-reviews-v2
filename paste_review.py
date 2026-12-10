@@ -907,6 +907,40 @@ def hard_content_validation(result: Dict[str, Any], min_bullets: int = 5) -> Non
         raise ValueError(f"רק {len(bullets)} בולטים בסקירה — נדרשים לפחות {min_bullets}. בקש מהצ'אט סקירה מלאה יותר.")
 
 
+# Generic hedges. "לפי דיווח ב-NYT" names an outlet and is not counted.
+HEDGE_RE = re.compile(r'(?:לפי|על[\s-]פי)\s+(?:ה)?דיווח(?:ים)?(?!\s*ב)|נמסר\s+כי|מדווח\s+כי')
+SUMMARY_HEDGE_RE = re.compile(r',?\s*(?:לפי|על[\s-]פי)\s+(?:ה)?דיווח(?:ים)?(?!\s*ב)\s*,?')
+MAX_HEDGED_BULLETS = 3
+
+
+def hedge_check(result: Dict[str, Any]) -> Dict[str, Any]:
+    """Keeps generic hedges rare. The summary never carries one (auto-stripped),
+    and a review with more than MAX_HEDGED_BULLETS hedged bullets fails."""
+    summ = result.get("summary")
+    if isinstance(summ, list):
+        cleaned = []
+        for item in summ:
+            if isinstance(item, str) and SUMMARY_HEDGE_RE.search(item):
+                item = SUMMARY_HEDGE_RE.sub(" ", item)
+                item = re.sub(r"\s{2,}", " ", item)
+                item = re.sub(r"\s+([,.])", r"\1", item).strip()
+                print("  ✅ Hedge: removed generic hedge from summary item")
+            cleaned.append(item)
+        result["summary"] = cleaned
+    content = result["sections"][0].get("content", "")
+    bullets = [l for l in str(content).split("\n") if l.strip().startswith("* ")]
+    hedged = [b for b in bullets if HEDGE_RE.search(b)]
+    if len(hedged) > MAX_HEDGED_BULLETS:
+        raise ValueError(
+            f"{len(hedged)} בולטים עם הסתייגות כללית (\"לפי דיווחים\" וכדומה), המקסימום {MAX_HEDGED_BULLETS}. "
+            f"כתוב כעובדה את מה שהמקור מציג כעובדה, השאר הסתייגות רק כשהמקור עצמו מסתייג, "
+            f"וכשהמקור מצטט כלי תקשורת כתוב את שמו."
+        )
+    if hedged:
+        print(f"  ✅ Hedge: {len(hedged)} hedged bullet(s), within the limit of {MAX_HEDGED_BULLETS}")
+    return result
+
+
 def bullet_length_check(result: Dict[str, Any], mode: str) -> None:
     """Enforces the signature length so a bloated review never publishes:
     daily reviews are EXACTLY 6 bullets with a hard per-bullet word cap,
@@ -1037,6 +1071,7 @@ def main() -> None:
 
     print("── Final validation ──")
     hard_content_validation(result, MIN_BULLETS.get(mode, 5))
+    result = hedge_check(result)
     bullet_length_check(result, mode)
     print("  ✅ Validation passed")
 

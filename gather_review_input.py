@@ -1456,8 +1456,8 @@ def get_self_verification(mode: str) -> str:
 2. SCOPE: no story, price, index level or data point appears that is absent from the source posts{carve_out}.
 3. DIRECTIONS: every directional claim (עלה/ירד/זינק/צנח) is stated by a source post — you did not determine
    any direction or magnitude yourself.
-4. ATTRIBUTION: a story a source reports citing a news outlet keeps "לפי <outlet>". A story appearing in only
-   ONE source post with no outlet attribution carries "לפי דיווחים" — never stated as an established fact.
+4. ATTRIBUTION: an outlet the source cites is named ("לפי <outlet>"). A hedge appears ONLY where the source
+   itself hedges (reportedly / sources say / in talks), at most 3 hedged bullets, none in the summary array.
 5. FORMAT: no ";", no em dash, no ISO dates, no raw-ticker bullet openings, and the bullet count fits the
    instructions above ({count_note}).
 6. SUMMARY ARRAY: one item per bullet, same order, same headlines, distilled (not copied) sentences, and every
@@ -1481,7 +1481,8 @@ def get_self_verification(mode: str) -> str:
 {timing_check}
 3. DIRECTIONS: every directional word matches the DIRECTIONAL FACTS block and the sign of the Finnhub change.
 4. SIGN-FLIP: no stock that fell is described positively.
-5. ATTRIBUTION: every single-source story carries "לפי <outlet>" or "לפי דיווחים".
+5. ATTRIBUTION: an outlet the source cites is named ("לפי <outlet>"). A hedge appears ONLY where the source
+   itself hedges, at most 3 hedged bullets, none in the summary array.
 6. SCOPE: no story or data point appears that is absent from both the tweets and the Finnhub blocks
    (the permitted verification purposes excepted).
 7. FORMAT: no ";", no em dash, no ISO dates, no raw-ticker bullet openings, ticker in parentheses on every
@@ -1507,7 +1508,7 @@ SHARED_RULES = """Rules:
 - No buy/sell recommendations, no price targets of your own, no "כדאי לקנות/למכור".
 - EVERY number must come from: (1) the verified Finnhub data above, (2) a specific tweet, or (3) one of the PERMITTED verification searches listed in the SOURCE HIERARCHY block. NEVER invent, estimate, or recall numbers from memory or from general knowledge. When in doubt, omit the number and keep the story, or omit the point entirely.
 - If a tweet contradicts the Finnhub data, the Finnhub data is correct.
-- SINGLE-SOURCE ATTRIBUTION: a story reported in the tweets citing a news outlet (WSJ, NYT, FT, Axios, Reuters) keeps that attribution in Hebrew: "לפי WSJ", "לפי דיווח ב-NYT". A story appearing in only ONE tweet with no outlet attribution is written with a hedge: "לפי דיווחים" — never as an established fact.
+- ATTRIBUTION (hedge sparingly): state as fact what the source presents as fact (a company announcement, a released report or figure, a stock move, an official statement). Add a hedge ONLY when the source itself hedges ("reportedly", "sources say", "is said to", "in talks", "rumor"). When the source cites a news outlet, name it ("לפי Bloomberg", "לפי WSJ") instead of a generic hedge. Vary the hedge wording ("על פי הדיווח", "נמסר כי"), at most ONE hedge per bullet, at most 3 hedged bullets in the whole review, and NEVER a hedge in the summary array.
 - Directional words (צונח/יורד/מזנק/עולה) are factual claims — they MUST match the DIRECTIONAL FACTS block.
 - Sector percentages (XLE/XLK/...) — ONLY from the Finnhub data. Missing sector → omit.
 - Never claim an all-time high (שיא כל הזמנים) or 52-week high without web-search verification or an explicit tweet stating it. A tweet-sourced high keeps its scope exactly: 52-week high ≠ all-time high.
@@ -1567,7 +1568,7 @@ INTRADAY_RULES = """Rules:
 - No buy/sell recommendations, no price targets, no "כדאי לקנות/למכור".
 - Attribution: Claude→Anthropic, ChatGPT→OpenAI, Gemini→Google. Donald Trump is the CURRENT US President — never "לשעבר".
 - No URLs, no Markdown links, no source domains in brackets. Attribution style: לפי Reuters / לפי Bloomberg only, and only when the tweet itself cites them.
-- SINGLE-SOURCE ATTRIBUTION: a story appearing in only ONE source post with no outlet attribution is written with a hedge: "לפי דיווחים" — never as an established fact.
+- ATTRIBUTION (hedge sparingly): state as fact what the source presents as fact (a company announcement, a released report or figure, a stock move, an official statement). Add a hedge ONLY when the source itself hedges ("reportedly", "sources say", "is said to", "in talks", "rumor"). When the source cites a news outlet, name it ("לפי Bloomberg", "לפי WSJ") instead of a generic hedge. Vary the hedge wording ("על פי הדיווח", "נמסר כי"), at most ONE hedge per bullet, at most 3 hedged bullets in the whole review, and NEVER a hedge in the summary array.
 - Dates in visible text: Israeli format ONLY, e.g. "יום שני, 6.7.2026". NEVER write an ISO date (2026-07-06) inside the title or the bullets.
 - NEVER use the ";" character anywhere. Use a comma or start a new sentence instead.
 - NEVER use an em dash / double hyphen ("—" or "--") as a clause separator. Use a comma, a colon, or start a new sentence instead.
@@ -1585,7 +1586,7 @@ ISRAEL_WEEKLY_RULES = """Rules:
 - No buy/sell recommendations, no price targets, no "כדאי לקנות/למכור".
 - Attribution: Claude→Anthropic, ChatGPT→OpenAI, Gemini→Google. Donald Trump is the CURRENT US President — never "לשעבר".
 - No URLs, no Markdown links, no source domains in brackets. Attribution style: לפי Reuters / לפי Bloomberg only, and only when a source itself cites them.
-- SINGLE-SOURCE ATTRIBUTION: a story appearing in only ONE source post with no outlet attribution is written with a hedge: "לפי דיווחים" — never as an established fact.
+- ATTRIBUTION (hedge sparingly): state as fact what the source presents as fact (a company announcement, a released report or figure, a stock move, an official statement). Add a hedge ONLY when the source itself hedges ("reportedly", "sources say", "is said to", "in talks", "rumor"). When the source cites a news outlet, name it ("לפי Bloomberg", "לפי WSJ") instead of a generic hedge. Vary the hedge wording ("על פי הדיווח", "נמסר כי"), at most ONE hedge per bullet, at most 3 hedged bullets in the whole review, and NEVER a hedge in the summary array.
 - Dates in visible text: Israeli format ONLY, e.g. "יום שני, 6.7.2026". NEVER write an ISO date (2026-07-06) inside the title or the bullets.
 - NEVER use the ";" character anywhere. Use a comma or start a new sentence instead.
 - NEVER use an em dash / double hyphen ("—" or "--") as a clause separator. Use a comma, a colon, or start a new sentence instead.
