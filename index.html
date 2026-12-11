@@ -116,6 +116,8 @@ ul.bullets li b.lead{font-weight:700;color:var(--ink)}
 .actions button:hover{border-color:var(--desk)}
 .actions button:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
 .actions .primary{background:var(--desk);border-color:var(--desk);color:#fff;font-weight:700}
+.pdf-status{flex-basis:100%;font-size:14px;color:var(--ink-soft)}
+.pdf-status a{color:var(--desk);font-weight:700}
 
 /* ── Quick summary panel ── */
 .summary{border:1px solid var(--line);background:var(--desk-soft);border-radius:12px;padding:14px 18px;margin-top:16px}
@@ -214,7 +216,7 @@ ul.bullets li b.lead{font-weight:700;color:var(--ink)}
 @media print{
   .tabs,.actions,.status,.updated,.reveal,.modal-backdrop{display:none!important}
   /* The full review is collapsed on screen but must always print in full. */
-  #fullReview{display:block!important}
+  #fullReview, #fullReview[hidden]{display:block!important}
   body{background:#fff;font-size:14.5px}
   .card{box-shadow:none;border:none;padding:0}
   .masthead{padding-top:0}
@@ -320,6 +322,7 @@ body{font-size:16px}
   </div>
 </div>
 
+<script src="review-pdf.js" defer></script>
 <script>
 const DATA_PATH = 'data.json';
 /* Canonical public address of the site. Share links must always use this —
@@ -460,10 +463,76 @@ function renderReview(review, key){
     html += `<div class="empty"><h3>הסקירה ריקה</h3></div>`;
   }
   html += `<div class="actions">
-      <button class="primary" onclick="window.print()">שמירה ל-PDF</button>
+      <button class="primary" type="button" onclick="saveReviewPdf(this)">שמירה ל-PDF</button>
       <button onclick="shareWhatsApp()">שליחה בווטסאפ</button>
+      <div class="pdf-status" role="status" hidden>
+        <a class="pdf-link" target="_blank" rel="noopener" hidden>פתיחת PDF</a>
+        <span class="pdf-message"></span>
+      </div>
     </div>`;
   return html;
+}
+
+let reviewPdfUrl = null;
+
+async function saveReviewPdf(button){
+  const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if(!isIOS){
+    window.print();
+    return;
+  }
+
+  const review = currentReview;
+  if(!review) return;
+  const actions = button.parentElement;
+  const status = actions.querySelector('.pdf-status');
+  const link = status.querySelector('.pdf-link');
+  const message = status.querySelector('.pdf-message');
+  status.hidden = true;
+  link.hidden = true;
+  message.textContent = '';
+  button.disabled = true;
+
+  try{
+    const kind = LABELS[currentReviewKey].he;
+    const title = stripCtl(review.title || kind);
+    const filename = ['review', currentReviewKey, review.date].filter(Boolean).join('-') + '.pdf';
+    const summary = summariesOf(review).map(({label, text}) => label ? label + ': ' + text : text);
+    const pdf = createReviewPdf({
+      kind, title, filename,
+      date: review.date ? 'סקירה לתאריך: ' + fmtDate(review.date) : '',
+      summary,
+      bullets: bulletsOf(review),
+      disclaimer: document.querySelector('.footer .disclaimer').textContent.trim()
+    });
+
+    // Keep sharing in the tap handler so Safari can open the native share sheet.
+    const shareData = {files: [pdf]};
+    try{
+      if(navigator.share && navigator.canShare?.(shareData)){
+        await navigator.share(shareData);
+        return;
+      }
+    }catch(error){
+      if(error.name === 'AbortError') return;
+    }
+
+    if(!button.isConnected) return;
+    if(reviewPdfUrl) URL.revokeObjectURL(reviewPdfUrl);
+    reviewPdfUrl = URL.createObjectURL(pdf);
+    link.href = reviewPdfUrl;
+    link.hidden = false;
+    status.hidden = false;
+    message.textContent = 'לאחר הפתיחה אפשר לבחור ״שמירה בקבצים״ דרך תפריט השיתוף.';
+    link.focus();
+  }catch(error){
+    console.error('Review PDF generation failed', error);
+    status.hidden = false;
+    message.textContent = 'יצירת ה־PDF נכשלה. אפשר לנסות שוב.';
+  }finally{
+    button.disabled = false;
+  }
 }
 
 function toggleFullReview(btn){
