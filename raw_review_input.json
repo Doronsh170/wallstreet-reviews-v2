@@ -1,11 +1,11 @@
 {
-  "mode": "daily_summary",
-  "generated_at": "2026-12-11T00:44:18.862142+02:00",
-  "expected_title": "סיכום יום המסחר בוול סטריט 🇺🇸 – יום חמישי, 10.12.2026",
-  "first_heading": "סיכום המסחר",
-  "review_date": "2026-12-10",
-  "title_date_str": "2026-12-10",
-  "title_day_name": "חמישי",
+  "mode": "daily_prep",
+  "generated_at": "2026-12-11T11:26:11.150032+02:00",
+  "expected_title": "נקודות חשובות לקראת פתיחת המסחר בוול סטריט 🇺🇸 – יום שישי, 11.12.2026",
+  "first_heading": "נקודות מרכזיות",
+  "review_date": "2026-12-11",
+  "title_date_str": "2026-12-11",
+  "title_day_name": "שישי",
   "week_range": null,
   "etf_pcts": {
     "SPY": -2.932,
@@ -42,28 +42,10 @@
       "prev_close": 188.41,
       "ts": 1796936400
     },
-    "COST": {
-      "price": 1066.32,
-      "pct": -1.3808,
-      "prev_close": 1081.25,
-      "ts": 1796936400
-    },
-    "ANT": {
-      "price": 116.2,
-      "pct": -1.9161,
-      "prev_close": 118.47,
-      "ts": 1796936400
-    },
-    "AVGO": {
-      "price": 322.66,
-      "pct": 1.9882,
-      "prev_close": 316.37,
-      "ts": 1796936400
-    },
-    "META": {
-      "price": 649.34,
-      "pct": -0.281,
-      "prev_close": 651.17,
+    "HOOD": {
+      "price": 69.2,
+      "pct": -6.9267,
+      "prev_close": 74.35,
       "ts": 1796936400
     },
     "KR": {
@@ -78,16 +60,46 @@
       "prev_close": 176.53,
       "ts": 1796936400
     },
-    "GOOGL": {
-      "price": 271.98,
-      "pct": -3.7375,
-      "prev_close": 282.54,
+    "COST": {
+      "price": 1066.32,
+      "pct": -1.3808,
+      "prev_close": 1081.25,
       "ts": 1796936400
     },
-    "SPCX": {
-      "price": 139.22,
-      "pct": 0.8987,
-      "prev_close": 137.98,
+    "PFG": {
+      "price": 98.11,
+      "pct": -8.7094,
+      "prev_close": 107.47,
+      "ts": 1796936400
+    },
+    "LAES": {
+      "price": 3.39,
+      "pct": 10.7843,
+      "prev_close": 3.06,
+      "ts": 1796936400
+    },
+    "PL": {
+      "price": 12.36,
+      "pct": 4.5685,
+      "prev_close": 11.82,
+      "ts": 1796936400
+    },
+    "GME": {
+      "price": 25.23,
+      "pct": -0.3948,
+      "prev_close": 25.33,
+      "ts": 1796936400
+    },
+    "RH": {
+      "price": 83.29,
+      "pct": -7.3423,
+      "prev_close": 89.89,
+      "ts": 1796936400
+    },
+    "TSLA": {
+      "price": 347.87,
+      "pct": -0.3295,
+      "prev_close": 349.02,
       "ts": 1796936400
     }
   },
