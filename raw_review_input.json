@@ -1,108 +1,14 @@
 {
-  "mode": "weekly_summary",
-  "generated_at": "2026-12-12T09:38:32.155364+02:00",
-  "expected_title": "סיכום שבוע המסחר בוול סטריט 🇺🇸 – 07/12–11/12/2026",
-  "first_heading": "סיכום השבוע",
-  "review_date": "2026-12-11",
-  "title_date_str": "2026-12-12",
-  "title_day_name": "שבת",
-  "week_range": "07/12–11/12/2026",
-  "etf_pcts": {
-    "SPY": 0.2544,
-    "QQQ": 1.2599,
-    "DIA": -0.2787,
-    "IWM": -0.3332,
-    "XLE": -4.8066,
-    "XLK": 1.2127,
-    "XLF": -0.6585,
-    "XLY": 0.7957,
-    "XLV": -0.1002,
-    "XLI": 0.6586,
-    "XLP": -0.7007,
-    "XLU": -2.4953,
-    "USO": -5.472,
-    "BNO": -5.6331,
-    "GLD": 0.7837,
-    "SLV": 0.1273,
-    "IBIT": -1.7754,
-    "TLT": 0.282,
-    "UUP": -0.3304,
-    "VIXY": -3.0895
-  },
-  "ticker_quotes": {
-    "NVDA": {
-      "price": 127.53,
-      "pct": 1.5609,
-      "prev_close": 125.57,
-      "ts": 1797022800
-    },
-    "ANT": {
-      "price": 121.64,
-      "pct": 4.6816,
-      "prev_close": 116.2,
-      "ts": 1797022800
-    },
-    "META": {
-      "price": 687.34,
-      "pct": 5.8521,
-      "prev_close": 649.34,
-      "ts": 1797022800
-    },
-    "RH": {
-      "price": 64.46,
-      "pct": -22.6078,
-      "prev_close": 83.29,
-      "ts": 1797022800
-    },
-    "CRWV": {
-      "price": 40.75,
-      "pct": -7.2388,
-      "prev_close": 43.93,
-      "ts": 1797022800
-    },
-    "GM": {
-      "price": 84.13,
-      "pct": 2.9365,
-      "prev_close": 81.73,
-      "ts": 1797022800
-    },
-    "BUG": {
-      "price": 53.72,
-      "pct": -0.3894,
-      "prev_close": 53.93,
-      "ts": 1797022800
-    },
-    "GS": {
-      "price": 792.53,
-      "pct": 0.239,
-      "prev_close": 790.64,
-      "ts": 1797022800
-    },
-    "PFG": {
-      "price": 89.64,
-      "pct": -8.6332,
-      "prev_close": 98.11,
-      "ts": 1797022800
-    },
-    "ORCL": {
-      "price": 97.18,
-      "pct": 0.4341,
-      "prev_close": 96.76,
-      "ts": 1797022800
-    },
-    "F": {
-      "price": 11.67,
-      "pct": 2.2787,
-      "prev_close": 11.41,
-      "ts": 1797022800
-    },
-    "TSLA": {
-      "price": 349.17,
-      "pct": 0.3737,
-      "prev_close": 347.87,
-      "ts": 1797022800
-    }
-  },
+  "mode": "israel_weekly_prep",
+  "generated_at": "2026-12-13T10:05:11.611442+02:00",
+  "expected_title": "לקראת שבוע המסחר בבורסה בתל אביב 🇮🇱 – 14/12–18/12/2026",
+  "first_heading": "לקראת השבוע",
+  "review_date": "2026-12-14",
+  "title_date_str": "2026-12-14",
+  "title_day_name": "שני",
+  "week_range": "14/12–18/12/2026",
+  "etf_pcts": {},
+  "ticker_quotes": {},
   "scheduled": {
     "macro": [],
     "earnings": []
