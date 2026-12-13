@@ -1,7 +1,7 @@
 {
-  "mode": "israel_weekly_prep",
-  "generated_at": "2026-12-13T10:05:11.611442+02:00",
-  "expected_title": "לקראת שבוע המסחר בבורסה בתל אביב 🇮🇱 – 14/12–18/12/2026",
+  "mode": "weekly_prep",
+  "generated_at": "2026-12-13T10:08:10.769317+02:00",
+  "expected_title": "לקראת שבוע המסחר בוול סטריט 🇺🇸 – 14/12–18/12/2026",
   "first_heading": "לקראת השבוע",
   "review_date": "2026-12-14",
   "title_date_str": "2026-12-14",
@@ -11,6 +11,72 @@
   "ticker_quotes": {},
   "scheduled": {
     "macro": [],
-    "earnings": []
+    "earnings": [
+      {
+        "event": "ORCL",
+        "date": "2026-12-14",
+        "time_il": ""
+      },
+      {
+        "event": "GIS",
+        "date": "2026-12-15",
+        "time_il": ""
+      },
+      {
+        "event": "NKE",
+        "date": "2026-12-16",
+        "time_il": ""
+      },
+      {
+        "event": "JBL",
+        "date": "2026-12-16",
+        "time_il": ""
+      },
+      {
+        "event": "LEN",
+        "date": "2026-12-16",
+        "time_il": ""
+      },
+      {
+        "event": "ABM",
+        "date": "2026-12-16",
+        "time_il": ""
+      },
+      {
+        "event": "MU",
+        "date": "2026-12-17",
+        "time_il": ""
+      },
+      {
+        "event": "ACN",
+        "date": "2026-12-17",
+        "time_il": ""
+      },
+      {
+        "event": "KMX",
+        "date": "2026-12-17",
+        "time_il": ""
+      },
+      {
+        "event": "CTAS",
+        "date": "2026-12-17",
+        "time_il": ""
+      },
+      {
+        "event": "CAG",
+        "date": "2026-12-17",
+        "time_il": ""
+      },
+      {
+        "event": "CCL",
+        "date": "2026-12-18",
+        "time_il": ""
+      },
+      {
+        "event": "DRI",
+        "date": "2026-12-18",
+        "time_il": ""
+      }
+    ]
   }
 }
