@@ -243,13 +243,14 @@ INDIVIDUAL STOCKS mentioned in the source tweets (verified quotes):
   $NVDA: $123.62 (daily: -3.07%), prev close: $127.53
   $AMZN: $253.28 (daily: +0.35%), prev close: $252.39
   $META: $659.14 (daily: -4.10%), prev close: $687.34
-  $GOOGL: $266.59 (daily: -0.84%), prev close: $268.85
-  $NET: $311.54 (daily: +0.68%), prev close: $309.43
-  $CMG: $37.69 (daily: -5.80%), prev close: $40.01
-  $MSFT: $428.19 (daily: -2.66%), prev close: $439.91
   $AAPL: $332.67 (daily: -1.77%), prev close: $338.65
-  $BIIB: $300.32 (daily: -0.50%), prev close: $301.84
-  $COST: $1036.56 (daily: -1.17%), prev close: $1048.88
+  $CMG: $37.69 (daily: -5.80%), prev close: $40.01
+  $GOOGL: $266.59 (daily: -0.84%), prev close: $268.85
+  $MSFT: $428.19 (daily: -2.66%), prev close: $439.91
+  $PFE: $27.96 (daily: +0.50%), prev close: $27.82
+  $MET: $88.03 (daily: -0.78%), prev close: $88.72
+  $QQQ: $631.80 (daily: -1.37%), prev close: $640.57
+  $SPY: $697.43 (daily: -1.11%), prev close: $705.29
 
 DIRECTIONAL FACTS — Hebrew direction words (עולה/יורד/צונח/מזנק) MUST match these:
   נפט (WTI/ברנט): מעורב — להשתמש בניסוח ניטרלי בלבד (USO: +0.54%, BNO: +0.07%)
@@ -308,36 +309,36 @@ Source tweets/posts from X (Twitter) — gathered 2026-12-15. Never mention in t
 
 @KobeissiLetter [Tue Dec 15 05:18:59 +0000 2026]: BREAKING: Nvidia, $NVDA, has given Amazon, $AMZN, up to 364 days to pay for tens of billions of Dollars worth of AI chips, per FT. In a separate deal, Nvidia has given Meta, $META, 90 days to pay for its AI chips. Both agreements allow Nvidia to recognize revenue in 2026 despite not yet receiving payment. As a result, Nvidia's accounts receivable more than doubled between the end of January and …
 
-@wallstengine [Tue Dec 15 05:30:44 +0000 2026]: $NVDA is extending payment terms for top customers to defend its AI chip market share, per FT. Amazon $AMZN was given 364 days to pay for tens of billions of dollars’ worth of Nvidia’s most advanced GPUs, while $META was given 90 days in another deal. Both agreements allowed Nvidia to recognize the chip sales as 2026 revenue without waiting to collect payment. Between the end of January and …
-
-@wallstengine [Mon Dec 14 22:21:08 +0000 2026]: ORACLE $ORCL DATA CENTER UPDATE: - ABILENE, TX: DELIVERED (455,000 NVIDIA GB200 CHIPS, 832 MW) - SHACKELFORD, TX: STARTS JANUARY - SALINE, MI: STARTS SUMMER 2027 - WISCONSIN: AWAITING PERMITS - NEW MEXICO: AWAITING PIPELINE APPROVAL MOST GPUS CAME 6+ WEEKS EARLY LAST QUARTER
-
 @KobeissiLetter [Tue Dec 15 03:33:51 +0000 2026]: The AI investment boom shows no signs of slowing: Amazon, $AMZN, Alphabet, $GOOGL, Meta, $META, Microsoft, $MSFT, and Oracle, $ORCL, are estimated to increase CapEx by +0.9 percentage points of US GDP in 2027, to a record 3.3%. This would be more than double the 1.2% peak posted by broadcasting and telecommunications companies during the Dot-Com investment cycle in 2000. By comparison, Big Tech …
 
-@wallstengine [Mon Dec 14 22:13:10 +0000 2026]: $GOOGL HAS DISCUSSED INVESTING IN NVIDIA-BACKED NSCALE IN EXCHANGE FOR IT BUYING GOOGLE'S AI CHIPS, REUTERS REPORTS BROADCOM ALSO APPROACHED NSCALE LAST MONTH IT'S UNCLEAR WHETHER THE GOOGLE TALKS ARE STILL GOING
+@AIStockSavvy [Tue Dec 15 11:47:30 +0000 2026]: 📢 𝗝𝗨𝗦𝗧 𝗜𝗡: $PFE PFIZER SEES 𝟮𝟬𝟮𝟳 REVENUE OF 𝗨𝗦𝗗 𝟱𝟴𝗕–𝟲𝟭𝗕 AS DRUGS LOSE EXCLUSIVITY Pfizer (PFE) expects lower sales and earnings in 2027. At the midpoint of its guidance, revenue would fall about 𝟱.𝟲% and adjusted diluted earnings per share about 𝟲.𝟳% from its reaffirmed 2026 outlook. 👉 𝗞𝗲𝘆 𝗛𝗶𝗴𝗵𝗹𝗶𝗴𝗵𝘁𝘀 ➤ 𝗦𝗔𝗟𝗘𝗦 𝗢𝗨𝗧𝗟𝗢𝗢𝗞: Pfizer expects about 𝟮𝟬% operational revenue growth from launched and acquired …
 
-@wallstengine [Mon Dec 14 22:41:18 +0000 2026]: $ORCL HAS LINED UP A LOAN OF UP TO $15.7 BILLION FROM ONE OF ITS OWN SUPPLIERS TO PAY FOR DATA CENTER EQUIPMENT IT HAS A FIXED 5.5% INTEREST RATE &amp; IS SECURED BY THE EQUIPMENT ITSELF ORACLE WILL DISCLOSE THE DEAL IN A FILING TOMORROW
-
-@wallstengine [Mon Dec 14 21:36:50 +0000 2026]: ORACLE $ORCL SAYS IT HAS COMPLETED ITS GIGAWATT-SCALE AI DATA CENTER CAMPUS FOR OPENAI IN ABILENE, TEXAS, AHEAD OF SCHEDULE
-
-@AIStockSavvy [Tue Dec 15 05:58:46 +0000 2026]: ⚡ 𝗨𝗣𝗗𝗔𝗧𝗘: $NVDA NVIDIA REPORTEDLY PAUSES CHINA SHIPMENTS OF EXPORT-COMPLIANT AI CHIPS Nvidia (NVDA) told Chinese customers it would suspend shipments across four products, Reuters reported, citing two people familiar with the matter. The reason and duration remain unclear amid U.S. scrutiny of alleged chip diversion. 👉 𝗞𝗲𝘆 𝗛𝗶𝗴𝗵𝗹𝗶𝗴𝗵𝘁𝘀 ➤ 𝗖𝗛𝗜𝗣𝗦 𝗔𝗙𝗙𝗘𝗖𝗧𝗘𝗗: The halt covers the L20, RTX Pro 5000 and RTX …
+@wallstengine [Tue Dec 15 12:08:59 +0000 2026]: $AAPL TO INVEST MORE THAN $60 BILLION IN TEXAS BETWEEN 2025 & 2028 Apple has begun assembling the Mac mini at its Houston facility, with the first U.S.-assembled units reaching customers next week. The Houston site, which already produces advanced AI servers for Apple's data centers, is doubling its footprint with the addition of Mac mini assembly and is expected to create thousands of jobs. The …
 
 @gurgavin [Tue Dec 15 05:15:54 +0000 2026]: JUST IN : NVIDIA HAS TOLD IT’S CUSTOMERS THAT THEY CAN DELAY IT’S PAYMENTS TO NVIDIA NVIDIA TOLD AMAZON IT CAN DELAY PAYMENT FOR UP TO A YEAR FOR THE CHIPS AND TOLD META IT CAN DELAY PAYMENT FOR UP TO 90 DAYS NVIDIA HAS BOOKED THESE CHIP SALES AS 2026 REVENUE PER FT $NVDA
 
-@wallstengine [Mon Dec 14 21:40:25 +0000 2026]: CLOUDFLARE $NET EXPECTS TO SPEND ABOUT $1.15 BILLION THIS QUARTER ON ITS NEW $8.6 BILLION AI DEAL, MORE THAN THE $875 MILLION IN REVENUE IT FORECASTS FOR THE ENTIRE QUARTER THE FIRST CAPACITY ISN'T DUE UNTIL THE END OF Q2 2027
+@StockMKTNewz [Tue Dec 15 13:26:41 +0000 2026]: Apple $AAPL has started shipping Mac Mini computers from its manufacturing facility in Houston, Texas Mac minis built in Houston will start reaching 🇺🇸 customers next week. The Houston expansion is part of Apple’s $600 billion U.S. investment pledge, including more than $60 billion planned for Texas through 2028 - CNBC
 
-@KobeissiLetter [Mon Dec 14 00:15:00 +0000 2026]: Professional investors have become extremely bullish: The S&P Global Investment Manager Index rose to +48% in December, its highest reading since April 2021. This metric is based on a monthly survey of nearly 300 institutional investors overseeing more than $3.5 trillion in assets. This index, which measures global investor risk appetite, has surged +34 percentage points over the last 3 months. …
+@KobeissiLetter [Tue Dec 15 12:04:44 +0000 2026]: BREAKING: MetLife, $MET, one of the largest insurance companies in the world, says that customer data was exposed in a "cybersecurity breach" affecting its US Group Benefits portals, per a newly filed SEC disclosure. After identifying the security breach, the company says it took "certain systems offline" on November 18th. MetLife has since engaged external forensic experts, notified law …
 
 @KobeissiLetter [Mon Dec 14 23:31:44 +0000 2026]: BREAKING: Chipotle stock, $CMG, fell as much as -7% today amid social media backlash over the company's new "nonstick" grills, erasing -$3.5 billion in market value. Hours later, Chipotle announced it would be removing these nonstick grills in response to the reaction. https://t.co/EK8CvKSFZM
 
-@KobeissiLetter [Mon Dec 14 15:30:06 +0000 2026]: "Quality" stocks have become extremely popular. The equal-weighted price of Costco, $COST, Walmart, $WMT, Eli Lilly, $LLY, Berkshire Hathaway, $BRK.B, Apple, $AAPL, Procter & Gamble, $PG, Biogen, $BIIB, Visa, $V, and Mastercard, $MA relative to the S&P 500 is up to ~1.55, its highest in at least 8 years. This figure has risen +30% since the first week of October. Over this period, $COST, $WMT, …
-
-@KobeissiLetter [Mon Dec 14 14:21:21 +0000 2026]: BREAKING: ~2 million American children have officially received their first shares of SpaceX, $SPCX, in their Trump Accounts, according to the US Treasury. The shares were donated by Gwynne and Robert Shotwell to children aged 11 to 17 in lower-income communities. SpaceX has also pledged to donate one share to every currently active Trump Account, with Elon Musk personally matching the donation …
-
-@wallstengine [Mon Dec 14 22:05:46 +0000 2026]: ORACLE $ORCL EXPECTS ABOUT 15% OF ITS $638 BILLION BACKLOG TO TURN INTO REVENUE OVER THE NEXT 12 MONTHS ANOTHER 39% IS EXPECTED IN THE TWO YEARS AFTER THAT
-
-@wallstengine [Mon Dec 14 21:21:22 +0000 2026]: CLOUDFLARE SIGNS A 7-YEAR DEAL WORTH MORE THAN $8.6B WITH AN UNNAMED U.S. AI COMPANY The deal averages over $1.2 billion annually, roughly 41% of $NET's projected 2026 revenue. The agreement includes $7.9 billion in CPU computing capacity to run AI workloads and more than $750 million in cloud services. Cloudflare expects to deliver 45% of the computing capacity by the end of Q2 2027 and reach …
+@AIStockSavvy [Tue Dec 15 13:31:10 +0000 2026]: US PPI Inflation Data (Nov): $QQQ $SPY ➤ PPI YoY: 5.7% (Forecast 5.9%, Previous 6.5%) ➤ PPI MoM: -0.1% (Forecast -0.2%, Previous 0.3%) ➤ Core PPI YoY: 4.9% (Forecast 5.1%, Previous 4.7%)
 
 @StockMKTNewz [Mon Dec 14 23:29:33 +0000 2026]: Chipotle $CMG said today its removing the nonstick cooking surface from the top plate of its dual-sided grill - CNBC https://t.co/XFFq3nZhLb
+
+@wallstengine [Tue Dec 15 11:50:58 +0000 2026]: ORACLE $ORCL SAYS IT RESOLD THE THREE-YEAR-OLD GPUS MICROSOFT DIDN'T WANT, AT A 12% PREMIUM THEY WERE OLDER-GENERATION NVIDIA CHIPS
+
+@wallstengine [Tue Dec 15 13:31:14 +0000 2026]: $PLAY +19% following better than expected Q3 Dave &amp; Buster tripled its annual cost savings target from $15M to $45M, roughly a quarter of its market cap at Monday's close, and expects over $30M in free cash flow in Q4. https://t.co/HHIeKrzrYS
+
+@wallstengine [Tue Dec 15 10:45:33 +0000 2026]: Tesla says EU member states have voted to APPROVE its Assisted Driving system, formerly FSD (Supervised), across all 27 EU countries. The rollout will begin as soon as the European Commission publishes its approval. “The software is ready to go,” $TSLA says. https://t.co/RY2qWNyXPd
+
+@StockMKTNewz [Mon Dec 14 22:35:19 +0000 2026]: WARREN BUFFETT'S WILL SENDS ABOUT $157B TO CHARITY He long said more than 99% of his fortune would be given away. His kids Howard, Susie and Peter must distribute the Berkshire Hathaway $BRK.B shares by the end of 2034, per AP. Here is what he's doing with the rest: - Astrid Menks Buffett (wife): $100M and the family home - Ajit Jain's foundation: $25M - Howard, Susie and Peter Buffett (kids): …
+
+@StockMKTNewz [Mon Dec 14 21:38:30 +0000 2026]: RT @WOLF_Financial: ORACLE $ORCL JUST REPORTED Q2 EARNINGS - Revenue: $22.09B, beating expectations of $21.32B 🟢 - Adj EPS: $2.04, beating…
+
+@StockMKTNewz [Mon Dec 14 20:02:05 +0000 2026]: NVIDIA $NVDA CEO JENSEN HUANG WILL REPORTEDLY ATTEND TONIGHT'S G20 LEADERS' DINNER AT TRUMP'S MAR-A-LAGO RESORT - Bloomberg
+
+@KobeissiLetter [Tue Dec 15 13:33:05 +0000 2026]: BREAKING: November PPI Inflation falls to 5.7%, below expectations of 5.9%. Core PPI Inflation rose 4.9%, below expectations of 5.1%. This marks the first year-over-year decline in PPI inflation since August. October PPI inflation was also revised down to 6.3%.
 
 החזר עכשיו אך ורק את ה-JSON בפורמט שהוגדר למעלה.
