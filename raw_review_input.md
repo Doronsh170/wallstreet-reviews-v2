@@ -2,7 +2,7 @@
 
 You are writing a SHORT INTRADAY UPDATE in Hebrew for a financial website. The update is a
 plain-language SUMMARY of what the curated X (Twitter) sources posted in the last two hours —
-20:38–22:38 שעון ישראל, on 2026-12-15 (יום שלישי) — and nothing else.
+20:42–22:42 שעון ישראל, on 2026-12-15 (יום שלישי) — and nothing else.
 Market state right now: השוק פתוח — שעות המסחר הרגילות בניו יורק. Never describe the market as trading or reacting when the regular
 session is not open.
 
@@ -63,7 +63,7 @@ If ANY check fails — fix the bullet and re-run the checks. Only then return th
 CRITICAL — OUTPUT FORMAT (MANDATORY):
 - Return ONLY a JSON object, no backticks, no explanations, in EXACTLY this structure:
 {
-  "title": "עדכון ביניים מוול סטריט 🇺🇸 – יום שלישי, 15.12.2026, 22:38",
+  "title": "עדכון ביניים מוול סטריט 🇺🇸 – יום שלישי, 15.12.2026, 22:42",
   "date": "2026-12-15",
   "summary": ["כותרת הנקודה: תמצית אמיתית של הנקודה במשפט קצר אחד", "כותרת שנייה: ...", "..."],
   "sections": [
@@ -92,7 +92,7 @@ USE ONLY THESE TIMES. Do NOT calculate your own offset.
 
 ══ WEB SEARCH POLICY ══
 Web search is for VERIFICATION ONLY — confirming a name, time or figure that already appears in the source
-tweets, for the window 20:38–22:38 Israel time on 2026-12-15. Do NOT use it to find additional news, headlines,
+tweets, for the window 20:42–22:42 Israel time on 2026-12-15. Do NOT use it to find additional news, headlines,
 prices or macro data. Content that is not present in the tweets does not enter the update.
 ══════════════════════════════════
 
@@ -125,10 +125,6 @@ Source tweets/posts from X (Twitter) — gathered 2026-12-15. Never mention in t
 @StockMKTNewz [Tue Dec 15 18:53:02 +0000 2026]: Claude bought some Microsoft $MSFT stock in the Rallies AI Arena today at $435 per share
 
 @wallstengine [Tue Dec 15 19:20:18 +0000 2026]: Anthropic $ANT is on "Model 7" internally, and Claude is now progressing 2.2x faster than its previous trend. https://t.co/OYNBwg1hKa
-
-@KobeissiLetter [Tue Dec 15 18:48:21 +0000 2026]: BREAKING: The Dow Jones Industrial Average extends losses to nearly -700 points on the day, now down -13% from its record high. https://t.co/MIcLBVHjkx
-
-@KobeissiLetter [Tue Dec 15 20:08:06 +0000 2026]: BREAKING: The Dow Jones Industrial Average officially turns negative on the year. Market sentiment is extremely fearful right now. Keep watching sentiment. https://t.co/ousKJS6R7a
 
 @wallstengine [Tue Dec 15 18:50:20 +0000 2026]: FED'S WILLIAMS: PRICING PRESSURES FROM THE AI BOOM "HAVE NOW CLEARLY BECOME A PERSISTENT DRIVER OF INFLATION"
 
