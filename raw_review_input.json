@@ -1,82 +1,104 @@
 {
-  "mode": "weekly_prep",
-  "generated_at": "2026-12-13T10:08:10.769317+02:00",
-  "expected_title": "לקראת שבוע המסחר בוול סטריט 🇺🇸 – 14/12–18/12/2026",
-  "first_heading": "לקראת השבוע",
-  "review_date": "2026-12-14",
-  "title_date_str": "2026-12-14",
-  "title_day_name": "שני",
-  "week_range": "14/12–18/12/2026",
-  "etf_pcts": {},
-  "ticker_quotes": {},
+  "mode": "daily_prep",
+  "generated_at": "2026-12-15T10:18:39.122151+02:00",
+  "expected_title": "נקודות חשובות לקראת פתיחת המסחר בוול סטריט 🇺🇸 – יום שלישי, 15.12.2026",
+  "first_heading": "נקודות מרכזיות",
+  "review_date": "2026-12-15",
+  "title_date_str": "2026-12-15",
+  "title_day_name": "שלישי",
+  "week_range": null,
+  "etf_pcts": {
+    "SPY": -1.1144,
+    "QQQ": -1.3691,
+    "DIA": -0.9996,
+    "IWM": -0.8851,
+    "XLE": -0.9181,
+    "XLK": -1.8453,
+    "XLF": -1.1968,
+    "XLY": 0.1388,
+    "XLV": -0.5907,
+    "XLI": -0.8439,
+    "XLP": -0.2576,
+    "XLU": 0.8132,
+    "USO": 0.5432,
+    "BNO": 0.0721,
+    "GLD": -1.5934,
+    "SLV": -3.9929,
+    "IBIT": 0.0761,
+    "TLT": 0.6848,
+    "UUP": 0.4309,
+    "VIXY": 2.3441
+  },
+  "ticker_quotes": {
+    "ORCL": {
+      "price": 98.6,
+      "pct": 1.4612,
+      "prev_close": 97.18,
+      "ts": 1797282000
+    },
+    "NVDA": {
+      "price": 123.62,
+      "pct": -3.0659,
+      "prev_close": 127.53,
+      "ts": 1797282000
+    },
+    "AMZN": {
+      "price": 253.28,
+      "pct": 0.3526,
+      "prev_close": 252.39,
+      "ts": 1797282000
+    },
+    "META": {
+      "price": 659.14,
+      "pct": -4.1028,
+      "prev_close": 687.34,
+      "ts": 1797282000
+    },
+    "GOOGL": {
+      "price": 266.59,
+      "pct": -0.8406,
+      "prev_close": 268.85,
+      "ts": 1797282000
+    },
+    "NET": {
+      "price": 311.54,
+      "pct": 0.6819,
+      "prev_close": 309.43,
+      "ts": 1797282000
+    },
+    "CMG": {
+      "price": 37.69,
+      "pct": -5.7986,
+      "prev_close": 40.01,
+      "ts": 1797282000
+    },
+    "MSFT": {
+      "price": 428.19,
+      "pct": -2.6642,
+      "prev_close": 439.91,
+      "ts": 1797282000
+    },
+    "AAPL": {
+      "price": 332.67,
+      "pct": -1.7658,
+      "prev_close": 338.65,
+      "ts": 1797282000
+    },
+    "BIIB": {
+      "price": 300.32,
+      "pct": -0.5036,
+      "prev_close": 301.84,
+      "ts": 1797282000
+    },
+    "COST": {
+      "price": 1036.56,
+      "pct": -1.1746,
+      "prev_close": 1048.88,
+      "ts": 1797282000
+    }
+  },
   "scheduled": {
     "macro": [],
-    "earnings": [
-      {
-        "event": "ORCL",
-        "date": "2026-12-14",
-        "time_il": ""
-      },
-      {
-        "event": "GIS",
-        "date": "2026-12-15",
-        "time_il": ""
-      },
-      {
-        "event": "NKE",
-        "date": "2026-12-16",
-        "time_il": ""
-      },
-      {
-        "event": "JBL",
-        "date": "2026-12-16",
-        "time_il": ""
-      },
-      {
-        "event": "LEN",
-        "date": "2026-12-16",
-        "time_il": ""
-      },
-      {
-        "event": "ABM",
-        "date": "2026-12-16",
-        "time_il": ""
-      },
-      {
-        "event": "MU",
-        "date": "2026-12-17",
-        "time_il": ""
-      },
-      {
-        "event": "ACN",
-        "date": "2026-12-17",
-        "time_il": ""
-      },
-      {
-        "event": "KMX",
-        "date": "2026-12-17",
-        "time_il": ""
-      },
-      {
-        "event": "CTAS",
-        "date": "2026-12-17",
-        "time_il": ""
-      },
-      {
-        "event": "CAG",
-        "date": "2026-12-17",
-        "time_il": ""
-      },
-      {
-        "event": "CCL",
-        "date": "2026-12-18",
-        "time_il": ""
-      },
-      {
-        "event": "DRI",
-        "date": "2026-12-18",
-        "time_il": ""
-      }
-    ]
+    "earnings": []
   }
 }
