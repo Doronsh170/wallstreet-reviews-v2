@@ -1017,6 +1017,8 @@ def main() -> None:
         raise SystemExit("חסר raw_review_input.json — הרץ קודם: python gather_review_input.py <mode>")
     snapshot = json.loads(SNAPSHOT_FILE.read_text(encoding="utf-8"))
     mode = snapshot["mode"]
+    if mode != "weekly_prep" and not snapshot.get("source_post_count", 0):
+        raise SystemExit("Missing source posts. Run Gather Review Input again before publication.")
     expected_title = snapshot["expected_title"]
     first_heading = snapshot["first_heading"]
     review_date = snapshot["review_date"]

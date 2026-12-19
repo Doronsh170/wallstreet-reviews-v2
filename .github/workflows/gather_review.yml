@@ -48,7 +48,7 @@ jobs:
       - name: Gather review input
         env:
           REVIEW_MODE: ${{ github.event.inputs.review_mode }}
-          TWITTER_API_KEY: ${{ secrets.TWITTER_API_KEY }}
+          SOCIALDATA_API_KEY: ${{ secrets.SOCIALDATA_API_KEY }}
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
         run: python gather_review_input.py "${{ github.event.inputs.review_mode }}"
 

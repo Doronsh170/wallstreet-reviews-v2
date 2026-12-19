@@ -2,7 +2,7 @@
 gather_review_input.py — collects RAW MATERIAL ONLY for a Wall Street Hebrew review.
 
 NO language-model API is used anywhere in this script. It only gathers:
-  tweets (TwitterAPI.io), verified market data + economic calendar (Finnhub),
+  tweets (SocialData), verified market data + economic calendar (Finnhub),
   trading-day/date context, and the prior published review from data.json.
 
 Output:
@@ -55,11 +55,10 @@ REVIEW_MODE = (
 if REVIEW_MODE not in VALID_MODES:
     raise SystemExit(f"Usage: python gather_review_input.py <mode>\nmode must be one of {VALID_MODES}")
 
-# Both keys are OPTIONAL. Data-API keys only — no LLM API anywhere.
-TWITTER_API_KEY = os.environ.get("TWITTER_API_KEY", "").strip()
+# SocialData is required for source posts. Data-API keys only — no LLM API anywhere.
+SOCIALDATA_API_KEY = os.environ.get("SOCIALDATA_API_KEY", "").strip()
 FINNHUB_API_KEY = os.environ.get("FINNHUB_API_KEY", "").strip()
 
-TWITTER_BASE = "https://api.twitterapi.io"
 FINNHUB_BASE = "https://finnhub.io/api/v1"
 
 DATA_JSON = Path("data.json")
@@ -455,7 +454,7 @@ USE ONLY THESE TIMES. Do NOT calculate your own offset."""
 
 
 # ══════════════════════════════════════════════════════════════
-# TWEETS (optional — skipped gracefully if no TWITTER_API_KEY)
+# TWEETS (SocialData)
 # ══════════════════════════════════════════════════════════════
 
 def read_accounts(mode: str = "") -> List[str]:
@@ -475,7 +474,7 @@ def read_accounts(mode: str = "") -> List[str]:
 
 
 def parse_tweet_time(s: str) -> Optional[datetime]:
-    """Parses the createdAt formats TwitterAPI.io returns. None if unparseable."""
+    """Parses the createdAt formats SocialData returns. None if unparseable."""
     s = str(s or "").strip()
     if not s:
         return None
@@ -488,32 +487,6 @@ def parse_tweet_time(s: str) -> Optional[datetime]:
         return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
     except ValueError:
         return None
-
-
-def looks_like_tweet(x: Any) -> bool:
-    return isinstance(x, dict) and isinstance(x.get("text") or x.get("fullText") or x.get("content"), str)
-
-
-def find_tweets(obj: Any) -> List[Dict[str, Any]]:
-    out: List[Dict[str, Any]] = []
-    if looks_like_tweet(obj):
-        out.append(obj)
-    elif isinstance(obj, list):
-        for item in obj:
-            out.extend(find_tweets(item))
-    elif isinstance(obj, dict):
-        for key in ("tweets", "data", "items", "results"):
-            if key in obj:
-                out.extend(find_tweets(obj[key]))
-        if not out:
-            for v in obj.values():
-                out.extend(find_tweets(v))
-    dedup: Dict[str, Dict[str, Any]] = {}
-    for t in out:
-        key = str(t.get("id") or t.get("url") or t.get("text") or "")
-        if key:
-            dedup[key] = t
-    return list(dedup.values())
 
 
 def normalize_tweet(tweet: Dict[str, Any], account: str) -> Dict[str, Any]:
@@ -706,29 +679,93 @@ def fetch_and_select_tweets(since: Optional[datetime] = None, mode: str = "",
     since/until — keep only posts created inside this window (see compute_tweet_window).
     fresh_cutoff — prep modes only: older than this, a post must point forward to survive.
     mode — selects the source account list (Israeli modes read sources/tase.txt)."""
-    if not TWITTER_API_KEY:
-        print("  No TWITTER_API_KEY — skipping tweets (the review will rely on the chat model's web search)")
-        return "", []
-    per_account = MAX_TWEETS_PER_ACCOUNT
+    if not SOCIALDATA_API_KEY:
+        raise SystemExit("Missing SOCIALDATA_API_KEY")
+    end = min(until or datetime.now(ISR_TZ), datetime.now(ISR_TZ))
+    start = since or end - timedelta(hours=24)
+    accounts = list(dict.fromkeys(read_accounts(mode)))
     all_tweets: List[Dict[str, Any]] = []
-    for acc in read_accounts(mode):
-        try:
-            r = http_get(
-                f"{TWITTER_BASE}/twitter/user/last_tweets",
-                headers={"X-API-Key": TWITTER_API_KEY},
-                params={"userName": acc, "includeReplies": "false"},
-                timeout=25, label=f"@{acc}",
-            )
-            print(f"  @{acc}: status={r.status_code}")
-            if not r.ok:
-                print(f"    -> Error: {r.text[:200]}")
-                continue
-            tweets = [normalize_tweet(t, acc) for t in find_tweets(r.json())]
-            tweets = [t for t in tweets if t["text"]]
-            print(f"    -> {len(tweets)} tweets")
-            all_tweets.extend(tweets[:per_account])
-        except Exception as e:
-            print(f"  Error fetching @{acc}: {e}")
+    # One Latest page per account per window. Sample each day of a weekly
+    # recap separately so Friday's volume cannot crowd out Monday's news.
+    headers = {"Authorization": f"Bearer {SOCIALDATA_API_KEY}"}
+    offline = False
+    cache = {}
+    billed = 0
+    def timeline(account):
+        nonlocal billed
+        if account in cache:
+            return cache[account]
+        base = "https://api.socialdata.tools/twitter/user/"
+        profile = http_get(base + account, headers=headers, label=account)
+        profile.raise_for_status()
+        uid = str(profile.json()["id_str"])
+        if not uid.isdigit():
+            raise SystemExit("Invalid SocialData profile ID")
+        billed += 1
+        pages, params = [], {}
+        for _ in range(6 if mode in WEEKLY_SUMMARY_MODES else 1):
+            resp = http_get(base + uid + "/tweets-and-replies", headers=headers,
+                            params=params, label=account)
+            resp.raise_for_status()
+            payload = resp.json()
+            rows = payload["tweets"]
+            billed += len(rows)
+            pages.extend(rows)
+            cursor = payload.get("next_cursor")
+            if not rows or not cursor or cursor == params.get("cursor"):
+                break
+            dates = [parse_tweet_time(x.get("tweet_created_at")) for x in rows]
+            if dates[-1] and dates[-1] < start:
+                break
+            params = {"cursor": cursor}
+        cache[account] = pages
+        print(f"Timeline @{account}: {len(pages)} rows")
+        return pages
+    while start < end:
+        stop = min(start + timedelta(days=1), end) if mode in WEEKLY_SUMMARY_MODES else end
+        for acc in accounts:
+            if not re.fullmatch(r"[A-Za-z0-9_]{1,15}", acc):
+                raise SystemExit(f"Invalid X account: {acc}")
+            q = (f"from:{acc} -filter:replies since_time:{int(start.timestamp())} "
+                 f"until_time:{int(stop.timestamp()) + 1}")
+            if not offline:
+                try:
+                    r = http_get("https://api.socialdata.tools/twitter/search", headers=headers,
+                                 params={"query": q, "type": "Latest"}, timeout=25, label=f"@{acc}")
+                except requests.RequestException:
+                    offline = True
+                    print("Search unavailable. Using profile timelines for remaining requests.")
+            if offline:
+                rows = timeline(acc)
+            else:
+                if r.status_code != 200:
+                    raise SystemExit(f"SocialData @{acc}: HTTP {r.status_code}")
+                data = r.json()
+                if not isinstance(data, dict) or not isinstance(data.get("tweets"), list) or data.get("status") == "error":
+                    raise SystemExit(f"Invalid SocialData response for @{acc}")
+                rows = data["tweets"]
+                billed += len(rows)
+                print(f"SocialData @{acc} {start:%F}: {len(rows)} results")
+            accepted = 0
+            for row in rows:
+                if accepted >= MAX_TWEETS_PER_ACCOUNT:
+                    break
+                if (row.get("user") or {}).get("screen_name", "").lower() != acc.lower():
+                    continue
+                if row.get("in_reply_to_status_id_str") or row.get("in_reply_to_status_id"):
+                    continue
+                ts = parse_tweet_time(row.get("tweet_created_at"))
+                if ts is None or not start <= ts < stop:
+                    continue
+                t = normalize_tweet({"text": row.get("full_text") or row.get("text"),
+                                     "createdAt": ts.isoformat(),
+                                     "likeCount": row.get("favorite_count"),
+                                     "viewCount": row.get("views_count")}, acc)
+                if t["text"]:
+                    all_tweets.append(t)
+                    accepted += 1
+        start = stop
+    print(f"SocialData: {billed} results before filtering, estimated USD {billed * 0.0002:.4f}")
     dedup = {t["text"]: t for t in all_tweets}
     pool = list(dedup.values())
 
@@ -766,6 +803,10 @@ def fetch_and_select_tweets(since: Optional[datetime] = None, mode: str = "",
           f"{naked} bare ticker lists, {unparsed} unparseable timestamps"
           + (f", {backward} older posts that look backwards" if fresh_cutoff else ""))
 
+    if mode in WEEKLY_SUMMARY_MODES and offline:
+        days = {parse_tweet_time(t["createdAt"]).astimezone(ISR_TZ).date() for t in in_window}
+        if len(days) < 3:
+            raise SystemExit("Timeline fallback covers fewer than three days. Weekly recap blocked.")
     pool = collapse_duplicates(in_window, mode)
     merged = len(in_window) - len(pool)
     if merged:
@@ -775,7 +816,8 @@ def fetch_and_select_tweets(since: Optional[datetime] = None, mode: str = "",
     selected = sorted(pool, key=lambda t: ranked_score(t, mode),
                       reverse=True)[:max_tweets_for(mode)]
     if not selected:
-        print("  ⚠️  Zero usable tweets — continuing with market data only")
+        if mode != "weekly_prep":
+            raise SystemExit("No usable source posts after filtering. Gather stopped.")
         return "", []
     counts: Dict[str, int] = {}
     blocks = []
@@ -2175,10 +2217,13 @@ def main() -> None:
         REVIEW_MODE, d, expected_title, market_block, econ_block, checklist,
         prior_context, tweets, now, earnings_block,
     )
+    if not tweets and not (REVIEW_MODE == "weekly_prep" and (econ_block.strip() or earnings_block.strip())):
+        raise SystemExit("No posts or usable preparation calendar")
     OUT_MD.write_text(paste_block, encoding="utf-8")
 
     snapshot = {
         "mode": REVIEW_MODE,
+        "source_post_count": len(tweets.split("\n\n")) if tweets else 0,
         "generated_at": now.isoformat(),
         "expected_title": expected_title,
         "first_heading": EXPECTED_FIRST_HEADING[REVIEW_MODE],

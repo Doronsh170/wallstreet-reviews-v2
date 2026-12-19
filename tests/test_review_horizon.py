@@ -123,18 +123,22 @@ def fake_api(posts):
 
         @staticmethod
         def json():
-            return {"tweets": posts}
+            return {"tweets": [dict(t, user={"screen_name": "acct"}, tweet_created_at=t["createdAt"], favorite_count=t.get("likeCount"), views_count=t.get("viewCount")) for t in posts]}
 
     return lambda *a, **k: R()
 
 
 def gather(monkeypatch, posts, mode, now):
-    monkeypatch.setattr(g, "TWITTER_API_KEY", "test-key")
+    monkeypatch.setattr(g, "SOCIALDATA_API_KEY", "test-key")
     monkeypatch.setattr(g, "http_get", fake_api(posts))
     monkeypatch.setattr(g, "read_accounts", lambda mode="": ["acct"])
     d = g.compute_dates(mode, now, g.FALLBACK_US_HOLIDAYS)
     since, until = g.compute_tweet_window(mode, now, d)
-    blocks, _ = g.fetch_and_select_tweets(since, mode, until, g.prep_fresh_cutoff(mode, now))
+    try:
+        blocks, _ = g.fetch_and_select_tweets(since, mode, until, g.prep_fresh_cutoff(mode, now))
+    except SystemExit as exc:
+        assert "No usable source posts" in str(exc)
+        blocks = ""
     return blocks
 
 
