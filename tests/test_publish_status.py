@@ -18,6 +18,7 @@ SNAPSHOT = {
     "generated_at": "2026-09-01T06:54:39+03:00",
     "expected_title": "סיכום יום המסחר בוול סטריט 🇺🇸 – יום שני, 31.8.2026",
     "first_heading": "סיכום המסחר",
+    "source_post_count": 8,
     "review_date": "2026-08-31",
     "title_date_str": "2026-08-31",
     "title_day_name": "שני",
