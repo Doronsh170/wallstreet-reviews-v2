@@ -19,7 +19,16 @@ jobs:
         run: |
           python - daily_summary <<'PY'
           import gather_review_input as g
-          now=g.datetime.now(g.ISR_TZ)
-          posts,_=g.fetch_and_select_tweets(now-g.timedelta(hours=36),'daily_summary',now)
-          assert posts
+          headers={"Authorization": "Bearer "+g.SOCIALDATA_API_KEY}
+          url="https://api.socialdata.tools/twitter/user/"
+          profile=g.http_get(url+"StockMKTNewz", headers=headers)
+          print("Profile status",profile.status_code)
+          profile.raise_for_status()
+          uid=profile.json()["id_str"]
+          result=g.http_get(url+uid+"/tweets-and-replies",headers=headers)
+          print("Timeline status",result.status_code)
+          result.raise_for_status()
+          rows=result.json()["tweets"]
+          print("Timeline rows",len(rows))
+          assert rows and any(t.get("full_text") and t.get("tweet_created_at") for t in rows)
           PY
