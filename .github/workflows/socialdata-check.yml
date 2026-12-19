@@ -1,0 +1,25 @@
+name: SocialData smoke test
+on:
+  push:
+    branches: [codex/socialdata-reviews]
+    paths: [.github/workflows/socialdata-check.yml]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt && python -m unittest test_socialdata
+      - env:
+          SOCIALDATA_API_KEY: ${{ secrets.SOCIALDATA_API_KEY }}
+        run: |
+          python - daily_summary <<'PY'
+          import gather_review_input as g
+          now=g.datetime.now(g.ISR_TZ)
+          posts,_=g.fetch_and_select_tweets(now-g.timedelta(hours=36),'daily_summary',now)
+          assert posts
+          PY
