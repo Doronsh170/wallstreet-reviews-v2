@@ -212,7 +212,7 @@ def test_posts_with_unreadable_timestamps_are_dropped(monkeypatch):
 
 @pytest.mark.parametrize("mode,expected", [
     ("daily_prep", 20), ("daily_summary", 20), ("israel_prep", 20), ("israel_summary", 20),
-    ("weekly_summary", 30), ("israel_weekly_summary", 30), ("intraday_update", 40),
+    ("israel_weekly_summary", 30), ("intraday_update", 40),
 ])
 def test_per_mode_cap_is_applied(monkeypatch, mode, expected):
     monkeypatch.setattr(g, "MAX_TWEETS_ENV_OVERRIDE", "")
@@ -322,3 +322,29 @@ def test_very_long_posts_are_trimmed(monkeypatch):
     assert len(blocks) < len(long_text)
     assert blocks.rstrip().endswith("…")
     assert "The Federal Reserve released its statement" in blocks
+
+def test_weekly_unlimited_and_independent_of_popularity(monkeypatch):
+    since = il(2026, 9, 7, 0, 0)
+    monkeypatch.setattr(g, "MAX_TWEETS_ENV_OVERRIDE", "1")
+    monkeypatch.setattr(g, "tweet_score", lambda t: pytest.fail("popularity scoring"))
+    assert g.max_tweets_for("weekly_summary") is None
+    rows = [tweet(distinct_story(i) + f" revenue {i} million",
+                  (since + timedelta(minutes=i)).isoformat(), likes=5000-i)
+            for i in range(418)]
+    rows[0]["text"] += " detailed" * 60 + " END_OF_POST"
+    blocks = run_filter(monkeypatch, rows[::-1], "weekly_summary", since, since + timedelta(days=1))
+    lines = blocks.split("\n\n")
+    assert len(lines) == 418
+    assert lines[0].endswith("END_OF_POST")
+    assert lines[-1].endswith("417 million")
+
+
+def test_weekly_keeps_all_accounts_and_revised_figures(monkeypatch):
+    since = il(2026, 9, 7, 0, 0)
+    accounts = ["acct" + str(i) for i in range(7)]
+    rows = [tweet(f"Company reports higher regional market share and annual revenue of {n} million",
+                  since.isoformat()) for n in (101, 102)]
+    blocks = run_filter(monkeypatch, rows, "weekly_summary", since, since + timedelta(days=1), accounts)
+    assert len(blocks.split("\n\n")) == 2
+    for acct in accounts:
+        assert blocks.count("@" + acct) == 2
