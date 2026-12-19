@@ -26,7 +26,51 @@ def test_site_url_constant_is_canonical():
 
 
 def test_share_message_uses_site_url():
-    assert "SITE_URL" in share_function_body()
+    """Run the actual share code with stubbed browser APIs, without sending."""
+    import subprocess
+    scripts = [re.search(pattern, INDEX_HTML, re.S).group(0) for pattern in (
+        r"const SITE_URL = '[^']+';",
+        r"const MODE_KEYS = \{.*?\n\};",
+        r"const MAX_SHARE_URL_CHARS = \d+;",
+        r"function reviewDeepLink\(.*?\n\}",
+        r"async function shareWhatsApp\(\).*?\n\}",
+    )]
+    harness = r"""
+const assert = require('node:assert/strict');
+const currentReview = {title:'Review', date:'2026-12-18'};
+const currentReviewKey = 'weeklySummary';
+const stripCtl = s => s;
+const summariesOf = () => [{text:'Summary'}];
+const setTimeout = () => {};
+let message, calls;
+const navigator = {userAgent:'', clipboard:{writeText(s){calls.push('copy'); message=s;}}};
+const document = {body:{appendChild(){}}, createElement(){return {
+    style:{}, remove(){}, click(){
+        calls.push('mobile');
+        message = new URL(this.href).searchParams.get('text');
+    }
+}}};
+(async () => {
+    for (const route of ['native','mobile','copy']) {
+        calls = [];
+        message = undefined;
+        navigator.userAgent = route === 'mobile' ? 'iPhone' : 'Desktop';
+        navigator.share = async payload => {
+            calls.push('native');
+            if (route !== 'native') throw Error('unsupported');
+            assert.equal(payload.title, currentReview.title);
+            message = payload.text;
+        };
+        await shareWhatsApp();
+        assert.deepEqual(calls, route === 'native' ? ['native'] : ['native',route]);
+        assert.ok(message.includes(SITE_URL + '?review=weekly_summary&date=2026-12-18'));
+        assert.ok(message.endsWith('\nhttps://doron-tools.com/'));
+        assert.ok(!message.includes('doronsh170.github.io/doron-tools/'));
+    }
+})().catch(e => { console.error(e); process.exitCode = 1; });
+"""
+    subprocess.run(["node", "-"], input="\n".join(scripts + [harness]),
+                   encoding="utf-8", check=True, timeout=15)
 
 
 def test_share_message_never_uses_dynamic_location():
@@ -43,12 +87,9 @@ def test_share_button_is_wired():
 
 
 def test_share_uses_navigator_share_first():
-    # The primary route is the OS share sheet: an awaited navigator.share call
-    # carrying title, text and url. window.open is forbidden outright.
+    # Both links are already embedded in text. A separate URL can duplicate them.
     body = share_function_body()
-    assert re.search(r"await navigator\.share\(\{ title:.*text:.*url:", body), (
-        "shareWhatsApp() must await navigator.share({title, text, url})"
-    )
+    assert re.search(r"await navigator\.share\(\{ title:.*text: message \}\)", body)
     code = "\n".join(l for l in body.split("\n") if not l.strip().startswith("//"))
     assert "window.open" not in code
 
