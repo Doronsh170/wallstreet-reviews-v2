@@ -687,7 +687,40 @@ def fetch_and_select_tweets(since: Optional[datetime] = None, mode: str = "",
     all_tweets: List[Dict[str, Any]] = []
     # One Latest page per account per window. Sample each day of a weekly
     # recap separately so Friday's volume cannot crowd out Monday's news.
+    headers = {"Authorization": f"Bearer {SOCIALDATA_API_KEY}"}
+    offline = False
+    cache = {}
     billed = 0
+    def timeline(account):
+        nonlocal billed
+        if account in cache:
+            return cache[account]
+        base = "https://api.socialdata.tools/twitter/user/"
+        profile = http_get(base + account, headers=headers, label=account)
+        profile.raise_for_status()
+        uid = str(profile.json()["id_str"])
+        if not uid.isdigit():
+            raise SystemExit("Invalid SocialData profile ID")
+        billed += 1
+        pages, params = [], {}
+        for _ in range(6 if mode in WEEKLY_SUMMARY_MODES else 1):
+            resp = http_get(base + uid + "/tweets-and-replies", headers=headers,
+                            params=params, label=account)
+            resp.raise_for_status()
+            payload = resp.json()
+            rows = payload["tweets"]
+            billed += len(rows)
+            pages.extend(rows)
+            cursor = payload.get("next_cursor")
+            if not rows or not cursor or cursor == params.get("cursor"):
+                break
+            dates = [parse_tweet_time(x.get("tweet_created_at")) for x in rows]
+            if dates[-1] and dates[-1] < start:
+                break
+            params = {"cursor": cursor}
+        cache[account] = pages
+        print(f"Timeline @{account}: {len(pages)} rows")
+        return pages
     while start < end:
         stop = min(start + timedelta(days=1), end) if mode in WEEKLY_SUMMARY_MODES else end
         for acc in accounts:
@@ -695,18 +728,28 @@ def fetch_and_select_tweets(since: Optional[datetime] = None, mode: str = "",
                 raise SystemExit(f"Invalid X account: {acc}")
             q = (f"from:{acc} -filter:replies since_time:{int(start.timestamp())} "
                  f"until_time:{int(stop.timestamp()) + 1}")
-            r = http_get("https://api.socialdata.tools/twitter/search",
-                         headers={"Authorization": f"Bearer {SOCIALDATA_API_KEY}"},
-                         params={"query": q, "type": "Latest"}, timeout=25, label=f"@{acc}")
-            if r.status_code != 200:
-                raise SystemExit(f"SocialData @{acc}: HTTP {r.status_code}")
-            data = r.json()
-            if not isinstance(data, dict) or not isinstance(data.get("tweets"), list) or data.get("status") == "error":
-                raise SystemExit(f"Invalid SocialData response for @{acc}")
-            rows = data["tweets"]
-            billed += len(rows)
-            print(f"SocialData @{acc} {start:%F}: {len(rows)} results")
-            for row in rows[:MAX_TWEETS_PER_ACCOUNT]:
+            if not offline:
+                try:
+                    r = http_get("https://api.socialdata.tools/twitter/search", headers=headers,
+                                 params={"query": q, "type": "Latest"}, timeout=25, label=f"@{acc}")
+                except requests.RequestException:
+                    offline = True
+                    print("Search unavailable. Using profile timelines for remaining requests.")
+            if offline:
+                rows = timeline(acc)
+            else:
+                if r.status_code != 200:
+                    raise SystemExit(f"SocialData @{acc}: HTTP {r.status_code}")
+                data = r.json()
+                if not isinstance(data, dict) or not isinstance(data.get("tweets"), list) or data.get("status") == "error":
+                    raise SystemExit(f"Invalid SocialData response for @{acc}")
+                rows = data["tweets"]
+                billed += len(rows)
+                print(f"SocialData @{acc} {start:%F}: {len(rows)} results")
+            accepted = 0
+            for row in rows:
+                if accepted >= MAX_TWEETS_PER_ACCOUNT:
+                    break
                 if (row.get("user") or {}).get("screen_name", "").lower() != acc.lower():
                     continue
                 if row.get("in_reply_to_status_id_str") or row.get("in_reply_to_status_id"):
@@ -720,6 +763,7 @@ def fetch_and_select_tweets(since: Optional[datetime] = None, mode: str = "",
                                      "viewCount": row.get("views_count")}, acc)
                 if t["text"]:
                     all_tweets.append(t)
+                    accepted += 1
         start = stop
     print(f"SocialData: {billed} results before filtering, estimated USD {billed * 0.0002:.4f}")
     dedup = {t["text"]: t for t in all_tweets}
@@ -759,6 +803,10 @@ def fetch_and_select_tweets(since: Optional[datetime] = None, mode: str = "",
           f"{naked} bare ticker lists, {unparsed} unparseable timestamps"
           + (f", {backward} older posts that look backwards" if fresh_cutoff else ""))
 
+    if mode in WEEKLY_SUMMARY_MODES and offline:
+        days = {parse_tweet_time(t["createdAt"]).astimezone(ISR_TZ).date() for t in in_window}
+        if len(days) < 3:
+            raise SystemExit("Timeline fallback covers fewer than three days. Weekly recap blocked.")
     pool = collapse_duplicates(in_window, mode)
     merged = len(in_window) - len(pool)
     if merged:
