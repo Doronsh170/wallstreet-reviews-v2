@@ -89,7 +89,7 @@ MAX_TWEETS_PER_ACCOUNT = int(os.environ.get("MAX_TWEETS_PER_ACCOUNT", "25"))
 MODE_MAX_TWEETS = {
     "daily_prep": 20, "daily_summary": 20,
     "israel_prep": 20, "israel_summary": 20,
-    "weekly_summary": 30, "israel_weekly_summary": 30,
+    "weekly_summary": None, "israel_weekly_summary": 30,
     # The week-ahead briefings reach across a whole quiet weekend, and every post that
     # survives already had to point forward — a wider pool costs nothing there.
     "weekly_prep": 30, "israel_weekly_prep": 30,
@@ -100,7 +100,9 @@ MAX_TWEETS_FOR_REVIEW = 40  # fallback for an unlisted mode
 MAX_TWEETS_ENV_OVERRIDE = os.environ.get("MAX_TWEETS_FOR_REVIEW", "").strip()
 
 
-def max_tweets_for(mode: str) -> int:
+def max_tweets_for(mode: str) -> Optional[int]:
+    if mode == "weekly_summary":
+        return None
     if MAX_TWEETS_ENV_OVERRIDE:
         return int(MAX_TWEETS_ENV_OVERRIDE)
     return MODE_MAX_TWEETS.get(mode, MAX_TWEETS_FOR_REVIEW)
@@ -616,7 +618,13 @@ def collapse_duplicates(pool: List[Dict[str, Any]], mode: str = "") -> List[Dict
     kept: List[Dict[str, Any]] = []
     # Sorted by the mode's own score, so the telling that survives is the one that
     # faces the way this review needs — the prep keeps the forward-looking wording.
-    for t in sorted(pool, key=lambda x: tweet_score(x) + horizon_bonus(x, mode), reverse=True):
+    weekly = mode == "weekly_summary"
+    if weekly:
+        # Keep the more complete version without using popularity or ticker scores.
+        ordered = sorted(pool, key=lambda t: -len(t["text"]))
+    else:
+        ordered = sorted(pool, key=lambda x: tweet_score(x) + horizon_bonus(x, mode), reverse=True)
+    for t in ordered:
         tokens = content_tokens(t["text"])
         duplicate_of = None
         if len(tokens) >= MIN_TOKENS_TO_COMPARE:
@@ -625,11 +633,20 @@ def collapse_duplicates(pool: List[Dict[str, Any]], mode: str = "") -> List[Dict
                 if len(other) < MIN_TOKENS_TO_COMPARE:
                     continue
                 overlap = len(tokens & other) / len(tokens | other)
+                if weekly and overlap >= DUPLICATE_OVERLAP:
+                    # Preserve updates containing changed figures or different tickers.
+                    def facts(post):
+                        return (re.findall(r"[-+]?\d[\d.,]*%?", re.sub(r"https?://\S+", "", post["text"])),
+                                post.get("cashtags", []))
+                    if facts(t) != facts(k):
+                        continue
                 if overlap >= DUPLICATE_OVERLAP:
                     duplicate_of = k
                     break
         if duplicate_of is not None:
             duplicate_of["_corroborations"] += 1
+            if weekly:
+                duplicate_of.setdefault("_sources", set()).update(t.get("_sources", set()))
         else:
             kept.append({**t, "_tokens": tokens, "_corroborations": 0})
     return kept
@@ -748,7 +765,7 @@ def fetch_and_select_tweets(since: Optional[datetime] = None, mode: str = "",
                 print(f"SocialData @{acc} {start:%F}: {len(rows)} results")
             accepted = 0
             for row in rows:
-                if accepted >= MAX_TWEETS_PER_ACCOUNT:
+                if mode != "weekly_summary" and accepted >= MAX_TWEETS_PER_ACCOUNT:
                     break
                 if (row.get("user") or {}).get("screen_name", "").lower() != acc.lower():
                     continue
@@ -767,6 +784,9 @@ def fetch_and_select_tweets(since: Optional[datetime] = None, mode: str = "",
         start = stop
     print(f"SocialData: {billed} results before filtering, estimated USD {billed * 0.0002:.4f}")
     dedup = {t["text"]: t for t in all_tweets}
+    if mode == "weekly_summary":
+        for post in all_tweets:
+            dedup[post["text"]].setdefault("_sources", set()).add(post["account"])
     pool = list(dedup.values())
 
     in_window, too_old, too_new, unparsed, promo, naked, backward = [], 0, 0, 0, 0, 0, 0
@@ -813,8 +833,15 @@ def fetch_and_select_tweets(since: Optional[datetime] = None, mode: str = "",
         print(f"  Near-duplicate collapse: {len(pool)} distinct stories "
               f"({merged} retellings merged into them)")
 
-    selected = sorted(pool, key=lambda t: ranked_score(t, mode),
-                      reverse=True)[:max_tweets_for(mode)]
+    if mode == "weekly_summary":
+        selected = sorted(pool, key=lambda t: (parse_tweet_time(t["createdAt"]), -horizon_bonus(t, mode)))
+        for acc in accounts:
+            direct = sum(t["account"] == acc for t in selected)
+            total = sum(acc in t["_sources"] for t in selected)
+            print(f"Weekly @{acc}: {direct} primary, {total - direct} merged")
+    else:
+        selected = sorted(pool, key=lambda t: ranked_score(t, mode),
+                          reverse=True)[:max_tweets_for(mode)]
     if not selected:
         if mode != "weekly_prep":
             raise SystemExit("No usable source posts after filtering. Gather stopped.")
@@ -826,9 +853,12 @@ def fetch_and_select_tweets(since: Optional[datetime] = None, mode: str = "",
         text = t["text"]
         # A long thread-dump adds length, not information. Cut at a word boundary so
         # the tail never reads as a truncated number.
-        if len(text) > MAX_POST_CHARS:
+        if mode != "weekly_summary" and len(text) > MAX_POST_CHARS:
             text = text[:MAX_POST_CHARS].rsplit(" ", 1)[0] + " …"
-        blocks.append(f"@{t['account']}{ts}: {text}")
+        byline = "@" + t["account"]
+        if mode == "weekly_summary":
+            byline += "".join(" / @" + s for s in sorted(t["_sources"] - {t["account"]}))
+        blocks.append(f"{byline}{ts}: {text}")
         for c in t["cashtags"]:
             if c not in NON_TICKER:
                 counts[c] = counts.get(c, 0) + 1
