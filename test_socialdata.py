@@ -52,6 +52,22 @@ class SocialDataTests(unittest.TestCase):
         with patch.object(g, "SOCIALDATA_API_KEY", ""), self.assertRaisesRegex(SystemExit, "SOCIALDATA"):
             self.gather()
 
+    def test_search_outage(self):
+        profile = Mock()
+        profile.json.return_value = {"id_str": "123"}
+        g.http_get.side_effect = [g.requests.RequestException(), profile, self.response]
+        posts, _ = self.gather("daily_summary")
+        self.assertIn("$NVDA", posts)
+        self.assertTrue(g.http_get.call_args.args[0].endswith("/123/tweets-and-replies"))
+
+    def test_sparse_week(self):
+        profile = Mock()
+        profile.json.return_value = {"id_str": "123"}
+        g.http_get.side_effect = [g.requests.RequestException(), profile, self.response]
+        with self.assertRaisesRegex(SystemExit, "fewer than three days"):
+            self.gather()
+        self.assertEqual(g.http_get.call_count, 3)
+
     def test_empty(self):
         self.response.json.return_value = {"tweets": []}
         with self.assertRaisesRegex(SystemExit, "No usable"):
