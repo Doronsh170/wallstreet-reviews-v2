@@ -169,6 +169,20 @@ DAILY PERFORMANCE:
   US Dollar (UUP ETF): $30.49 (daily: +0.49%), prev close: $30.34
   VIX Volatility (VIXY ETF): $18.45 (daily: -5.19%), prev close: $19.46
 
+INDIVIDUAL STOCKS mentioned in the source tweets (verified quotes):
+  $NVDA: $141.22 (daily: +2.50%), prev close: $137.77
+  $MU: $806.37 (daily: -6.22%), prev close: $859.81
+  $AMZN: $264.38 (daily: +1.91%), prev close: $259.43
+  $ORCL: $120.46 (daily: +0.38%), prev close: $120.01
+  $META: $712.46 (daily: +1.23%), prev close: $703.80
+  $NKE: $31.75 (daily: -6.65%), prev close: $34.01
+  $MSFT: $452.15 (daily: +2.95%), prev close: $439.20
+  $AAPL: $337.76 (daily: +2.75%), prev close: $328.73
+  $ANT: $155.07 (daily: +12.78%), prev close: $137.50
+  $PFG: $95.77 (daily: +1.19%), prev close: $94.64
+  $GOOGL: $282.49 (daily: +0.92%), prev close: $279.92
+  $LLY: $1315.00 (daily: -0.75%), prev close: $1325.00
+
 WEEKLY PERFORMANCE (use THESE for weekly changes in the weekly summary, NOT the daily numbers):
   S&P 500 (SPY ETF): weekly +3.13% (from $705.29 to $727.39)
   Nasdaq 100 (QQQ ETF): weekly +5.83% (from $640.57 to $677.90)
@@ -184,6 +198,16 @@ WEEKLY PERFORMANCE (use THESE for weekly changes in the weekly summary, NOT the 
   Gold (GLD ETF): weekly -2.00% (from $340.79 to $333.99)
   Bitcoin (IBIT ETF): weekly -1.75% (from $26.28 to $25.82)
   US 20Y+ Bonds (TLT ETF): weekly -1.76% (from $81.78 to $80.34)
+  $NVDA: weekly +10.73% (from $127.53 to $141.22)
+  $MU: weekly +10.91% (from $727.08 to $806.37)
+  $ORCL: weekly +23.96% (from $97.18 to $120.46)
+  $META: weekly +3.65% (from $687.34 to $712.46)
+  $AAPL: weekly -4.60% (from $354.05 to $337.76)
+  $ANT: weekly +27.48% (from $121.64 to $155.07)
+  $PFG: weekly +6.84% (from $89.64 to $95.77)
+  $GOOGL: weekly +3.86% (from $271.98 to $282.49)
+
+NOTE — no weekly figure is available for: $AMZN, $NKE, $MSFT, $LLY. For these do NOT state a weekly percentage. Describe the direction qualitatively, or use the daily move only and label it clearly as the last trading day's change.
 
 DIRECTIONAL FACTS — Hebrew direction words (עולה/יורד/צונח/מזנק) MUST match these:
   נפט (WTI/ברנט): עולה (USO: +0.44%, BNO: +0.97%)
@@ -212,6 +236,66 @@ Do NOT import from the search a macro story the sources did not cover, and do NO
 actual/forecast/previous figures from memory or from search results.
 ══════════════════════════════════
 
-NOTE: no source tweets were gathered for this run, so the stories layer is missing. Build the review ONLY from the verified Finnhub blocks above (indices, sectors, commodities, economic data) plus the permitted verification searches (scheduled calendar, futures). Do NOT import news stories from web search or memory — describe the verified moves and the scheduled calendar instead.
+Source tweets/posts from X (Twitter) — gathered 2026-12-19. Never mention in the review that these came from tweets/posts:
+
+@KobeissiLetter [2026-12-15T15:34:18+00:00]: This Nvidia selloff is truly an unprecedented event. Nvidia, $NVDA, is now down -51% from its October 6th record high, erasing -$3 trillion in market cap in just 49 trading days. This includes: 1. Closing red in 34 of the last 48 completed trading sessions, or 71% of all trading days since its record high, and trading lower again today 2. Closing red in 9 of the last 10 weeks, including its …
+
+@KobeissiLetter [2026-12-14T21:07:54+00:00]: BREAKING: Oracle stock, $ORCL, rises over +6% after posting stronger than expected earnings. The company posted an +80% jump in cloud revenue. https://t.co/FZPztU1iPC
+
+@KobeissiLetter [2026-12-18T18:29:30+00:00]: BREAKING: Nike, $NKE, is freezing hiring and cutting back on employee travel as the company struggles with declining sales, per Bloomberg. This comes less than 24 hours after the company reported an -8% decline in North America revenue, a -29% decline in Greater China revenue, and sales declines across all of its major geographic markets. Nike's CFO said the company expects to lose $4 billion in …
+
+@KobeissiLetter [2026-12-15T05:18:59+00:00]: BREAKING: Nvidia, $NVDA, has given Amazon, $AMZN, up to 364 days to pay for tens of billions of Dollars worth of AI chips, per FT. In a separate deal, Nvidia has given Meta, $META, 90 days to pay for its AI chips. Both agreements allow Nvidia to recognize revenue in 2026 despite not yet receiving payment. As a result, Nvidia's accounts receivable more than doubled between the end of January and …
+
+@KobeissiLetter [2026-12-16T16:39:48+00:00]: BREAKING: Anthropic, $ANT, is in talks with lenders to raise $17 billion in debt to purchase Nvidia, $NVDA, chips, per Bloomberg. Goldman Sachs, Apollo Global Management, and Blackstone are reportedly in talks to arrange the financing. This would mark the first such financing deal under Nvidia's $500 billion partnership with Anthropic announced earlier this year.
+
+@KobeissiLetter [2026-12-13T23:20:39+00:00]: BREAKING: US stock market futures open higher as investors prepare for economic data and US Commerce Secretary Lutnick's Senate testimony on Nvidia, $NVDA: 1. S&P 500: +0.5% 2. Nasdaq 100: +0.4% 3. Dow Jones: +0.5% 4. Volatility Index: -4.5% Markets also await Oracle's, $ORCL, earnings on Monday.
+
+@wallstengine [2026-12-17T21:15:40+00:00]: NIKE $NKE Q2’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $11.02B (Est. $11.09B) 🔴; -11% YoY 🔹 EPS: $0.37 (Est. $0.38) 🔴 🔹 Gross Margin: 40.8% (Est. 41.3%) 🔴; +20 bps YoY 🔹 Net Income: $543M; -31% YoY FY27 Guide: 🔹 Revenue: High-single-digit decline 🔹 Adjusted diluted EPS: $1.15-$1.35 🔹 Adjusted operating margin: ~6% 🔹 Effective tax rate: Mid-20% range 🔹 Shareholder returns through dividends: ~$2.4B Revenue …
+
+@KobeissiLetter [2026-12-17T12:51:04+00:00]: The "end of the world" trade is very nervous right now. Calls for a stock market collapse and the bursting of the "AI bubble" are everywhere. However, this trade appears to be at an increasing risk of an unwind. The market is heavily discounting earnings growth. Micron, $MU, is trading at ~4x Forward P/E. Even if forward earnings estimates are cut by 75%, the stock would still trade at ~16x …
+
+@wallstengine [2026-12-18T21:27:51+00:00]: $META just released Muse Glimmer 1.5, a 30B open-weight AI model that can handle 1 million tokens offline on a supported Mac or PC with just 32GB of memory. Meta says the new model delivers coding and agentic performance that previously required models with hundreds of billions of parameters. Despite keeping the same architecture and model size, Meta fully retrained Glimmer 1.5, delivering …
+
+@KobeissiLetter [2026-12-14T13:04:57+00:00]: BREAKING: Principal Financial Group's, $PFG, outage has entered its 12th day, with millions of Americans reportedly still unable to access their retirement accounts. As a result, multiple major US companies, including American Express, McCormick, and Stanley Black & Decker, have disclosed blackout periods restricting access to employee retirement plans. The outage began after the company reported …
+
+@KobeissiLetter [2026-12-15T03:33:51+00:00]: The AI investment boom shows no signs of slowing: Amazon, $AMZN, Alphabet, $GOOGL, Meta, $META, Microsoft, $MSFT, and Oracle, $ORCL, are estimated to increase CapEx by +0.9 percentage points of US GDP in 2027, to a record 3.3%. This would be more than double the 1.2% peak posted by broadcasting and telecommunications companies during the Dot-Com investment cycle in 2000. By comparison, Big Tech …
+
+@StockMKTNewz [2026-12-17T21:01:49+00:00]: MICRON $MU JUST REPORTED EARNINGS EPS of $39.93 beating expectations of $38.40 Revenue of $63.6B beating expectations of $62.1B https://t.co/HKDWg4MC7Y
+
+@KobeissiLetter [2026-12-14T01:20:00+00:00]: Market leadership has dramatically shifted over the last 2 months: Technology stocks have driven ~76% of the S&P 500’s +11% gain since March 30th. Apple, $AAPL, has contributed the most to this gain, accounting for ~22% of the S&P 500's increase, or +2.4 percentage points. Microsoft, $MSFT, follows at 10%, while Amazon, $AMZN, Micron, $MU, and Eli Lilly, $LLY, each represent 8%. Meanwhile, the …
+
+@KobeissiLetter [2026-12-15T21:24:55+00:00]: The housing market is nearing a complete halt. Restoration Hardware stock, $RH, is now down -46% this month alone. On the company's earnings call last week, the company's CEO said the housing market "looks like it fell off the cliff." Meanwhile, US existing home sales fell -14.7% in November, the largest annual decline since 2023, hitting their lowest level since July 2010. The stock is now less …
+
+@KobeissiLetter [2026-12-16T14:28:22+00:00]: BREAKING: Apple, $AAPL, and Micron, $MU, announce an $8.5 billion partnership to produce advanced memory chips in the US. As part of the agreement, Micron will invest over $1 billion to expand its manufacturing capacity in Virginia. Micron’s stock, $MU, extends gains to +7% on the day.
+
+@KobeissiLetter [2026-12-17T19:54:00+00:00]: Once again, the "doomer" trade is looking very nervous today. This is an incredibly dangerous market to have long-term short exposure to. Those who were short Nvidia, $NVDA, at $120, AMD, $AMD, at $390, SpaceX, $SPCX, at $115, or Micron, $MU, at $600, are all asking themselves the same question: How much longer can I hold on? The list of stocks that have been crushed on earnings speculation and …
+
+@KobeissiLetter [2026-12-17T16:58:34+00:00]: BREAKING: The Nasdaq 100 extends gains to nearly +4% on the day as US Commerce Secretary Lutnick testifies on the Nvidia situation. Nvidia, $NVDA, is now up +11% and on track for its biggest daily gain since Jensen Huang returned. US stocks have added nearly +$2 trillion today. https://t.co/l3olKfAKvd
+
+@KobeissiLetter [2026-12-17T14:55:28+00:00]: There has been a complete tone shift between US Commerce Secretary Lutnick's testimony so far and that of Jensen Huang. During Jensen Huang's testimony, it felt like he was on the defensive the entire time. Today feels different. Lutnick is putting the blame on Megaspeed, accusing Senators of citing fake news, and aggressively pushing back on their claims. The market likes the confidence so far. …
+
+@KobeissiLetter [2026-12-17T14:47:04+00:00]: BREAKING: US Commerce Secretary Lutnick says it is "unlikely" that Nvidia's, $NVDA, chips went directly from Nvidia to Megaspeed. "It is likely the chips went from someone who packaged the chips, like Dell or Super Micro, who then sold them to someone overseas." Nvidia stock extends gains to nearly +10% on the day.
+
+@wallstengine [2026-12-18T18:25:20+00:00]: Nvidia could make about TWICE as much money renting out its AI chips for 5 years as it would selling them outright, under base-case assumptions. Take a 1GW data center with about 256,000 Vera Rubin GPUs. Here's how it plays out. IF $NVDA SELLS THE GPUS - Selling price: $27.7B - Hardware cost: $7.8B - Gross profit: $20B (72% margin) - After-tax profit: $16.8B IF NVIDIA RENTS THEM OUT - 5-year …
+
+@StockMKTNewz [2026-12-17T21:34:21+00:00]: MICRON $MU BOUGHT BACK ABOUT $19 BILLION OF ITS OWN STOCK OVER THE LAST WEEK Its buyback restriction ended Dec 9, and Micron says it has repurchased about $19B since then, per its earnings remarks https://t.co/Hcfol3oU4A
+
+@gurgavin [2026-12-15T05:15:54+00:00]: JUST IN : NVIDIA HAS TOLD IT’S CUSTOMERS THAT THEY CAN DELAY IT’S PAYMENTS TO NVIDIA NVIDIA TOLD AMAZON IT CAN DELAY PAYMENT FOR UP TO A YEAR FOR THE CHIPS AND TOLD META IT CAN DELAY PAYMENT FOR UP TO 90 DAYS NVIDIA HAS BOOKED THESE CHIP SALES AS 2026 REVENUE PER FT $NVDA
+
+@KobeissiLetter [2026-12-16T00:53:30+00:00]: BREAKING: Nvidia, $NVDA, CEO Jensen Huang reportedly admitted to having “additional extramarital affairs” with at least two foreign nationals during a classified congressional hearing last week, per NYT. This reportedly included at least one woman in Taiwan. The timing of these relationships remains unclear, and there is currently no evidence linking the additional women to foreign intelligence …
+
+@KobeissiLetter [2026-12-15T23:20:03+00:00]: Treasuries are increasingly outperforming: The ratio of the S&P 500 to the 20+ Year Treasury Bond ETF, $TLT, is down to 84.81, its lowest since June. This follows 6 years of almost uninterrupted equity market outperformance. Since its October 6th record, this ratio has fallen -16.2%, its biggest 9-week drawdown since April 2025 when it reached -19.8%. Over this period, $TLT has gained +6.5%, …
+
+@wallstengine [2026-12-17T21:03:11+00:00]: MICRON $MU Q1’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $63.61B (Est. $62.12B) 🟢 🔹 Adj. EPS: $39.93 (Est. $38.34) 🟢; +737% YoY 🔹 Adj. Gross Margin: 87.0% (Est. 86.1%) 🟢 Q2 FY27 Guide: 🔹 Revenue: $68.0B ± $1.5B (Est. $67.64B) 🟡 🔹 Adj. EPS: $43.50 ± $1.00 (Est. $42.33) 🟢 🔹 Adj. Gross Margin: ~87% (Est. 86.6%) 🟢 CapEx & Cash Flow: 🔹 Operating Cash Flow: $48.25B (Est. $42.03B) 🟢 🔹 Adj. FCF: $36.52B (Est. …
+
+@KobeissiLetter [2026-12-17T21:47:00+00:00]: BREAKING: The New York City Council has passed the “Delivery Protection Act,” imposing new safety and operational requirements on third-party companies that deliver packages for Amazon, $AMZN. Amazon has stated that the legislation could increase costs for NYC customers by up to $5 per order and put jobs and small businesses at risk. Amazon CEO Andy Jassy recently said the legislation would …
+
+@AIStockSavvy [2026-12-18T12:06:57+00:00]: 📢 𝗝𝗨𝗦𝗧 𝗜𝗡: SHARON AI SECURES $400 MILLION BROOKFIELD CREDIT FACILITY, DEPLOYS 8,000 NVIDIA B300 GPUs IN SYDNEY - $SHAZ $NVDA Sharon AI (SHAZ) has installed the GPU infrastructure for its Sydney cluster. The Brookfield deal is the second in a planned series of financings supporting the deployment of more than 68,000 Nvidia GPUs across 2026 and 2027. 👉 𝗞𝗲𝘆 𝗛𝗶𝗴𝗵𝗹𝗶𝗴𝗵𝘁𝘀 ➤ Brookfield is the sole lender …
+
+@wallstengine [2026-12-18T14:44:32+00:00]: AMAZON IS DEVELOPING A $50,000 HUMANOID ROBOT FOR HOUSEHOLD CHORES The robot is called Sprout and is being developed by Fauna Robotics, a startup $AMZN acquired earlier this year. It stands just 3.5 feet tall, weighs 50 pounds and has a soft body designed to make people feel more comfortable having a robot around the house. The goal is for Sprout to eventually help with everyday tasks like …
+
+@KobeissiLetter [2026-12-18T20:17:08+00:00]: BREAKING: Nvidia stock, $NVDA, extends gains to trade above $140/share, now up +20% from Tuesday’s low. That’s +$670 billion in market cap since Tuesday’s low. https://t.co/fPhgSG6S4x
+
+@gurgavin [2026-12-14T21:06:40+00:00]: ORACLE EARNINGS JUST CAME OUT *ORACLE 2Q ADJ. REV. $22.09B, EST. $21.31B ( BEAT ✅ ) *ORACLE 2Q ADJ EPS $2.04, EST. $1.89 ( BEAT ✅ ) *ORACLE SEES 3Q ADJ EPS $2.03 TO $2.11, EST. $2.03 ( BEAT ✅ ) $ORCL https://t.co/eJejzjoZQu
 
 החזר עכשיו אך ורק את ה-JSON בפורמט שהוגדר למעלה.

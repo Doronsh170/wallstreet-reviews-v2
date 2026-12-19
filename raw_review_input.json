@@ -1,6 +1,7 @@
 {
   "mode": "weekly_summary",
-  "generated_at": "2026-12-19T20:17:17.556819+02:00",
+  "source_post_count": 30,
+  "generated_at": "2026-12-19T20:53:22.107404+02:00",
   "expected_title": "סיכום שבוע המסחר בוול סטריט 🇺🇸 – 14/12–18/12/2026",
   "first_heading": "סיכום השבוע",
   "review_date": "2026-12-18",
@@ -29,7 +30,80 @@
     "UUP": 0.4944,
     "VIXY": -5.1901
   },
-  "ticker_quotes": {},
+  "ticker_quotes": {
+    "NVDA": {
+      "price": 141.22,
+      "pct": 2.5042,
+      "prev_close": 137.77,
+      "ts": 1797627600
+    },
+    "MU": {
+      "price": 806.37,
+      "pct": -6.2153,
+      "prev_close": 859.81,
+      "ts": 1797627600
+    },
+    "AMZN": {
+      "price": 264.38,
+      "pct": 1.908,
+      "prev_close": 259.43,
+      "ts": 1797627600
+    },
+    "ORCL": {
+      "price": 120.46,
+      "pct": 0.375,
+      "prev_close": 120.01,
+      "ts": 1797627600
+    },
+    "META": {
+      "price": 712.46,
+      "pct": 1.2305,
+      "prev_close": 703.8,
+      "ts": 1797627600
+    },
+    "NKE": {
+      "price": 31.75,
+      "pct": -6.6451,
+      "prev_close": 34.01,
+      "ts": 1797627600
+    },
+    "MSFT": {
+      "price": 452.15,
+      "pct": 2.9485,
+      "prev_close": 439.2,
+      "ts": 1797627600
+    },
+    "AAPL": {
+      "price": 337.76,
+      "pct": 2.7469,
+      "prev_close": 328.73,
+      "ts": 1797627600
+    },
+    "ANT": {
+      "price": 155.07,
+      "pct": 12.7782,
+      "prev_close": 137.5,
+      "ts": 1797627600
+    },
+    "PFG": {
+      "price": 95.77,
+      "pct": 1.194,
+      "prev_close": 94.64,
+      "ts": 1797627600
+    },
+    "GOOGL": {
+      "price": 282.49,
+      "pct": 0.9181,
+      "prev_close": 279.92,
+      "ts": 1797627600
+    },
+    "LLY": {
+      "price": 1315.0,
+      "pct": -0.7547,
+      "prev_close": 1325.0,
+      "ts": 1797627600
+    }
+  },
   "scheduled": {
     "macro": [],
     "earnings": []
