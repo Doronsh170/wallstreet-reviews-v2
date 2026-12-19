@@ -118,7 +118,7 @@ def fake_api(tweets, per_account=False):
     per_account=True makes each account's texts distinct, so the exact-text dedupe
     does not collapse them into one."""
     def get(*a, **k):
-        acct = (k.get("params") or {}).get("userName", "")
+        acct = k["params"]["query"].split()[0].split(":")[1]
         body = [dict(t, text=f"{t['text']} ({acct})", id=f"{acct}-{t['id']}")
                 for t in tweets] if per_account else tweets
 
@@ -128,7 +128,7 @@ def fake_api(tweets, per_account=False):
 
             @staticmethod
             def json():
-                return {"tweets": body}
+                return {"tweets": [dict(t, user={"screen_name": acct}, tweet_created_at=t["createdAt"], favorite_count=t.get("likeCount"), views_count=t.get("viewCount")) for t in body]}
 
         return R()
 
@@ -153,10 +153,14 @@ def tweet(text, created, likes=0, views=0):
 
 def run_filter(monkeypatch, tweets, mode, since, until, accounts=("acct",),
                per_account=False):
-    monkeypatch.setattr(g, "TWITTER_API_KEY", "test-key")
+    monkeypatch.setattr(g, "SOCIALDATA_API_KEY", "test-key")
     monkeypatch.setattr(g, "http_get", fake_api(tweets, per_account))
     monkeypatch.setattr(g, "read_accounts", lambda mode="": list(accounts))
-    blocks, _ = g.fetch_and_select_tweets(since, mode, until)
+    try:
+        blocks, _ = g.fetch_and_select_tweets(since, mode, until)
+    except SystemExit as exc:
+        assert "No usable source posts" in str(exc)
+        blocks = ""
     return blocks
 
 
@@ -230,10 +234,10 @@ def test_env_override_still_wins(monkeypatch):
     assert g.max_tweets_for("daily_prep") == 7
 
 
-def test_no_key_is_still_a_clean_skip(monkeypatch):
-    monkeypatch.setattr(g, "TWITTER_API_KEY", "")
-    blocks, tags = g.fetch_and_select_tweets(il(2026, 9, 1), "daily_prep", None)
-    assert blocks == "" and tags == []
+def test_missing_socialdata_key_stops_gather(monkeypatch):
+    monkeypatch.setattr(g, "SOCIALDATA_API_KEY", "")
+    with pytest.raises(SystemExit, match="SOCIALDATA_API_KEY"):
+        g.fetch_and_select_tweets(il(2026, 9, 1), "daily_prep", None)
 
 
 # ── P3: near-duplicate collapse and quality filters ──────────────
