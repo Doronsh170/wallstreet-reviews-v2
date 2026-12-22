@@ -1,109 +1,15 @@
 {
-  "mode": "weekly_summary",
-  "source_post_count": 632,
-  "generated_at": "2026-12-19T21:03:56.913459+02:00",
-  "expected_title": "סיכום שבוע המסחר בוול סטריט 🇺🇸 – 14/12–18/12/2026",
-  "first_heading": "סיכום השבוע",
-  "review_date": "2026-12-18",
-  "title_date_str": "2026-12-19",
-  "title_day_name": "שבת",
-  "week_range": "14/12–18/12/2026",
-  "etf_pcts": {
-    "SPY": 1.1472,
-    "QQQ": 1.5748,
-    "DIA": 1.0424,
-    "IWM": 0.7134,
-    "XLE": 2.3173,
-    "XLK": 1.686,
-    "XLF": 1.2166,
-    "XLY": 2.0024,
-    "XLV": 0.135,
-    "XLI": 1.43,
-    "XLP": 1.2724,
-    "XLU": 0.5852,
-    "USO": 0.4411,
-    "BNO": 0.9739,
-    "GLD": -1.5331,
-    "SLV": -1.9852,
-    "IBIT": -0.8829,
-    "TLT": -0.2978,
-    "UUP": 0.4944,
-    "VIXY": -5.1901
-  },
-  "ticker_quotes": {
-    "MU": {
-      "price": 806.37,
-      "pct": -6.2153,
-      "prev_close": 859.81,
-      "ts": 1797627600
-    },
-    "NVDA": {
-      "price": 141.22,
-      "pct": 2.5042,
-      "prev_close": 137.77,
-      "ts": 1797627600
-    },
-    "ANT": {
-      "price": 155.07,
-      "pct": 12.7782,
-      "prev_close": 137.5,
-      "ts": 1797627600
-    },
-    "AMZN": {
-      "price": 264.38,
-      "pct": 1.908,
-      "prev_close": 259.43,
-      "ts": 1797627600
-    },
-    "NKE": {
-      "price": 31.75,
-      "pct": -6.6451,
-      "prev_close": 34.01,
-      "ts": 1797627600
-    },
-    "META": {
-      "price": 712.46,
-      "pct": 1.2305,
-      "prev_close": 703.8,
-      "ts": 1797627600
-    },
-    "MRNA": {
-      "price": 240.76,
-      "pct": -0.5329,
-      "prev_close": 242.05,
-      "ts": 1797627600
-    },
-    "ORCL": {
-      "price": 120.46,
-      "pct": 0.375,
-      "prev_close": 120.01,
-      "ts": 1797627600
-    },
-    "SNDK": {
-      "price": 92.32,
-      "pct": -4.3811,
-      "prev_close": 96.55,
-      "ts": 1797627600
-    },
-    "MSFT": {
-      "price": 452.15,
-      "pct": 2.9485,
-      "prev_close": 439.2,
-      "ts": 1797627600
-    },
-    "IREN": {
-      "price": 14.18,
-      "pct": 7.5057,
-      "prev_close": 13.19,
-      "ts": 1797627600
-    },
-    "SPCX": {
-      "price": 154.0,
-      "pct": 1.0432,
-      "prev_close": 152.41,
-      "ts": 1797627600
-    }
-  },
+  "mode": "intraday_update",
+  "source_post_count": 26,
+  "generated_at": "2026-12-22T21:01:33.897003+02:00",
+  "expected_title": "עדכון ביניים מוול סטריט 🇺🇸 – יום שלישי, 22.12.2026, 21:01",
+  "first_heading": "עדכון ביניים",
+  "review_date": "2026-12-22",
+  "title_date_str": "2026-12-22",
+  "title_day_name": "שלישי",
+  "week_range": null,
+  "etf_pcts": {},
+  "ticker_quotes": {},
   "scheduled": {
     "macro": [],
     "earnings": []
