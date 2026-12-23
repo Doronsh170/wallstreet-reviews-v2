@@ -1,15 +1,109 @@
 {
-  "mode": "intraday_update",
-  "source_post_count": 26,
-  "generated_at": "2026-12-22T21:01:33.897003+02:00",
-  "expected_title": "עדכון ביניים מוול סטריט 🇺🇸 – יום שלישי, 22.12.2026, 21:01",
-  "first_heading": "עדכון ביניים",
-  "review_date": "2026-12-22",
-  "title_date_str": "2026-12-22",
-  "title_day_name": "שלישי",
+  "mode": "daily_prep",
+  "source_post_count": 20,
+  "generated_at": "2026-12-23T14:30:26.262582+02:00",
+  "expected_title": "נקודות חשובות לקראת פתיחת המסחר בוול סטריט 🇺🇸 – יום רביעי, 23.12.2026",
+  "first_heading": "נקודות מרכזיות",
+  "review_date": "2026-12-23",
+  "title_date_str": "2026-12-23",
+  "title_day_name": "רביעי",
   "week_range": null,
-  "etf_pcts": {},
-  "ticker_quotes": {},
+  "etf_pcts": {
+    "SPY": -0.3801,
+    "QQQ": -1.298,
+    "DIA": -0.0523,
+    "IWM": -0.7511,
+    "XLE": 1.4864,
+    "XLK": -2.2836,
+    "XLF": 0.546,
+    "XLY": 0.4594,
+    "XLV": 0.2696,
+    "XLI": -0.1859,
+    "XLP": 0.8022,
+    "XLU": 0.5836,
+    "USO": 3.371,
+    "BNO": 3.0818,
+    "GLD": -0.486,
+    "SLV": -1.2665,
+    "IBIT": 5.2236,
+    "TLT": -0.125,
+    "UUP": -0.0337,
+    "VIXY": 1.1007
+  },
+  "ticker_quotes": {
+    "NVDA": {
+      "price": 134.93,
+      "pct": -4.6027,
+      "prev_close": 141.44,
+      "ts": 1797973200
+    },
+    "SPCX": {
+      "price": 150.35,
+      "pct": -0.9356,
+      "prev_close": 151.77,
+      "ts": 1797973200
+    },
+    "AMZN": {
+      "price": 272.83,
+      "pct": 1.1906,
+      "prev_close": 269.62,
+      "ts": 1797973200
+    },
+    "TSLA": {
+      "price": 392.16,
+      "pct": 0.1583,
+      "prev_close": 391.54,
+      "ts": 1797973200
+    },
+    "BTC": {
+      "price": 20.79,
+      "pct": 5.3191,
+      "prev_close": 19.74,
+      "ts": 1797973200
+    },
+    "GOOGL": {
+      "price": 289.92,
+      "pct": -0.0827,
+      "prev_close": 290.16,
+      "ts": 1797973200
+    },
+    "META": {
+      "price": 732.04,
+      "pct": 1.3218,
+      "prev_close": 722.49,
+      "ts": 1797973200
+    },
+    "MSFT": {
+      "price": 458.91,
+      "pct": 0.0327,
+      "prev_close": 458.76,
+      "ts": 1797973200
+    },
+    "ORCL": {
+      "price": 118.06,
+      "pct": -2.4136,
+      "prev_close": 120.98,
+      "ts": 1797973200
+    },
+    "DELL": {
+      "price": 348.72,
+      "pct": -1.9568,
+      "prev_close": 355.68,
+      "ts": 1797973200
+    },
+    "MRNA": {
+      "price": 249.31,
+      "pct": 1.4858,
+      "prev_close": 245.66,
+      "ts": 1797973200
+    },
+    "QCOM": {
+      "price": 161.79,
+      "pct": -2.0345,
+      "prev_close": 165.15,
+      "ts": 1797973200
+    }
+  },
   "scheduled": {
     "macro": [],
     "earnings": []
